@@ -55,6 +55,17 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-11-28T12:06:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Manguinhos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8870552,
+    "lng": -43.2323021,
+    "address": "Avenida Brasil, 104",
+    "fetched_at": "2026-11-28T20:34:15.549097+00:00"
+  },
+  {
     "datetime": "2026-11-27T21:27:00+00:00",
     "type": "Disparos ouvidos",
     "neighborhood": "Engenho da Rainha",
