@@ -55,6 +55,28 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-11-28T19:59:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8208078,
+    "lng": -43.2861223,
+    "address": "Rua Cinqüenta e Um, 847",
+    "fetched_at": "2026-11-29T01:38:44.911022+00:00"
+  },
+  {
+    "datetime": "2026-11-28T18:19:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Irajá",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8497127,
+    "lng": -43.3198215,
+    "address": "Coronel Vieira",
+    "fetched_at": "2026-11-29T01:38:44.911036+00:00"
+  },
+  {
     "datetime": "2026-11-28T12:06:00+00:00",
     "type": "Assalto",
     "neighborhood": "Manguinhos",
