@@ -55,6 +55,17 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-11-29T01:28:00+00:00",
+    "type": "Falta de luz",
+    "neighborhood": "Cordovil",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8296508,
+    "lng": -43.3049147,
+    "address": "Rua Abadie Faria Rosa",
+    "fetched_at": "2026-11-29T09:26:01.290281+00:00"
+  },
+  {
     "datetime": "2026-11-28T19:59:00+00:00",
     "type": "Tiroteio",
     "neighborhood": "Brás de Pina",
