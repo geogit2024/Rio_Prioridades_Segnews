@@ -55,6 +55,28 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-11-29T10:05:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Irajá",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.847439,
+    "lng": -43.3199852,
+    "address": "Estrada Coronel Vieira",
+    "fetched_at": "2026-11-29T18:03:37.217805+00:00"
+  },
+  {
+    "datetime": "2026-11-29T10:04:00+00:00",
+    "type": "Operação Policial",
+    "neighborhood": "Piedade",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9062373,
+    "lng": -43.3158413,
+    "address": "Rua Torres de Oliveira, 457",
+    "fetched_at": "2026-11-29T18:03:37.217814+00:00"
+  },
+  {
     "datetime": "2026-11-29T01:28:00+00:00",
     "type": "Falta de luz",
     "neighborhood": "Cordovil",
