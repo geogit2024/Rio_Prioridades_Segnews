@@ -55,6 +55,17 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-11-30T18:08:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Manguinhos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8636832,
+    "lng": -43.2480472,
+    "address": "Avenida Brasil, 177",
+    "fetched_at": "2026-11-30T21:21:27.275416+00:00"
+  },
+  {
     "datetime": "2026-11-30T04:22:00+00:00",
     "type": "Disparos ouvidos",
     "neighborhood": "Brás de Pina",
