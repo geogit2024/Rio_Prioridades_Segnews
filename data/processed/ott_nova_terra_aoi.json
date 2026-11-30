@@ -55,6 +55,28 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-11-29T18:45:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Inhaúma",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8734976,
+    "lng": -43.2786275,
+    "address": "Beco José Maria, 12",
+    "fetched_at": "2026-11-30T00:06:00.360975+00:00"
+  },
+  {
+    "datetime": "2026-11-29T18:42:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Engenho da Rainha",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.865215,
+    "lng": -43.2970248,
+    "address": "Rua Flora Rica, 39",
+    "fetched_at": "2026-11-30T00:06:00.360981+00:00"
+  },
+  {
     "datetime": "2026-11-29T10:05:00+00:00",
     "type": "Disparos ouvidos",
     "neighborhood": "Irajá",
