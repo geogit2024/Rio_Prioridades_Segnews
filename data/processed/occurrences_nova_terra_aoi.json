@@ -12327,5 +12327,54 @@
       }
     ],
     "animalVictims": []
+  },
+  {
+    "id": "7e06a4aa-7eff-4b94-8028-eca9c91653f3",
+    "documentNumber": 80033,
+    "address": "R. Joaquim Palhares - Estácio, Rio de Janeiro - RJ, 20260-080, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "901e52d2-7012-48b3-b2c6-05bf333c8602",
+      "name": "ESTACIO"
+    },
+    "subNeighborhood": null,
+    "locality": null,
+    "latitude": "-22.914332478635675",
+    "longitude": "-43.207492195516544",
+    "date": "2026-11-28T00:00:00.000Z",
+    "policeAction": true,
+    "agentPresence": true,
+    "relatedRecord": "",
+    "contextInfo": {
+      "mainReason": {
+        "id": "2c6503b4-f65a-4d16-b33a-46535fa80d05",
+        "name": "Tentativa/Roubo de cargas"
+      },
+      "complementaryReasons": [
+        {
+          "id": "86b1d37b-f955-4015-9d63-3c210a845e5e",
+          "name": "Ação policial"
+        }
+      ],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": "SP"
+    },
+    "transports": [],
+    "victims": [],
+    "animalVictims": []
   }
 ]
