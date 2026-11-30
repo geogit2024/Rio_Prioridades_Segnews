@@ -55,6 +55,39 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-11-30T04:22:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8246722,
+    "lng": -43.288844,
+    "address": "Rua Pindaí, 148",
+    "fetched_at": "2026-11-30T08:07:59.928953+00:00"
+  },
+  {
+    "datetime": "2026-11-30T04:18:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8262925,
+    "lng": -43.2862495,
+    "address": "Praça Anhanga, 527",
+    "fetched_at": "2026-11-30T08:07:59.928968+00:00"
+  },
+  {
+    "datetime": "2026-11-30T02:57:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Rio Comprido",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9250294,
+    "lng": -43.2105185,
+    "address": "Rua do Bispo, 29",
+    "fetched_at": "2026-11-30T08:07:59.928982+00:00"
+  },
+  {
     "datetime": "2026-11-29T18:45:00+00:00",
     "type": "Disparos ouvidos",
     "neighborhood": "Inhaúma",
