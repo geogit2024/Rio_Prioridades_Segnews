@@ -12202,8 +12202,18 @@
         "id": "86b1d37b-f955-4015-9d63-3c210a845e5e",
         "name": "Ação policial"
       },
-      "complementaryReasons": [],
-      "clippings": [],
+      "complementaryReasons": [
+        {
+          "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+          "name": "Não identificado"
+        }
+      ],
+      "clippings": [
+        {
+          "id": "c66e84d4-94a5-4faa-ba30-15546c5d850b",
+          "name": "Tiros de Helicóptero"
+        }
+      ],
       "massacre": false,
       "policeUnit": "NI"
     },
@@ -12369,7 +12379,12 @@
           "name": "Ação policial"
         }
       ],
-      "clippings": [],
+      "clippings": [
+        {
+          "id": "bff2b899-5682-426c-bd27-e78b1c9b6e8c",
+          "name": "Perseguição"
+        }
+      ],
       "massacre": false,
       "policeUnit": "SP"
     },
