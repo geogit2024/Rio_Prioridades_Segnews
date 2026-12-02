@@ -11922,73 +11922,6 @@
         "unit": ""
       },
       {
-        "id": "cf555593-6ad3-4b39-8cae-2f00fa607f27",
-        "occurrenceId": "5c1bbd7f-f5f2-4617-8db6-7293e5ffa78c",
-        "type": "People",
-        "situation": "Wounded",
-        "circumstances": [
-          {
-            "id": "b44d4f46-e7e4-4822-a42e-660927796731",
-            "name": "Bala perdida",
-            "type": "both"
-          }
-        ],
-        "deathDate": null,
-        "personType": "Civilian",
-        "age": 25,
-        "ageGroup": {
-          "id": "1247dd9f-6796-495f-91c4-ca8d6db45c5e",
-          "name": "Adulto"
-        },
-        "genre": {
-          "id": "bd0504ee-e0b5-4ae1-ae12-b6d9c61802e1",
-          "name": "Homem cis"
-        },
-        "race": "Negra",
-        "place": {
-          "id": "9c529129-7c1f-4654-9eb7-09c9ece8c5c0",
-          "name": "Barbearia"
-        },
-        "serviceStatus": {
-          "id": "6d1bb29f-fd69-46ea-bf21-600c85d95f1a",
-          "name": "Em serviço",
-          "type": "Servico"
-        },
-        "qualifications": [
-          {
-            "id": "9667590b-9374-4484-9c68-ecf0181b9184",
-            "name": "Outros",
-            "type": "Servico"
-          }
-        ],
-        "politicalPosition": {
-          "id": "84bb4841-1cac-4592-ba57-21714aa84454",
-          "name": "Não se aplica",
-          "type": "Politico"
-        },
-        "politicalStatus": {
-          "id": "5238a823-cab9-47f5-85bc-34b810ae0d71",
-          "name": "Não se aplica",
-          "type": "Politico"
-        },
-        "partie": null,
-        "coorporation": {
-          "id": "52e03783-cb08-49b5-8635-0d462773e250",
-          "name": "Não se aplica"
-        },
-        "agentPosition": {
-          "id": "c27a6a83-bea5-4699-b6d9-2b1be0372701",
-          "name": "Não se aplica",
-          "type": "Agente"
-        },
-        "agentStatus": {
-          "id": "940eb1bd-6f7f-4f73-9d6e-b44eb4fdd791",
-          "name": "Não se aplica",
-          "type": "Agente"
-        },
-        "unit": ""
-      },
-      {
         "id": "8852f24d-d3ce-420c-9890-7c60bc51b3af",
         "occurrenceId": "5c1bbd7f-f5f2-4617-8db6-7293e5ffa78c",
         "type": "People",
@@ -12026,6 +11959,73 @@
             "id": "12d2604d-f769-41ed-92a1-83cacc0d7205",
             "name": "Não identificado",
             "type": ""
+          }
+        ],
+        "politicalPosition": {
+          "id": "84bb4841-1cac-4592-ba57-21714aa84454",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "politicalStatus": {
+          "id": "5238a823-cab9-47f5-85bc-34b810ae0d71",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "partie": null,
+        "coorporation": {
+          "id": "52e03783-cb08-49b5-8635-0d462773e250",
+          "name": "Não se aplica"
+        },
+        "agentPosition": {
+          "id": "c27a6a83-bea5-4699-b6d9-2b1be0372701",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "agentStatus": {
+          "id": "940eb1bd-6f7f-4f73-9d6e-b44eb4fdd791",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "unit": ""
+      },
+      {
+        "id": "cf555593-6ad3-4b39-8cae-2f00fa607f27",
+        "occurrenceId": "5c1bbd7f-f5f2-4617-8db6-7293e5ffa78c",
+        "type": "People",
+        "situation": "Wounded",
+        "circumstances": [
+          {
+            "id": "b44d4f46-e7e4-4822-a42e-660927796731",
+            "name": "Bala perdida",
+            "type": "both"
+          }
+        ],
+        "deathDate": null,
+        "personType": "Civilian",
+        "age": 25,
+        "ageGroup": {
+          "id": "1247dd9f-6796-495f-91c4-ca8d6db45c5e",
+          "name": "Adulto"
+        },
+        "genre": {
+          "id": "bd0504ee-e0b5-4ae1-ae12-b6d9c61802e1",
+          "name": "Homem cis"
+        },
+        "race": "Negra",
+        "place": {
+          "id": "9c529129-7c1f-4654-9eb7-09c9ece8c5c0",
+          "name": "Barbearia"
+        },
+        "serviceStatus": {
+          "id": "6d1bb29f-fd69-46ea-bf21-600c85d95f1a",
+          "name": "Em serviço",
+          "type": "Servico"
+        },
+        "qualifications": [
+          {
+            "id": "9667590b-9374-4484-9c68-ecf0181b9184",
+            "name": "Outros",
+            "type": "Servico"
           }
         ],
         "politicalPosition": {
@@ -12387,6 +12387,105 @@
       ],
       "massacre": false,
       "policeUnit": "SP"
+    },
+    "transports": [],
+    "victims": [],
+    "animalVictims": []
+  },
+  {
+    "id": "6dece276-1c73-4617-9f07-835f9a85bc92",
+    "documentNumber": 80048,
+    "address": "Morro do Andaraí - Andaraí, Rio de Janeiro, RJ, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "c4d3a042-9414-4585-af7e-21220079971e",
+      "name": "ANDARAI"
+    },
+    "subNeighborhood": null,
+    "locality": {
+      "id": "7cb20856-07ce-40f5-9025-4b7e4017d0df",
+      "name": "MORRO DO ANDARAI"
+    },
+    "latitude": "-22.933521434452004",
+    "longitude": "-43.25851099126282",
+    "date": "2026-12-01T00:09:00.000Z",
+    "policeAction": false,
+    "agentPresence": false,
+    "relatedRecord": null,
+    "contextInfo": {
+      "mainReason": {
+        "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+        "name": "Não identificado"
+      },
+      "complementaryReasons": [],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": null
+    },
+    "transports": [],
+    "victims": [],
+    "animalVictims": []
+  },
+  {
+    "id": "238bb527-e107-4758-8e7c-61df681135b4",
+    "documentNumber": 80050,
+    "address": "Morro do Andaraí - Andaraí, Rio de Janeiro - RJ, 20531-490, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "c4d3a042-9414-4585-af7e-21220079971e",
+      "name": "ANDARAI"
+    },
+    "subNeighborhood": null,
+    "locality": {
+      "id": "7cb20856-07ce-40f5-9025-4b7e4017d0df",
+      "name": "MORRO DO ANDARAI"
+    },
+    "latitude": "-22.933568432468146",
+    "longitude": "-43.25820207329407",
+    "date": "2026-12-01T04:30:00.000Z",
+    "policeAction": true,
+    "agentPresence": true,
+    "relatedRecord": "",
+    "contextInfo": {
+      "mainReason": {
+        "id": "b70c8ccc-3c64-4189-8381-66b810a9797d",
+        "name": "Operação policial"
+      },
+      "complementaryReasons": [
+        {
+          "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+          "name": "Não identificado"
+        }
+      ],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": "PM (6 BPM, 1 CPA)"
     },
     "transports": [],
     "victims": [],
