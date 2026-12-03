@@ -11788,73 +11788,6 @@
     ],
     "victims": [
       {
-        "id": "c911937b-e6b5-424e-b506-623b6ba67b81",
-        "occurrenceId": "5c1bbd7f-f5f2-4617-8db6-7293e5ffa78c",
-        "type": "People",
-        "situation": "Wounded",
-        "circumstances": [
-          {
-            "id": "b44d4f46-e7e4-4822-a42e-660927796731",
-            "name": "Bala perdida",
-            "type": "both"
-          }
-        ],
-        "deathDate": null,
-        "personType": "Civilian",
-        "age": 22,
-        "ageGroup": {
-          "id": "1247dd9f-6796-495f-91c4-ca8d6db45c5e",
-          "name": "Adulto"
-        },
-        "genre": {
-          "id": "cd8372e3-a8bf-4e61-85b4-cbb62e13bb36",
-          "name": "Mulher cis"
-        },
-        "race": "Negra",
-        "place": {
-          "id": "e5c2090b-694f-4ff9-8f53-66a496193319",
-          "name": "Sem identificação"
-        },
-        "serviceStatus": {
-          "id": "7304cf1f-f7a3-4108-87b8-edf8f99a56c0",
-          "name": "Não se aplica",
-          "type": "Servico"
-        },
-        "qualifications": [
-          {
-            "id": "d8bf83c0-4cc3-4202-82ea-7dc84cd0d9fb",
-            "name": "Gestante",
-            "type": ""
-          }
-        ],
-        "politicalPosition": {
-          "id": "84bb4841-1cac-4592-ba57-21714aa84454",
-          "name": "Não se aplica",
-          "type": "Politico"
-        },
-        "politicalStatus": {
-          "id": "5238a823-cab9-47f5-85bc-34b810ae0d71",
-          "name": "Não se aplica",
-          "type": "Politico"
-        },
-        "partie": null,
-        "coorporation": {
-          "id": "52e03783-cb08-49b5-8635-0d462773e250",
-          "name": "Não se aplica"
-        },
-        "agentPosition": {
-          "id": "c27a6a83-bea5-4699-b6d9-2b1be0372701",
-          "name": "Não se aplica",
-          "type": "Agente"
-        },
-        "agentStatus": {
-          "id": "940eb1bd-6f7f-4f73-9d6e-b44eb4fdd791",
-          "name": "Não se aplica",
-          "type": "Agente"
-        },
-        "unit": ""
-      },
-      {
         "id": "d55da8c0-a0a8-46c8-8e94-4d88c758db56",
         "occurrenceId": "5c1bbd7f-f5f2-4617-8db6-7293e5ffa78c",
         "type": "People",
@@ -11989,7 +11922,7 @@
         "unit": ""
       },
       {
-        "id": "cf555593-6ad3-4b39-8cae-2f00fa607f27",
+        "id": "c911937b-e6b5-424e-b506-623b6ba67b81",
         "occurrenceId": "5c1bbd7f-f5f2-4617-8db6-7293e5ffa78c",
         "type": "People",
         "situation": "Wounded",
@@ -12001,6 +11934,73 @@
           }
         ],
         "deathDate": null,
+        "personType": "Civilian",
+        "age": 22,
+        "ageGroup": {
+          "id": "1247dd9f-6796-495f-91c4-ca8d6db45c5e",
+          "name": "Adulto"
+        },
+        "genre": {
+          "id": "cd8372e3-a8bf-4e61-85b4-cbb62e13bb36",
+          "name": "Mulher cis"
+        },
+        "race": "Negra",
+        "place": {
+          "id": "e5c2090b-694f-4ff9-8f53-66a496193319",
+          "name": "Sem identificação"
+        },
+        "serviceStatus": {
+          "id": "7304cf1f-f7a3-4108-87b8-edf8f99a56c0",
+          "name": "Não se aplica",
+          "type": "Servico"
+        },
+        "qualifications": [
+          {
+            "id": "d8bf83c0-4cc3-4202-82ea-7dc84cd0d9fb",
+            "name": "Gestante",
+            "type": ""
+          }
+        ],
+        "politicalPosition": {
+          "id": "84bb4841-1cac-4592-ba57-21714aa84454",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "politicalStatus": {
+          "id": "5238a823-cab9-47f5-85bc-34b810ae0d71",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "partie": null,
+        "coorporation": {
+          "id": "52e03783-cb08-49b5-8635-0d462773e250",
+          "name": "Não se aplica"
+        },
+        "agentPosition": {
+          "id": "c27a6a83-bea5-4699-b6d9-2b1be0372701",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "agentStatus": {
+          "id": "940eb1bd-6f7f-4f73-9d6e-b44eb4fdd791",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "unit": ""
+      },
+      {
+        "id": "cf555593-6ad3-4b39-8cae-2f00fa607f27",
+        "occurrenceId": "5c1bbd7f-f5f2-4617-8db6-7293e5ffa78c",
+        "type": "People",
+        "situation": "Dead",
+        "circumstances": [
+          {
+            "id": "b44d4f46-e7e4-4822-a42e-660927796731",
+            "name": "Bala perdida",
+            "type": "both"
+          }
+        ],
+        "deathDate": "2026-12-03T14:00:00.000Z",
         "personType": "Civilian",
         "age": 25,
         "ageGroup": {
