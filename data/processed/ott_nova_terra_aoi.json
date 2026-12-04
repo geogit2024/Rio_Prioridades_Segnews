@@ -55,6 +55,127 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-04T01:54:00+00:00",
+    "type": "Falta de luz",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8272298,
+    "lng": -43.282735,
+    "address": "Rua Tiboim, 495",
+    "fetched_at": "2026-12-04T07:02:28.084014+00:00"
+  },
+  {
+    "datetime": "2026-12-04T01:41:00+00:00",
+    "type": "Falta de luz",
+    "neighborhood": "Vila da Penha",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8459975,
+    "lng": -43.3174432,
+    "address": "Rua Poacu, 146",
+    "fetched_at": "2026-12-04T07:02:28.084029+00:00"
+  },
+  {
+    "datetime": "2026-12-04T01:39:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Engenho Novo",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9153804,
+    "lng": -43.2696963,
+    "address": "AutoEstrada Grajaú",
+    "fetched_at": "2026-12-04T07:02:28.084042+00:00"
+  },
+  {
+    "datetime": "2026-12-04T01:21:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Vila Isabel",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9133812,
+    "lng": -43.2525097,
+    "address": "Rua Senador Nabuco, 248",
+    "fetched_at": "2026-12-04T07:02:28.084054+00:00"
+  },
+  {
+    "datetime": "2026-12-03T21:46:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Manguinhos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8870552,
+    "lng": -43.2323021,
+    "address": "Avenida Brasil, 104",
+    "fetched_at": "2026-12-04T07:02:28.084101+00:00"
+  },
+  {
+    "datetime": "2026-12-03T19:20:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Rio Comprido",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9177336,
+    "lng": -43.2091276,
+    "address": "Rua Aristídes Lôbo, 35",
+    "fetched_at": "2026-12-04T07:02:28.084155+00:00"
+  },
+  {
+    "datetime": "2026-12-03T16:52:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Piedade",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8811098,
+    "lng": -43.308721,
+    "address": "Rua Antônio Vargas, 157",
+    "fetched_at": "2026-12-04T07:02:28.084166+00:00"
+  },
+  {
+    "datetime": "2026-12-03T14:37:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Cordovil",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8239006,
+    "lng": -43.3010908,
+    "address": "Rua Dourados, 6a",
+    "fetched_at": "2026-12-04T07:02:28.084176+00:00"
+  },
+  {
+    "datetime": "2026-12-03T11:50:00+00:00",
+    "type": "Utilidade Pública",
+    "neighborhood": "Lins de Vasconcelos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9127246,
+    "lng": -43.2825407,
+    "address": "Rua Heráclito Graça, 546",
+    "fetched_at": "2026-12-04T07:02:28.084239+00:00"
+  },
+  {
+    "datetime": "2026-12-03T11:45:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Rio Comprido",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9177336,
+    "lng": -43.2091276,
+    "address": "Rua Aristídes Lôbo, 35",
+    "fetched_at": "2026-12-04T07:02:28.084250+00:00"
+  },
+  {
+    "datetime": "2026-12-03T11:45:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Tijuca",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9208705,
+    "lng": -43.2150763,
+    "address": "Rua do Bispo, 311",
+    "fetched_at": "2026-12-04T07:02:28.084261+00:00"
+  },
+  {
     "datetime": "2026-12-03T02:04:00+00:00",
     "type": "Falta de luz",
     "neighborhood": "Ramos",
