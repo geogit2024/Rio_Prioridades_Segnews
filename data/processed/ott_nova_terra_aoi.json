@@ -55,6 +55,61 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-04T19:20:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8303317,
+    "lng": -43.2931512,
+    "address": "Rua Itabira, S/N",
+    "fetched_at": "2026-12-04T22:55:47.561429+00:00"
+  },
+  {
+    "datetime": "2026-12-04T19:04:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Cordovil",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8239006,
+    "lng": -43.3010908,
+    "address": "Rua Dourados, 6a",
+    "fetched_at": "2026-12-04T22:55:47.561439+00:00"
+  },
+  {
+    "datetime": "2026-12-04T19:03:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Vigário Geral",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8081825,
+    "lng": -43.3036695,
+    "address": "Rua Bulhões Marcial, 785",
+    "fetched_at": "2026-12-04T22:55:47.561448+00:00"
+  },
+  {
+    "datetime": "2026-12-04T14:57:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8262925,
+    "lng": -43.2862495,
+    "address": "Praça Anhanga, 527",
+    "fetched_at": "2026-12-04T22:55:47.561520+00:00"
+  },
+  {
+    "datetime": "2026-12-04T13:24:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Penha Circular",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8163483,
+    "lng": -43.2756872,
+    "address": "Rua da Farinha, 736",
+    "fetched_at": "2026-12-04T22:55:47.561560+00:00"
+  },
+  {
     "datetime": "2026-12-04T08:33:00+00:00",
     "type": "Falta de luz",
     "neighborhood": "Brás de Pina",
