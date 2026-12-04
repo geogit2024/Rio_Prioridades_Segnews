@@ -55,6 +55,28 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-04T08:33:00+00:00",
+    "type": "Falta de luz",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8261999,
+    "lng": -43.2886612,
+    "address": "Avenida Arapogi, 686",
+    "fetched_at": "2026-12-04T15:53:56.367067+00:00"
+  },
+  {
+    "datetime": "2026-12-04T07:26:00+00:00",
+    "type": "Operação Policial",
+    "neighborhood": "Lins de Vasconcelos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9139799,
+    "lng": -43.28353,
+    "address": "Rua César Zama, 185",
+    "fetched_at": "2026-12-04T15:53:56.367091+00:00"
+  },
+  {
     "datetime": "2026-12-04T01:54:00+00:00",
     "type": "Falta de luz",
     "neighborhood": "Brás de Pina",
