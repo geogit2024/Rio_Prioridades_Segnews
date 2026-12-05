@@ -55,6 +55,28 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-04T23:03:00+00:00",
+    "type": "Utilidade Pública",
+    "neighborhood": "Maré",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8661431,
+    "lng": -43.2400438,
+    "address": "Avenida Bento Ribeiro Dantas, 436",
+    "fetched_at": "2026-12-05T04:00:37.729942+00:00"
+  },
+  {
+    "datetime": "2026-12-04T22:59:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Andaraí",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.922329,
+    "lng": -43.2477454,
+    "address": "Rua Maxwell, 443",
+    "fetched_at": "2026-12-05T04:00:37.729952+00:00"
+  },
+  {
     "datetime": "2026-12-04T19:20:00+00:00",
     "type": "Tiroteio",
     "neighborhood": "Brás de Pina",
