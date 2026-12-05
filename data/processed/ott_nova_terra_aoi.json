@@ -55,6 +55,50 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-05T17:17:00+00:00",
+    "type": "Utilidade Pública",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8158921,
+    "lng": -43.2895198,
+    "address": "Avenida Brasil, 320",
+    "fetched_at": "2026-12-05T21:22:13.524674+00:00"
+  },
+  {
+    "datetime": "2026-12-05T15:58:00+00:00",
+    "type": "Incêndio",
+    "neighborhood": "Inhaúma",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8640106,
+    "lng": -43.2728435,
+    "address": "Rua Vista Alegre, 10",
+    "fetched_at": "2026-12-05T21:22:13.524722+00:00"
+  },
+  {
+    "datetime": "2026-12-05T13:23:00+00:00",
+    "type": "Toque de recolher",
+    "neighborhood": "Andaraí",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9297934,
+    "lng": -43.2535174,
+    "address": "Rua Leopoldo, 610",
+    "fetched_at": "2026-12-05T21:22:13.524757+00:00"
+  },
+  {
+    "datetime": "2026-12-05T10:19:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Tijuca",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.935,
+    "lng": -43.2538889,
+    "address": "Travessa Meireles, 6",
+    "fetched_at": "2026-12-05T21:22:13.524768+00:00"
+  },
+  {
     "datetime": "2026-12-04T23:03:00+00:00",
     "type": "Utilidade Pública",
     "neighborhood": "Maré",
