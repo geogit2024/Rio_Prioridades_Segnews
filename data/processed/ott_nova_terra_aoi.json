@@ -55,6 +55,17 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-06T04:34:00+00:00",
+    "type": "Utilidade Pública",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8227896,
+    "lng": -43.2823536,
+    "address": "Rua Castelo Branco, 58",
+    "fetched_at": "2026-12-06T10:52:58.760963+00:00"
+  },
+  {
     "datetime": "2026-12-05T17:17:00+00:00",
     "type": "Utilidade Pública",
     "neighborhood": "Brás de Pina",
