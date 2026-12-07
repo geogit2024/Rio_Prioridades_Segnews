@@ -55,6 +55,105 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-07T20:20:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Penha",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8361906,
+    "lng": -43.2759767,
+    "address": "Avenida Montevideu, 900",
+    "fetched_at": "2026-12-07T23:28:26.275918+00:00"
+  },
+  {
+    "datetime": "2026-12-07T20:18:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Parada de Lucas",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.81665,
+    "lng": -43.30091,
+    "address": "Estação Parada de Lucas",
+    "fetched_at": "2026-12-07T23:28:26.275941+00:00"
+  },
+  {
+    "datetime": "2026-12-07T20:16:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Cordovil",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8239006,
+    "lng": -43.3010908,
+    "address": "Rua Dourados, 6a",
+    "fetched_at": "2026-12-07T23:28:26.275951+00:00"
+  },
+  {
+    "datetime": "2026-12-07T15:37:00+00:00",
+    "type": "Utilidade Pública",
+    "neighborhood": "Água Santa",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.907224,
+    "lng": -43.3070094,
+    "address": "Linha Amarela, 160",
+    "fetched_at": "2026-12-07T23:28:26.276001+00:00"
+  },
+  {
+    "datetime": "2026-12-07T14:36:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Méier",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9128722,
+    "lng": -43.2845323,
+    "address": "Rua Vilela Tavares, 421",
+    "fetched_at": "2026-12-07T23:28:26.276007+00:00"
+  },
+  {
+    "datetime": "2026-12-07T13:29:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Ramos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8565067,
+    "lng": -43.2596889,
+    "address": "Rua Uranos, 945",
+    "fetched_at": "2026-12-07T23:28:26.276013+00:00"
+  },
+  {
+    "datetime": "2026-12-07T10:28:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Engenho da Rainha",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.864953698411,
+    "lng": -43.29638151707,
+    "address": "Estrada Velha da Pavuna, 700",
+    "fetched_at": "2026-12-07T23:28:26.276019+00:00"
+  },
+  {
+    "datetime": "2026-12-07T08:27:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Caju",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8735493,
+    "lng": -43.2373155,
+    "address": "Avenida Canal Dois, 738",
+    "fetched_at": "2026-12-07T23:28:26.276030+00:00"
+  },
+  {
+    "datetime": "2026-12-07T08:10:00+00:00",
+    "type": "Utilidade Pública",
+    "neighborhood": "Cidade Universitária",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8628536,
+    "lng": -43.2263053,
+    "address": "Avenida Pedro Calmon, 89",
+    "fetched_at": "2026-12-07T23:28:26.276035+00:00"
+  },
+  {
     "datetime": "2026-12-07T00:06:00+00:00",
     "type": "Disparos ouvidos",
     "neighborhood": "Lins de Vasconcelos",
