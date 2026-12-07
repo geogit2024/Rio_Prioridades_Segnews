@@ -55,6 +55,17 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-07T00:06:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Lins de Vasconcelos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9111876,
+    "lng": -43.2819769,
+    "address": "Rua Ernestina, 7",
+    "fetched_at": "2026-12-07T09:46:08.933486+00:00"
+  },
+  {
     "datetime": "2026-12-06T04:34:00+00:00",
     "type": "Utilidade Pública",
     "neighborhood": "Brás de Pina",
