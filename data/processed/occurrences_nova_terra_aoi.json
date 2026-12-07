@@ -12613,7 +12613,7 @@
     "locality": null,
     "latitude": "-22.8518544",
     "longitude": "-43.2744071",
-    "date": "2026-12-04T15:00:00.000Z",
+    "date": "2026-12-04T15:30:00.000Z",
     "policeAction": true,
     "agentPresence": true,
     "relatedRecord": "",
@@ -12658,8 +12658,8 @@
           "name": "Sem identificação"
         },
         "serviceStatus": {
-          "id": "526e2e79-bbc7-48a0-9858-fd05084fedd7",
-          "name": "Não identificado",
+          "id": "6d1bb29f-fd69-46ea-bf21-600c85d95f1a",
+          "name": "Em serviço",
           "type": "Servico"
         },
         "qualifications": [
