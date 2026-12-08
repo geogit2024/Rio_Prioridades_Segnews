@@ -55,6 +55,72 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-08T00:07:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Bonsucesso",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.86185,
+    "lng": -43.2546639,
+    "address": "Rua Cardoso de Morais, 201",
+    "fetched_at": "2026-12-08T08:27:24.092853+00:00"
+  },
+  {
+    "datetime": "2026-12-07T23:08:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Engenho de Dentro",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.89547,
+    "lng": -43.29372,
+    "address": "Rua Arquias Cordeiro",
+    "fetched_at": "2026-12-08T08:27:24.092891+00:00"
+  },
+  {
+    "datetime": "2026-12-07T22:40:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Ramos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8580898,
+    "lng": -43.2571288,
+    "address": "Rua Costa Mendes, 7",
+    "fetched_at": "2026-12-08T08:27:24.092917+00:00"
+  },
+  {
+    "datetime": "2026-12-07T20:53:00+00:00",
+    "type": "Toque de recolher",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8344389,
+    "lng": -43.3027813,
+    "address": "Estrada do Quitungo, 1267",
+    "fetched_at": "2026-12-08T08:27:24.092931+00:00"
+  },
+  {
+    "datetime": "2026-12-07T20:52:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Cordovil",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8265798,
+    "lng": -43.3004059,
+    "address": "Rua Antônio João, 465",
+    "fetched_at": "2026-12-08T08:27:24.092937+00:00"
+  },
+  {
+    "datetime": "2026-12-07T20:36:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8344389,
+    "lng": -43.3027813,
+    "address": "Estrada do Quitungo, 1267",
+    "fetched_at": "2026-12-08T08:27:24.092945+00:00"
+  },
+  {
     "datetime": "2026-12-07T20:20:00+00:00",
     "type": "Tiroteio",
     "neighborhood": "Penha",
