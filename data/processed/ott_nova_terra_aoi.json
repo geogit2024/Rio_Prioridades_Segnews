@@ -55,6 +55,50 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-08T17:41:00+00:00",
+    "type": "Perseguição Policial",
+    "neighborhood": "Manguinhos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8636832,
+    "lng": -43.2480472,
+    "address": "Avenida Brasil, 177",
+    "fetched_at": "2026-12-08T20:42:48.725274+00:00"
+  },
+  {
+    "datetime": "2026-12-08T17:07:00+00:00",
+    "type": "Utilidade Pública",
+    "neighborhood": "Bonsucesso",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8650248,
+    "lng": -43.2501587,
+    "address": "Avenida Roma, 314",
+    "fetched_at": "2026-12-08T20:42:48.725307+00:00"
+  },
+  {
+    "datetime": "2026-12-08T12:40:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Vila da Penha",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8409216,
+    "lng": -43.3121766,
+    "address": "Rua Engenheiro Lafayette Stockler, 998",
+    "fetched_at": "2026-12-08T20:42:48.725385+00:00"
+  },
+  {
+    "datetime": "2026-12-08T12:19:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Irajá",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8491753,
+    "lng": -43.3235182,
+    "address": "Rua Urucará, 91",
+    "fetched_at": "2026-12-08T20:42:48.725418+00:00"
+  },
+  {
     "datetime": "2026-12-08T00:07:00+00:00",
     "type": "Assalto",
     "neighborhood": "Bonsucesso",
