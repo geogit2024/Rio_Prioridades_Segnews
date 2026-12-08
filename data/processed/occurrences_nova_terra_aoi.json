@@ -12590,7 +12590,7 @@
   {
     "id": "0f8d5e47-c953-4459-ac9c-b96a5974d476",
     "documentNumber": 80102,
-    "address": "Rua Jorge Martins - Olaria, Rio de Janeiro - RJ, Brasil",
+    "address": "Estr. de Itararé, Complexo do Alemão, Rio de Janeiro - RJ, 21061-240, Brasil",
     "state": {
       "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
       "name": "Rio de Janeiro"
@@ -12606,13 +12606,13 @@
       "name": "Rio de Janeiro"
     },
     "neighborhood": {
-      "id": "be84622a-94a7-4f25-8700-50424f781ccf",
-      "name": "OLARIA"
+      "id": "dbc9f145-a40c-4e4e-a6a9-72b5c19036e3",
+      "name": "COMPLEXO DO ALEMAO"
     },
     "subNeighborhood": null,
     "locality": null,
-    "latitude": "-22.8518544",
-    "longitude": "-43.2744071",
+    "latitude": "-22.861810322755105",
+    "longitude": "-43.267794158960776",
     "date": "2026-12-04T15:30:00.000Z",
     "policeAction": true,
     "agentPresence": true,
@@ -12622,7 +12622,12 @@
         "id": "86b1d37b-f955-4015-9d63-3c210a845e5e",
         "name": "Ação policial"
       },
-      "complementaryReasons": [],
+      "complementaryReasons": [
+        {
+          "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+          "name": "Não identificado"
+        }
+      ],
       "clippings": [],
       "massacre": false,
       "policeUnit": "PC (DRF)"
@@ -12654,8 +12659,8 @@
         },
         "race": "Negra",
         "place": {
-          "id": "e5c2090b-694f-4ff9-8f53-66a496193319",
-          "name": "Sem identificação"
+          "id": "569b9fec-0fee-42c8-8a71-67fececbd3e4",
+          "name": "Outros"
         },
         "serviceStatus": {
           "id": "6d1bb29f-fd69-46ea-bf21-600c85d95f1a",
@@ -12667,6 +12672,299 @@
             "id": "a7fb8385-de5f-428b-a9d8-433d9bf630cf",
             "name": "Entregador / Motoboy",
             "type": "Servico"
+          }
+        ],
+        "politicalPosition": {
+          "id": "84bb4841-1cac-4592-ba57-21714aa84454",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "politicalStatus": {
+          "id": "5238a823-cab9-47f5-85bc-34b810ae0d71",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "partie": null,
+        "coorporation": {
+          "id": "52e03783-cb08-49b5-8635-0d462773e250",
+          "name": "Não se aplica"
+        },
+        "agentPosition": {
+          "id": "c27a6a83-bea5-4699-b6d9-2b1be0372701",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "agentStatus": {
+          "id": "940eb1bd-6f7f-4f73-9d6e-b44eb4fdd791",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "unit": ""
+      }
+    ],
+    "animalVictims": []
+  },
+  {
+    "id": "2ecdce01-15be-4989-a67d-0fbbd6d4b99f",
+    "documentNumber": 80124,
+    "address": "Rua Uranos - Ramos, Rio de Janeiro - RJ, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "8940a181-cca7-4a3c-ac13-64ac414743c5",
+      "name": "RAMOS"
+    },
+    "subNeighborhood": null,
+    "locality": null,
+    "latitude": "-22.8556733",
+    "longitude": "-43.259801",
+    "date": "2026-12-07T13:30:00.000Z",
+    "policeAction": false,
+    "agentPresence": false,
+    "relatedRecord": "",
+    "contextInfo": {
+      "mainReason": {
+        "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+        "name": "Não identificado"
+      },
+      "complementaryReasons": [],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": ""
+    },
+    "transports": [],
+    "victims": [],
+    "animalVictims": []
+  },
+  {
+    "id": "fb3bbf14-5b3f-4a1f-a53c-54fc6cb4441a",
+    "documentNumber": 80125,
+    "address": "Favela Dourados - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "abb9ba0a-5915-4ba4-9ed6-037679beb45b",
+      "name": "CORDOVIL"
+    },
+    "subNeighborhood": null,
+    "locality": {
+      "id": "1e7604b1-52ad-4e8a-8bc1-6a935e2d71e4",
+      "name": "FAVELA DOURADOS"
+    },
+    "latitude": "-22.82650326",
+    "longitude": "-43.29951507",
+    "date": "2026-12-07T20:15:00.000Z",
+    "policeAction": false,
+    "agentPresence": false,
+    "relatedRecord": "",
+    "contextInfo": {
+      "mainReason": {
+        "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+        "name": "Não identificado"
+      },
+      "complementaryReasons": [],
+      "clippings": [],
+      "massacre": true,
+      "policeUnit": ""
+    },
+    "transports": [],
+    "victims": [
+      {
+        "id": "01a3cc59-2923-42e2-9d55-ff59eb78ec11",
+        "occurrenceId": "fb3bbf14-5b3f-4a1f-a53c-54fc6cb4441a",
+        "type": "People",
+        "situation": "Dead",
+        "circumstances": [
+          {
+            "id": "24faf824-6836-4478-a56d-f4f4e070156b",
+            "name": "Chacina",
+            "type": "human"
+          }
+        ],
+        "deathDate": "2026-12-07T20:15:00.000Z",
+        "personType": "Civilian",
+        "age": null,
+        "ageGroup": {
+          "id": "1247dd9f-6796-495f-91c4-ca8d6db45c5e",
+          "name": "Adulto"
+        },
+        "genre": {
+          "id": "bd0504ee-e0b5-4ae1-ae12-b6d9c61802e1",
+          "name": "Homem cis"
+        },
+        "race": "Não identificado",
+        "place": {
+          "id": "e5c2090b-694f-4ff9-8f53-66a496193319",
+          "name": "Sem identificação"
+        },
+        "serviceStatus": {
+          "id": "7304cf1f-f7a3-4108-87b8-edf8f99a56c0",
+          "name": "Não se aplica",
+          "type": "Servico"
+        },
+        "qualifications": [
+          {
+            "id": "bd5a520b-cfde-48b5-bb85-a9fa40b3a248",
+            "name": "PPTE",
+            "type": ""
+          }
+        ],
+        "politicalPosition": {
+          "id": "84bb4841-1cac-4592-ba57-21714aa84454",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "politicalStatus": {
+          "id": "5238a823-cab9-47f5-85bc-34b810ae0d71",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "partie": null,
+        "coorporation": {
+          "id": "52e03783-cb08-49b5-8635-0d462773e250",
+          "name": "Não se aplica"
+        },
+        "agentPosition": {
+          "id": "c27a6a83-bea5-4699-b6d9-2b1be0372701",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "agentStatus": {
+          "id": "940eb1bd-6f7f-4f73-9d6e-b44eb4fdd791",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "unit": ""
+      },
+      {
+        "id": "5ec27d6b-667b-4a25-842f-b9f3a67b59d2",
+        "occurrenceId": "fb3bbf14-5b3f-4a1f-a53c-54fc6cb4441a",
+        "type": "People",
+        "situation": "Dead",
+        "circumstances": [
+          {
+            "id": "24faf824-6836-4478-a56d-f4f4e070156b",
+            "name": "Chacina",
+            "type": "human"
+          }
+        ],
+        "deathDate": "2026-12-07T20:15:00.000Z",
+        "personType": "Civilian",
+        "age": null,
+        "ageGroup": {
+          "id": "1247dd9f-6796-495f-91c4-ca8d6db45c5e",
+          "name": "Adulto"
+        },
+        "genre": {
+          "id": "bd0504ee-e0b5-4ae1-ae12-b6d9c61802e1",
+          "name": "Homem cis"
+        },
+        "race": "Não identificado",
+        "place": {
+          "id": "e5c2090b-694f-4ff9-8f53-66a496193319",
+          "name": "Sem identificação"
+        },
+        "serviceStatus": {
+          "id": "7304cf1f-f7a3-4108-87b8-edf8f99a56c0",
+          "name": "Não se aplica",
+          "type": "Servico"
+        },
+        "qualifications": [
+          {
+            "id": "12d2604d-f769-41ed-92a1-83cacc0d7205",
+            "name": "Não identificado",
+            "type": ""
+          }
+        ],
+        "politicalPosition": {
+          "id": "84bb4841-1cac-4592-ba57-21714aa84454",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "politicalStatus": {
+          "id": "5238a823-cab9-47f5-85bc-34b810ae0d71",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "partie": null,
+        "coorporation": {
+          "id": "52e03783-cb08-49b5-8635-0d462773e250",
+          "name": "Não se aplica"
+        },
+        "agentPosition": {
+          "id": "c27a6a83-bea5-4699-b6d9-2b1be0372701",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "agentStatus": {
+          "id": "940eb1bd-6f7f-4f73-9d6e-b44eb4fdd791",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "unit": ""
+      },
+      {
+        "id": "2dfa3211-74b6-4166-a7f0-7ac46a69f5b4",
+        "occurrenceId": "fb3bbf14-5b3f-4a1f-a53c-54fc6cb4441a",
+        "type": "People",
+        "situation": "Dead",
+        "circumstances": [
+          {
+            "id": "24faf824-6836-4478-a56d-f4f4e070156b",
+            "name": "Chacina",
+            "type": "human"
+          }
+        ],
+        "deathDate": "2026-12-07T20:15:00.000Z",
+        "personType": "Civilian",
+        "age": null,
+        "ageGroup": {
+          "id": "1247dd9f-6796-495f-91c4-ca8d6db45c5e",
+          "name": "Adulto"
+        },
+        "genre": {
+          "id": "bd0504ee-e0b5-4ae1-ae12-b6d9c61802e1",
+          "name": "Homem cis"
+        },
+        "race": "Não identificado",
+        "place": {
+          "id": "e5c2090b-694f-4ff9-8f53-66a496193319",
+          "name": "Sem identificação"
+        },
+        "serviceStatus": {
+          "id": "7304cf1f-f7a3-4108-87b8-edf8f99a56c0",
+          "name": "Não se aplica",
+          "type": "Servico"
+        },
+        "qualifications": [
+          {
+            "id": "12d2604d-f769-41ed-92a1-83cacc0d7205",
+            "name": "Não identificado",
+            "type": ""
           }
         ],
         "politicalPosition": {
