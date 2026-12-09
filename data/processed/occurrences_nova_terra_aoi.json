@@ -12783,10 +12783,15 @@
     "relatedRecord": "",
     "contextInfo": {
       "mainReason": {
-        "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
-        "name": "Não identificado"
+        "id": "a00fa7af-e091-46c1-8dc7-b8b60a144a9c",
+        "name": "Disputa"
       },
-      "complementaryReasons": [],
+      "complementaryReasons": [
+        {
+          "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+          "name": "Não identificado"
+        }
+      ],
       "clippings": [],
       "massacre": true,
       "policeUnit": ""
@@ -12794,7 +12799,7 @@
     "transports": [],
     "victims": [
       {
-        "id": "01a3cc59-2923-42e2-9d55-ff59eb78ec11",
+        "id": "2dfa3211-74b6-4166-a7f0-7ac46a69f5b4",
         "occurrenceId": "fb3bbf14-5b3f-4a1f-a53c-54fc6cb4441a",
         "type": "People",
         "situation": "Dead",
@@ -12816,7 +12821,7 @@
           "id": "bd0504ee-e0b5-4ae1-ae12-b6d9c61802e1",
           "name": "Homem cis"
         },
-        "race": "Não identificado",
+        "race": "Negra",
         "place": {
           "id": "e5c2090b-694f-4ff9-8f53-66a496193319",
           "name": "Sem identificação"
@@ -12828,8 +12833,8 @@
         },
         "qualifications": [
           {
-            "id": "bd5a520b-cfde-48b5-bb85-a9fa40b3a248",
-            "name": "PPTE",
+            "id": "12d2604d-f769-41ed-92a1-83cacc0d7205",
+            "name": "Não identificado",
             "type": ""
           }
         ],
@@ -12883,7 +12888,7 @@
           "id": "bd0504ee-e0b5-4ae1-ae12-b6d9c61802e1",
           "name": "Homem cis"
         },
-        "race": "Não identificado",
+        "race": "Branca",
         "place": {
           "id": "e5c2090b-694f-4ff9-8f53-66a496193319",
           "name": "Sem identificação"
@@ -12928,7 +12933,7 @@
         "unit": ""
       },
       {
-        "id": "2dfa3211-74b6-4166-a7f0-7ac46a69f5b4",
+        "id": "01a3cc59-2923-42e2-9d55-ff59eb78ec11",
         "occurrenceId": "fb3bbf14-5b3f-4a1f-a53c-54fc6cb4441a",
         "type": "People",
         "situation": "Dead",
@@ -12940,6 +12945,118 @@
           }
         ],
         "deathDate": "2026-12-07T20:15:00.000Z",
+        "personType": "Civilian",
+        "age": null,
+        "ageGroup": {
+          "id": "1247dd9f-6796-495f-91c4-ca8d6db45c5e",
+          "name": "Adulto"
+        },
+        "genre": {
+          "id": "bd0504ee-e0b5-4ae1-ae12-b6d9c61802e1",
+          "name": "Homem cis"
+        },
+        "race": "Negra",
+        "place": {
+          "id": "e5c2090b-694f-4ff9-8f53-66a496193319",
+          "name": "Sem identificação"
+        },
+        "serviceStatus": {
+          "id": "7304cf1f-f7a3-4108-87b8-edf8f99a56c0",
+          "name": "Não se aplica",
+          "type": "Servico"
+        },
+        "qualifications": [
+          {
+            "id": "bd5a520b-cfde-48b5-bb85-a9fa40b3a248",
+            "name": "PPTE",
+            "type": ""
+          }
+        ],
+        "politicalPosition": {
+          "id": "84bb4841-1cac-4592-ba57-21714aa84454",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "politicalStatus": {
+          "id": "5238a823-cab9-47f5-85bc-34b810ae0d71",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "partie": null,
+        "coorporation": {
+          "id": "52e03783-cb08-49b5-8635-0d462773e250",
+          "name": "Não se aplica"
+        },
+        "agentPosition": {
+          "id": "c27a6a83-bea5-4699-b6d9-2b1be0372701",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "agentStatus": {
+          "id": "940eb1bd-6f7f-4f73-9d6e-b44eb4fdd791",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "unit": ""
+      }
+    ],
+    "animalVictims": []
+  },
+  {
+    "id": "0da76846-7366-4cb4-b1d4-2445b5b5d116",
+    "documentNumber": 80135,
+    "address": "Avenida Brasil - Bonsucesso, Rio de Janeiro - RJ, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "24d3d0be-9724-41b6-9a63-ecfb34fe9bc7",
+      "name": "BONSUCESSO"
+    },
+    "subNeighborhood": null,
+    "locality": null,
+    "latitude": "-22.8636832",
+    "longitude": "-43.2480472",
+    "date": "2026-12-08T17:50:00.000Z",
+    "policeAction": false,
+    "agentPresence": true,
+    "relatedRecord": "",
+    "contextInfo": {
+      "mainReason": {
+        "id": "96992524-ebf7-4008-a999-81a179a91918",
+        "name": "Tentativa/Roubo"
+      },
+      "complementaryReasons": [],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": ""
+    },
+    "transports": [],
+    "victims": [
+      {
+        "id": "192d941f-1e76-401c-94cb-c35717cfe121",
+        "occurrenceId": "0da76846-7366-4cb4-b1d4-2445b5b5d116",
+        "type": "People",
+        "situation": "Dead",
+        "circumstances": [
+          {
+            "id": "8c2117be-c0c6-483f-9c5f-f670872eb181",
+            "name": "Sem identificação",
+            "type": "human"
+          }
+        ],
+        "deathDate": "2026-12-08T17:50:00.000Z",
         "personType": "Civilian",
         "age": null,
         "ageGroup": {
