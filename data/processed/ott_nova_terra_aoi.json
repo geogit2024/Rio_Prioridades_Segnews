@@ -55,6 +55,61 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-08T21:07:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Tijuca",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9238523,
+    "lng": -43.2362815,
+    "address": "Rua Pereira Nunes, 1",
+    "fetched_at": "2026-12-09T05:04:15.834878+00:00"
+  },
+  {
+    "datetime": "2026-12-08T20:16:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Quintino Bocaiúva",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8848687,
+    "lng": -43.3136857,
+    "address": "Avenida Dom Hélder Câmara, 8980",
+    "fetched_at": "2026-12-09T05:04:15.834925+00:00"
+  },
+  {
+    "datetime": "2026-12-08T19:56:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Ramos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8593059,
+    "lng": -43.2476859,
+    "address": "Avenida Brasil, 604",
+    "fetched_at": "2026-12-09T05:04:15.834936+00:00"
+  },
+  {
+    "datetime": "2026-12-08T19:51:00+00:00",
+    "type": "Utilidade Pública",
+    "neighborhood": "Maré",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8639173,
+    "lng": -43.2475276,
+    "address": "Avenida Guilherme Maxwel, 252",
+    "fetched_at": "2026-12-09T05:04:15.834947+00:00"
+  },
+  {
+    "datetime": "2026-12-08T18:36:00+00:00",
+    "type": "Toque de recolher",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8344389,
+    "lng": -43.3027813,
+    "address": "Estrada do Quitungo, 1267",
+    "fetched_at": "2026-12-09T05:04:15.834991+00:00"
+  },
+  {
     "datetime": "2026-12-08T17:41:00+00:00",
     "type": "Perseguição Policial",
     "neighborhood": "Manguinhos",
