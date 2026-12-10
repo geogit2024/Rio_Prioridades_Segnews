@@ -55,6 +55,72 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-10T02:27:00+00:00",
+    "type": "Falta de luz",
+    "neighborhood": "Estácio",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9175914,
+    "lng": -43.2048213,
+    "address": "Rua São Roberto, 201",
+    "fetched_at": "2026-12-10T07:59:12.913045+00:00"
+  },
+  {
+    "datetime": "2026-12-10T01:39:00+00:00",
+    "type": "Operação Policial",
+    "neighborhood": "Piedade",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.885517972902,
+    "lng": -43.310025680397,
+    "address": "Avenida Dom Hélder Câmara, 8589a",
+    "fetched_at": "2026-12-10T07:59:12.913053+00:00"
+  },
+  {
+    "datetime": "2026-12-09T23:00:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Engenho da Rainha",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.865215,
+    "lng": -43.2970248,
+    "address": "Rua Flora Rica, 39",
+    "fetched_at": "2026-12-10T07:59:12.913079+00:00"
+  },
+  {
+    "datetime": "2026-12-09T21:58:00+00:00",
+    "type": "Perseguição Policial",
+    "neighborhood": "Parada de Lucas",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8185145,
+    "lng": -43.3028834,
+    "address": "Rua Cordovil, 377",
+    "fetched_at": "2026-12-10T07:59:12.913091+00:00"
+  },
+  {
+    "datetime": "2026-12-09T21:56:00+00:00",
+    "type": "Perseguição Policial",
+    "neighborhood": "Vigário Geral",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8178981,
+    "lng": -43.3083784,
+    "address": "Avenida Brasil, 208",
+    "fetched_at": "2026-12-10T07:59:12.913097+00:00"
+  },
+  {
+    "datetime": "2026-12-09T18:15:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Méier",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9128722,
+    "lng": -43.2845323,
+    "address": "Rua Vilela Tavares, 421",
+    "fetched_at": "2026-12-10T07:59:12.913120+00:00"
+  },
+  {
     "datetime": "2026-12-09T12:15:00+00:00",
     "type": "Incêndio",
     "neighborhood": "Irajá",
