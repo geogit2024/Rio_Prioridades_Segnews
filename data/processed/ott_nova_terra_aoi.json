@@ -55,6 +55,83 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-11T11:03:00+00:00",
+    "type": "Operação Policial",
+    "neighborhood": "Pilares",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8769861,
+    "lng": -43.2957047,
+    "address": "Rua Heleodora, 98",
+    "fetched_at": "2026-12-11T16:44:39.203971+00:00"
+  },
+  {
+    "datetime": "2026-12-11T07:38:00+00:00",
+    "type": "Operação Policial",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8361737,
+    "lng": -43.2934463,
+    "address": "Rua Guaiba, 265",
+    "fetched_at": "2026-12-11T16:44:39.204004+00:00"
+  },
+  {
+    "datetime": "2026-12-11T05:37:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Mangueira",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9047169,
+    "lng": -43.239985,
+    "address": "Rua Visconde de Niterói, 816",
+    "fetched_at": "2026-12-11T16:44:39.204031+00:00"
+  },
+  {
+    "datetime": "2026-12-11T05:36:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Engenho Novo",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9041796,
+    "lng": -43.2637354,
+    "address": "Avenida Marechal Rondon, 2798",
+    "fetched_at": "2026-12-11T16:44:39.204056+00:00"
+  },
+  {
+    "datetime": "2026-12-11T05:31:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8313548,
+    "lng": -43.3022253,
+    "address": "Estrada do Quitungo, 961",
+    "fetched_at": "2026-12-11T16:44:39.204068+00:00"
+  },
+  {
+    "datetime": "2026-12-11T00:20:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8313548,
+    "lng": -43.3022253,
+    "address": "Estrada do Quitungo, 961",
+    "fetched_at": "2026-12-11T16:44:39.204114+00:00"
+  },
+  {
+    "datetime": "2026-12-10T23:33:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8313548,
+    "lng": -43.3022253,
+    "address": "Estrada do Quitungo, 961",
+    "fetched_at": "2026-12-11T16:44:39.204126+00:00"
+  },
+  {
     "datetime": "2026-12-10T22:10:00+00:00",
     "type": "Assalto",
     "neighborhood": "Irajá",
