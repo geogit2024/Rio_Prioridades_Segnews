@@ -55,6 +55,61 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-10T22:10:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Irajá",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8426317,
+    "lng": -43.325712,
+    "address": "Rua Marquês de Aracati, 267",
+    "fetched_at": "2026-12-11T01:15:25.653535+00:00"
+  },
+  {
+    "datetime": "2026-12-10T20:53:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Vila da Penha",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8499687,
+    "lng": -43.3110186,
+    "address": "Avenida Vicente de Carvalho, 909",
+    "fetched_at": "2026-12-11T01:15:25.653603+00:00"
+  },
+  {
+    "datetime": "2026-12-10T19:42:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Manguinhos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.88409,
+    "lng": -43.23621,
+    "address": "BRT Benfica",
+    "fetched_at": "2026-12-11T01:15:25.653617+00:00"
+  },
+  {
+    "datetime": "2026-12-10T19:36:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Penha",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8397142,
+    "lng": -43.2793156,
+    "address": "Rua Nicarágua, 295",
+    "fetched_at": "2026-12-11T01:15:25.653643+00:00"
+  },
+  {
+    "datetime": "2026-12-10T15:58:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Benfica",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8884736,
+    "lng": -43.2455316,
+    "address": "Rua Leopoldo Bulhões, 323",
+    "fetched_at": "2026-12-11T01:15:25.653689+00:00"
+  },
+  {
     "datetime": "2026-12-10T02:27:00+00:00",
     "type": "Falta de luz",
     "neighborhood": "Estácio",
