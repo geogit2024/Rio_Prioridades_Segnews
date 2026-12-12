@@ -55,6 +55,94 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-12T05:23:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Vigário Geral",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.809935167653,
+    "lng": -43.30820724027,
+    "address": "Rua Correa Dias, 411",
+    "fetched_at": "2026-12-12T08:27:31.165441+00:00"
+  },
+  {
+    "datetime": "2026-12-12T00:17:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Pilares",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8813452,
+    "lng": -43.2903707,
+    "address": "Rua Ivan de Oliveira Lima, 13",
+    "fetched_at": "2026-12-12T08:27:31.165503+00:00"
+  },
+  {
+    "datetime": "2026-12-12T00:05:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Méier",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.9128722,
+    "lng": -43.2845323,
+    "address": "Rua Vilela Tavares, 421",
+    "fetched_at": "2026-12-12T08:27:31.165512+00:00"
+  },
+  {
+    "datetime": "2026-12-11T22:58:00+00:00",
+    "type": "Assalto",
+    "neighborhood": "Ramos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8593059,
+    "lng": -43.2476859,
+    "address": "Avenida Brasil, 604",
+    "fetched_at": "2026-12-12T08:27:31.165520+00:00"
+  },
+  {
+    "datetime": "2026-12-11T22:41:00+00:00",
+    "type": "Utilidade Pública",
+    "neighborhood": "Abolição",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.885426,
+    "lng": -43.298524,
+    "address": "Avenida Dom Hélder Câmara, 7351",
+    "fetched_at": "2026-12-12T08:27:31.165536+00:00"
+  },
+  {
+    "datetime": "2026-12-11T21:48:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Del Castilho",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8818975,
+    "lng": -43.2790172,
+    "address": "Avenida Segal, 278",
+    "fetched_at": "2026-12-12T08:27:31.165544+00:00"
+  },
+  {
+    "datetime": "2026-12-11T20:31:00+00:00",
+    "type": "Tiroteio",
+    "neighborhood": "Cidade Universitária",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8606984,
+    "lng": -43.2269277,
+    "address": "Avenida Horácio Macedo, 2151",
+    "fetched_at": "2026-12-12T08:27:31.165568+00:00"
+  },
+  {
+    "datetime": "2026-12-11T20:06:00+00:00",
+    "type": "Manifestação",
+    "neighborhood": "Irajá",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8509649,
+    "lng": -43.3244702,
+    "address": "Rua Jucari, 352",
+    "fetched_at": "2026-12-12T08:27:31.165576+00:00"
+  },
+  {
     "datetime": "2026-12-11T11:03:00+00:00",
     "type": "Operação Policial",
     "neighborhood": "Pilares",
