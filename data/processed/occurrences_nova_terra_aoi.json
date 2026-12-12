@@ -13340,7 +13340,7 @@
   {
     "id": "29f5ea08-a694-4dad-b3af-fa955cf94168",
     "documentNumber": 80159,
-    "address": "5 Bocas - Brás de Pina, Rio de Janeiro - RJ, 21863-710, Brasil",
+    "address": "5 Bocas (Complexo de Israel) - Brás de Pina, Rio de Janeiro - RJ, 21863-710, Brasil",
     "state": {
       "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
       "name": "Rio de Janeiro"
@@ -13375,7 +13375,12 @@
         "id": "86b1d37b-f955-4015-9d63-3c210a845e5e",
         "name": "Ação policial"
       },
-      "complementaryReasons": [],
+      "complementaryReasons": [
+        {
+          "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+          "name": "Não identificado"
+        }
+      ],
       "clippings": [
         {
           "id": "ce47d1c5-ddca-4cb2-aee5-e9f97b879ada",
@@ -13392,7 +13397,7 @@
   {
     "id": "df3fa718-82ea-4fbc-a260-e9f71c69de0f",
     "documentNumber": 80162,
-    "address": "Mangueira, R. Visc. de Niterói, Mangueira, Rio de Janeiro - RJ, 20943-001, Brasil",
+    "address": "R. Visc. de Niterói, Mangueira, Mangueira - Rio de Janeiro - RJ, 20943-001, Brasil",
     "state": {
       "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
       "name": "Rio de Janeiro"
@@ -13431,6 +13436,97 @@
       "clippings": [],
       "massacre": false,
       "policeUnit": null
+    },
+    "transports": [],
+    "victims": [],
+    "animalVictims": []
+  },
+  {
+    "id": "bcfa7bad-4246-43bf-a186-1ca50e337e89",
+    "documentNumber": 80173,
+    "address": "Favela do Guarda (Parque União) - Del Castilho, Rio de Janeiro - RJ, 20760-070, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "deea619d-21ba-4882-bba9-a2e947c34b0b",
+      "name": "DEL CASTILHO"
+    },
+    "subNeighborhood": null,
+    "locality": {
+      "id": "b4b3dd6e-61a9-491b-b902-1561ac0fee01",
+      "name": "FAVELA DO GUARDA (OU PARQUE UNIAO DE DEL CASTILHO)"
+    },
+    "latitude": "-22.8807534",
+    "longitude": "-43.2786469",
+    "date": "2026-12-11T22:15:00.000Z",
+    "policeAction": false,
+    "agentPresence": false,
+    "relatedRecord": "",
+    "contextInfo": {
+      "mainReason": {
+        "id": "a00fa7af-e091-46c1-8dc7-b8b60a144a9c",
+        "name": "Disputa"
+      },
+      "complementaryReasons": [],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": ""
+    },
+    "transports": [],
+    "victims": [],
+    "animalVictims": []
+  },
+  {
+    "id": "2041f9cf-1ad5-4c22-8ffb-386c1d912120",
+    "documentNumber": 80175,
+    "address": " Av. Brás de Pina - Brás de Pina, Rio de Janeiro - RJ, 21210-673, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "9570c4bb-4634-4c67-93a4-27a89a4e5354",
+      "name": "BRAS DE PINA"
+    },
+    "subNeighborhood": null,
+    "locality": null,
+    "latitude": "-22.837790138842006",
+    "longitude": "-43.29103644959869",
+    "date": "2026-12-11T23:00:00.000Z",
+    "policeAction": false,
+    "agentPresence": false,
+    "relatedRecord": "",
+    "contextInfo": {
+      "mainReason": {
+        "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+        "name": "Não identificado"
+      },
+      "complementaryReasons": [],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": ""
     },
     "transports": [],
     "victims": [],
