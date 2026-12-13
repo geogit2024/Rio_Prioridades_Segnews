@@ -55,6 +55,61 @@
     "fetched_at": "2026-09-22T22:06:56.758966+00:00"
   },
   {
+    "datetime": "2026-12-12T15:11:00+00:00",
+    "type": "Manifestação",
+    "neighborhood": "Irajá",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.84779,
+    "lng": -43.32435,
+    "address": "Metrô Irajá",
+    "fetched_at": "2026-12-13T00:24:18.019380+00:00"
+  },
+  {
+    "datetime": "2026-12-12T11:39:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8227333,
+    "lng": -43.2869259,
+    "address": "Rua Taborari, 888",
+    "fetched_at": "2026-12-13T00:24:18.019423+00:00"
+  },
+  {
+    "datetime": "2026-12-12T10:56:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8303345,
+    "lng": -43.295955,
+    "address": "Rua Orica, 1230",
+    "fetched_at": "2026-12-13T00:24:18.019446+00:00"
+  },
+  {
+    "datetime": "2026-12-12T10:53:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Cordovil",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8228105,
+    "lng": -43.2996185,
+    "address": "Rua Major Conrado, 205",
+    "fetched_at": "2026-12-13T00:24:18.019524+00:00"
+  },
+  {
+    "datetime": "2026-12-12T06:47:00+00:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Vigário Geral",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": -22.8072313,
+    "lng": -43.3077587,
+    "address": "Praça Catolé do Rocha, 2",
+    "fetched_at": "2026-12-13T00:24:18.019581+00:00"
+  },
+  {
     "datetime": "2026-12-12T05:23:00+00:00",
     "type": "Disparos ouvidos",
     "neighborhood": "Vigário Geral",
