@@ -8327,6 +8327,50 @@
     "fetched_at": "2026-09-17T22:20:34.293938+00:00"
   },
   {
+    "datetime": "13/12/2026 08:28",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Estácio",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-13T13:41:12.003262+00:00"
+  },
+  {
+    "datetime": "13/12/2026 05:00",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Andaraí",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-13T13:41:12.003269+00:00"
+  },
+  {
+    "datetime": "12/12/2026 21:34",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Vila Kosmos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-13T13:41:12.003280+00:00"
+  },
+  {
+    "datetime": "12/12/2026 21:28",
+    "type": "Tiroteio",
+    "neighborhood": "Tomás Coelho",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-13T13:41:12.003284+00:00"
+  },
+  {
     "datetime": "11/11/2026, 00:30:20",
     "type": "Tiroteio",
     "neighborhood": "Brás de Pina",
