@@ -8327,6 +8327,28 @@
     "fetched_at": "2026-09-17T22:20:34.293938+00:00"
   },
   {
+    "datetime": "13/12/2026 23:45",
+    "type": "Utilidade pública",
+    "neighborhood": "Rio Comprido",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-14T04:36:09.143684+00:00"
+  },
+  {
+    "datetime": "13/12/2026 20:46",
+    "type": "Utilidade pública",
+    "neighborhood": "Cachambi",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-14T04:36:09.143696+00:00"
+  },
+  {
     "datetime": "13/12/2026 08:28",
     "type": "Disparos ouvidos",
     "neighborhood": "Estácio",
