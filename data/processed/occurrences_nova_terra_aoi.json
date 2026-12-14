@@ -13479,13 +13479,153 @@
         "id": "a00fa7af-e091-46c1-8dc7-b8b60a144a9c",
         "name": "Disputa"
       },
-      "complementaryReasons": [],
+      "complementaryReasons": [
+        {
+          "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+          "name": "Não identificado"
+        }
+      ],
       "clippings": [],
       "massacre": false,
       "policeUnit": ""
     },
     "transports": [],
-    "victims": [],
+    "victims": [
+      {
+        "id": "18dbcc91-62de-4ad5-82b5-6809302a16a1",
+        "occurrenceId": "bcfa7bad-4246-43bf-a186-1ca50e337e89",
+        "type": "People",
+        "situation": "Dead",
+        "circumstances": [
+          {
+            "id": "8c2117be-c0c6-483f-9c5f-f670872eb181",
+            "name": "Sem identificação",
+            "type": "human"
+          }
+        ],
+        "deathDate": "2026-12-11T22:15:00.000Z",
+        "personType": "Civilian",
+        "age": null,
+        "ageGroup": {
+          "id": "1247dd9f-6796-495f-91c4-ca8d6db45c5e",
+          "name": "Adulto"
+        },
+        "genre": {
+          "id": "bd0504ee-e0b5-4ae1-ae12-b6d9c61802e1",
+          "name": "Homem cis"
+        },
+        "race": "Negra",
+        "place": {
+          "id": "e5c2090b-694f-4ff9-8f53-66a496193319",
+          "name": "Sem identificação"
+        },
+        "serviceStatus": {
+          "id": "7304cf1f-f7a3-4108-87b8-edf8f99a56c0",
+          "name": "Não se aplica",
+          "type": "Servico"
+        },
+        "qualifications": [
+          {
+            "id": "12d2604d-f769-41ed-92a1-83cacc0d7205",
+            "name": "Não identificado",
+            "type": ""
+          }
+        ],
+        "politicalPosition": {
+          "id": "84bb4841-1cac-4592-ba57-21714aa84454",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "politicalStatus": {
+          "id": "5238a823-cab9-47f5-85bc-34b810ae0d71",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "partie": null,
+        "coorporation": {
+          "id": "52e03783-cb08-49b5-8635-0d462773e250",
+          "name": "Não se aplica"
+        },
+        "agentPosition": {
+          "id": "c27a6a83-bea5-4699-b6d9-2b1be0372701",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "agentStatus": {
+          "id": "940eb1bd-6f7f-4f73-9d6e-b44eb4fdd791",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "unit": ""
+      },
+      {
+        "id": "54b272a0-a51e-4c0a-9c3e-7372ea449c9a",
+        "occurrenceId": "bcfa7bad-4246-43bf-a186-1ca50e337e89",
+        "type": "People",
+        "situation": "Dead",
+        "circumstances": [
+          {
+            "id": "8c2117be-c0c6-483f-9c5f-f670872eb181",
+            "name": "Sem identificação",
+            "type": "human"
+          }
+        ],
+        "deathDate": "2026-12-11T22:15:00.000Z",
+        "personType": "Civilian",
+        "age": null,
+        "ageGroup": {
+          "id": "1247dd9f-6796-495f-91c4-ca8d6db45c5e",
+          "name": "Adulto"
+        },
+        "genre": {
+          "id": "bd0504ee-e0b5-4ae1-ae12-b6d9c61802e1",
+          "name": "Homem cis"
+        },
+        "race": "Branca",
+        "place": {
+          "id": "e5c2090b-694f-4ff9-8f53-66a496193319",
+          "name": "Sem identificação"
+        },
+        "serviceStatus": {
+          "id": "7304cf1f-f7a3-4108-87b8-edf8f99a56c0",
+          "name": "Não se aplica",
+          "type": "Servico"
+        },
+        "qualifications": [
+          {
+            "id": "12d2604d-f769-41ed-92a1-83cacc0d7205",
+            "name": "Não identificado",
+            "type": ""
+          }
+        ],
+        "politicalPosition": {
+          "id": "84bb4841-1cac-4592-ba57-21714aa84454",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "politicalStatus": {
+          "id": "5238a823-cab9-47f5-85bc-34b810ae0d71",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "partie": null,
+        "coorporation": {
+          "id": "52e03783-cb08-49b5-8635-0d462773e250",
+          "name": "Não se aplica"
+        },
+        "agentPosition": {
+          "id": "c27a6a83-bea5-4699-b6d9-2b1be0372701",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "agentStatus": {
+          "id": "940eb1bd-6f7f-4f73-9d6e-b44eb4fdd791",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "unit": ""
+      }
+    ],
     "animalVictims": []
   },
   {
@@ -13696,7 +13836,7 @@
   {
     "id": "7bb55611-c538-4044-a14f-997e59b1f6ab",
     "documentNumber": 80180,
-    "address": "Rua Cel. Camisão - Cordovil, Rio de Janeiro - RJ, 21250-290, Brasil",
+    "address": "Favela Dourados - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
     "state": {
       "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
       "name": "Rio de Janeiro"
@@ -13716,10 +13856,291 @@
       "name": "CORDOVIL"
     },
     "subNeighborhood": null,
-    "locality": null,
-    "latitude": "-22.824018229770083",
-    "longitude": "-43.30143567795088",
+    "locality": {
+      "id": "1e7604b1-52ad-4e8a-8bc1-6a935e2d71e4",
+      "name": "FAVELA DOURADOS"
+    },
+    "latitude": "-22.82676036321136",
+    "longitude": "-43.29941851047546",
     "date": "2026-12-12T10:53:00.000Z",
+    "policeAction": false,
+    "agentPresence": false,
+    "relatedRecord": "80203",
+    "contextInfo": {
+      "mainReason": {
+        "id": "a00fa7af-e091-46c1-8dc7-b8b60a144a9c",
+        "name": "Disputa"
+      },
+      "complementaryReasons": [
+        {
+          "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+          "name": "Não identificado"
+        }
+      ],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": ""
+    },
+    "transports": [],
+    "victims": [],
+    "animalVictims": []
+  },
+  {
+    "id": "ab7207f0-db9a-4597-ae3c-dd88ec7b4b44",
+    "documentNumber": 80195,
+    "address": "AV. Brasil - Manguinhos, Rio de Janeiro - RJ, 21046-500, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "2aae2842-de72-4a32-be28-26aaa13bea27",
+      "name": "MANGUINHOS"
+    },
+    "subNeighborhood": null,
+    "locality": null,
+    "latitude": "-22.8745936",
+    "longitude": "-43.2437325",
+    "date": "2026-12-10T10:00:00.000Z",
+    "policeAction": true,
+    "agentPresence": true,
+    "relatedRecord": "",
+    "contextInfo": {
+      "mainReason": {
+        "id": "2c6503b4-f65a-4d16-b33a-46535fa80d05",
+        "name": "Tentativa/Roubo de cargas"
+      },
+      "complementaryReasons": [
+        {
+          "id": "86b1d37b-f955-4015-9d63-3c210a845e5e",
+          "name": "Ação policial"
+        }
+      ],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": "PM"
+    },
+    "transports": [],
+    "victims": [],
+    "animalVictims": []
+  },
+  {
+    "id": "90bbabb4-e51b-429c-9d51-81bc4ac88382",
+    "documentNumber": 80203,
+    "address": "Favela 5 Bocas (Complexo de Israel) - Brás de Pina, Rio de Janeiro - RJ, 21863-710, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "9570c4bb-4634-4c67-93a4-27a89a4e5354",
+      "name": "BRAS DE PINA"
+    },
+    "subNeighborhood": null,
+    "locality": {
+      "id": "7be028ad-d8d0-4109-832c-3ad61b7e48ce",
+      "name": "FAVELA 5 BOCAS (COMPLEXO DE ISRAEL)"
+    },
+    "latitude": "-22.82247302",
+    "longitude": "-43.28508894",
+    "date": "2026-12-10T15:00:00.000Z",
+    "policeAction": false,
+    "agentPresence": false,
+    "relatedRecord": "",
+    "contextInfo": {
+      "mainReason": {
+        "id": "a00fa7af-e091-46c1-8dc7-b8b60a144a9c",
+        "name": "Disputa"
+      },
+      "complementaryReasons": [
+        {
+          "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+          "name": "Não identificado"
+        }
+      ],
+      "clippings": [
+        {
+          "id": "185ba5d3-ecd7-4c21-a38c-5d5379d43c11",
+          "name": "Ataques armados sobre rodas"
+        }
+      ],
+      "massacre": false,
+      "policeUnit": ""
+    },
+    "transports": [],
+    "victims": [
+      {
+        "id": "78a3802c-449e-402a-beed-7d9f6995454a",
+        "occurrenceId": "90bbabb4-e51b-429c-9d51-81bc4ac88382",
+        "type": "People",
+        "situation": "Dead",
+        "circumstances": [
+          {
+            "id": "8c2117be-c0c6-483f-9c5f-f670872eb181",
+            "name": "Sem identificação",
+            "type": "human"
+          }
+        ],
+        "deathDate": "2026-12-10T15:00:00.000Z",
+        "personType": "Civilian",
+        "age": null,
+        "ageGroup": {
+          "id": "1247dd9f-6796-495f-91c4-ca8d6db45c5e",
+          "name": "Adulto"
+        },
+        "genre": {
+          "id": "bd0504ee-e0b5-4ae1-ae12-b6d9c61802e1",
+          "name": "Homem cis"
+        },
+        "race": "Negra",
+        "place": {
+          "id": "e5c2090b-694f-4ff9-8f53-66a496193319",
+          "name": "Sem identificação"
+        },
+        "serviceStatus": {
+          "id": "7304cf1f-f7a3-4108-87b8-edf8f99a56c0",
+          "name": "Não se aplica",
+          "type": "Servico"
+        },
+        "qualifications": [
+          {
+            "id": "12d2604d-f769-41ed-92a1-83cacc0d7205",
+            "name": "Não identificado",
+            "type": ""
+          }
+        ],
+        "politicalPosition": {
+          "id": "84bb4841-1cac-4592-ba57-21714aa84454",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "politicalStatus": {
+          "id": "5238a823-cab9-47f5-85bc-34b810ae0d71",
+          "name": "Não se aplica",
+          "type": "Politico"
+        },
+        "partie": null,
+        "coorporation": {
+          "id": "52e03783-cb08-49b5-8635-0d462773e250",
+          "name": "Não se aplica"
+        },
+        "agentPosition": {
+          "id": "c27a6a83-bea5-4699-b6d9-2b1be0372701",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "agentStatus": {
+          "id": "940eb1bd-6f7f-4f73-9d6e-b44eb4fdd791",
+          "name": "Não se aplica",
+          "type": "Agente"
+        },
+        "unit": ""
+      }
+    ],
+    "animalVictims": []
+  },
+  {
+    "id": "37748da1-d0fc-4921-a075-c74230d36ed1",
+    "documentNumber": 80190,
+    "address": "Morro do Juramento - Tomás Coelho, Rio de Janeiro - RJ, 21370-470, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "a46e6182-26c0-4ae8-b76c-e412e7b37894",
+      "name": "TOMAS COELHO"
+    },
+    "subNeighborhood": null,
+    "locality": {
+      "id": "f4641c20-7f1f-47eb-a480-d8d31f2b32a2",
+      "name": "MORRO DO JURAMENTO (COMPLEXO DO JURAMENTO)"
+    },
+    "latitude": "-22.8628891",
+    "longitude": "-43.3122253",
+    "date": "2026-12-12T21:40:00.000Z",
+    "policeAction": false,
+    "agentPresence": false,
+    "relatedRecord": "",
+    "contextInfo": {
+      "mainReason": {
+        "id": "a00fa7af-e091-46c1-8dc7-b8b60a144a9c",
+        "name": "Disputa"
+      },
+      "complementaryReasons": [
+        {
+          "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+          "name": "Não identificado"
+        }
+      ],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": ""
+    },
+    "transports": [],
+    "victims": [],
+    "animalVictims": []
+  },
+  {
+    "id": "7114531d-48a0-420b-8e7d-80944a26ed2c",
+    "documentNumber": 80193,
+    "address": "Complexo do Caju - Caju, Rio de Janeiro - RJ, 20931-005, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "02d2319f-b426-4f96-84a3-cabbde7de86e",
+      "name": "CAJU"
+    },
+    "subNeighborhood": null,
+    "locality": {
+      "id": "c335b170-c23f-405c-a8cb-9f7263410533",
+      "name": "COMPLEXO DO CAJU"
+    },
+    "latitude": "-22.88040806851387",
+    "longitude": "-43.22587020392944",
+    "date": "2026-12-13T00:15:00.000Z",
     "policeAction": false,
     "agentPresence": false,
     "relatedRecord": "",
@@ -13729,6 +14150,58 @@
         "name": "Não identificado"
       },
       "complementaryReasons": [],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": ""
+    },
+    "transports": [],
+    "victims": [],
+    "animalVictims": []
+  },
+  {
+    "id": "5f866efc-c121-4830-ba51-47a9631cf35b",
+    "documentNumber": 80197,
+    "address": "Favela Dourados - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "abb9ba0a-5915-4ba4-9ed6-037679beb45b",
+      "name": "CORDOVIL"
+    },
+    "subNeighborhood": null,
+    "locality": {
+      "id": "1e7604b1-52ad-4e8a-8bc1-6a935e2d71e4",
+      "name": "FAVELA DOURADOS"
+    },
+    "latitude": "-22.826148",
+    "longitude": "-43.2993937",
+    "date": "2026-12-13T16:10:00.000Z",
+    "policeAction": false,
+    "agentPresence": false,
+    "relatedRecord": "80203",
+    "contextInfo": {
+      "mainReason": {
+        "id": "a00fa7af-e091-46c1-8dc7-b8b60a144a9c",
+        "name": "Disputa"
+      },
+      "complementaryReasons": [
+        {
+          "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+          "name": "Não identificado"
+        }
+      ],
       "clippings": [],
       "massacre": false,
       "policeUnit": ""
