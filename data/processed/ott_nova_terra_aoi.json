@@ -8327,6 +8327,39 @@
     "fetched_at": "2026-09-17T22:20:34.293938+00:00"
   },
   {
+    "datetime": "14/12/2026 14:44",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Irajá",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-14T21:37:10.679489+00:00"
+  },
+  {
+    "datetime": "14/12/2026 12:13",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Tijuca",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-14T21:37:10.679503+00:00"
+  },
+  {
+    "datetime": "14/12/2026 11:40",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Cordovil",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-14T21:37:10.679509+00:00"
+  },
+  {
     "datetime": "13/12/2026 23:45",
     "type": "Utilidade pública",
     "neighborhood": "Rio Comprido",
