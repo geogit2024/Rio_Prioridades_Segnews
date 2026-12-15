@@ -1,9 +1,63 @@
 [
   {
+    "title": "Ônibus tomba em São Gonçalo e deixa seis feridos na RJ-104",
+    "date": "2026-12-14T19:05:42+00:00",
+    "source": "G1 Rio de Janeiro",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/onibus-tomba-em-sao-goncalo-e-deixa-feridos-na-rj-104.ghtml"
+  },
+  {
+    "title": "Polícia investiga bando especializado em golpes da maquininha; turista perdeu R$ 44 mil ao comprar bebida de R$ 20",
+    "date": "2026-12-14T14:49:26+00:00",
+    "source": "G1 Rio de Janeiro",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/policia-investiga-golpe-da-maquininha-contra-turista.ghtml"
+  },
+  {
+    "title": "Homem de 41 anos é preso por violência doméstica em Boa Vista do Ramos - Alvorada Parintins",
+    "date": "2026-12-14T13:26:00+00:00",
+    "source": "Alvorada Parintins",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNU0lrdUhBQ0ZabEZYS1RYbWRHanJqZjVnLWhoZ0k1MXUxbDlORTVRV1JveWRib2tkQUtYRnYtUWxMSEgxVG9Ga2dPOERkX3hjdFVwaFR5eEhTZWhBOVh0VnFPTDlCMVVhcnlKT1hMVkZvNS05RE50dEtVMlY1UHN5TlQ0M2hfQ2J4NGhPZjFnMVAtWGdDT1Blb0k3U3draW0tVmc1MUFNRWtac1NNZlFDdA?oc=5"
+  },
+  {
+    "title": "Da aliança ao racha: a participação de Vinícius Drumond, executado no Rio, na nova cúpula do bicho",
+    "date": "2026-12-14T11:37:06+00:00",
+    "source": "G1 Rio de Janeiro",
+    "link": "https://g1.globo.com/fantastico/noticia/2026/12/14/da-alianca-ao-racha-a-participacao-de-vinicius-drumond-executado-no-rio-na-nova-cupula-do-bicho.ghtml"
+  },
+  {
+    "title": "Justiça retoma audiência de acusados pela morte de três médicos em quiosque na Barra",
+    "date": "2026-12-14T11:26:31+00:00",
+    "source": "G1 Rio de Janeiro",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/justica-retoma-audiencia-de-morte-de-medicos-na-barra.ghtml"
+  },
+  {
+    "title": "Falsos CACs compravam fuzis para organizações criminosas; entenda como funcionava esquema investigado pela PF",
+    "date": "2026-12-14T10:55:01+00:00",
+    "source": "G1 Rio de Janeiro",
+    "link": "https://g1.globo.com/fantastico/noticia/2026/12/14/falsos-cacs-compravam-fuzis-para-organizacoes-criminosas-entenda-como-funcionava-esquema-investigado-pela-pf.ghtml"
+  },
+  {
+    "title": "Quando Lúcio Flávio, bandido mais procurado do país, reconheceu repórter ao assaltar restaurante e sentou para bater papo",
+    "date": "2026-12-14T08:00:40+00:00",
+    "source": "G1 Rio de Janeiro",
+    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/quando-lucio-flavio-bandido-mais-procurado-do-pais-reconheceu-reporter-ao-assaltar-restaurante-e-sentou-para-bater-papo.ghtml"
+  },
+  {
     "title": "'Tolerância Zero' nas praias do Rio tem 130 checagens de ficha criminal, apreensão de faca e 1 detido com drogas no 1º dia",
     "date": "2026-12-14T03:00:00+00:00",
     "source": "G1 Rio de Janeiro",
     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/14/tolerancia-zero-nas-praias-do-rio-balanco-primeiro-dia.ghtml"
+  },
+  {
+    "title": "Terceirizado da PF ajudou criminosos a obter licenças para comprar fuzis no RJ, diz investigação",
+    "date": "2026-12-14T01:19:13+00:00",
+    "source": "G1 Rio de Janeiro",
+    "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/terceirizado-da-pf-ajudou-criminosos-a-obter-licencas-para-comprar-fuzis-no-rj-diz-investigacao.ghtml"
+  },
+  {
+    "title": "Imagens inéditas mostram os últimos momentos do bicheiro Vinícius Drumond antes de ser executado no Rio",
+    "date": "2026-12-13T23:45:32+00:00",
+    "source": "G1 Rio de Janeiro",
+    "link": "https://g1.globo.com/fantastico/noticia/2026/12/13/imagens-ineditas-mostram-os-ultimos-momentos-do-bicheiro-vinicius-drumond-antes-de-ser-executado-no-rio.ghtml"
   },
   {
     "title": "Justiça converte em preventiva prisão de homem que confessou morte do prefeito de Rio Bonito",
@@ -54,40 +108,16 @@
     "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/prefeitura-do-rio-anuncia-operacao-de-reforco-da-seguranca-nas-praias-para-o-verao.ghtml"
   },
   {
-    "title": "Operação contra lavagem de dinheiro do Comando Vermelho em 8 estados mira esquema articulado por Abelha",
-    "date": "2026-12-11T09:57:16+00:00",
-    "source": "G1 Rio de Janeiro",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/operacao-contra-lavagem-de-dinheiro-do-comando-vermelho-em-8-estados-mira-esquema-articulado-por-abelha.ghtml"
+    "title": "PM prende suspeito por tráfico de drogas no bairro Aeroporto, em Jacarezinho - PortalJNN",
+    "date": "2026-12-08T12:40:45+00:00",
+    "source": "PortalJNN",
+    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQX01xYVZoZGVoREo5eXZpV0hnRHBEUEVQc3dPdDMwRmZCblRIbV96UkZWckNJLU1tTHB2ZTMyYnQ1aUUzVF9kTkJlT0hOSE1CeThhMUZuQW5XSlZEbmlsVy14czVMMnY2RTJrOUlJYy1zUWNpLWV1cW9lM0ZibUc4bkdRQ3dVNVMxcUswVFJUeV9hWmFFU2w4Zzc0bHBjRGNUcnY4dFZBYWwteHJmVmFCYQ?oc=5"
   },
   {
-    "title": "Homem é morto a tiros dentro de padaria em Copacabana; criminosos fugiram de moto",
-    "date": "2026-12-11T09:24:22+00:00",
-    "source": "G1 Rio de Janeiro",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/11/homem-e-morto-a-tiros-em-copacabana.ghtml"
-  },
-  {
-    "title": "Mulher morre e marido fica ferido em colisão entre carro e moto na Linha Vermelha",
-    "date": "2026-12-10T21:21:24+00:00",
-    "source": "G1 Rio de Janeiro",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/mulher-morre-e-marido-fica-ferido-em-colisao-entre-carro-e-moto-na-linha-vermelha.ghtml"
-  },
-  {
-    "title": "Suspeito de matar companheira em MG é localizado em favela do Rio e se entrega à polícia",
-    "date": "2026-12-10T21:12:10+00:00",
-    "source": "G1 Rio de Janeiro",
-    "link": "https://g1.globo.com/mg/centro-oeste/noticia/2026/12/10/suspeito-de-matar-companheira-em-mg-e-localizado-em-favela-do-rio-e-se-entrega-a-policia.ghtml"
-  },
-  {
-    "title": "Torcedores do Botafogo investigados por envolvimento na morte de santista são presos no RJ",
-    "date": "2026-12-10T10:41:27+00:00",
-    "source": "G1 Rio de Janeiro",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/torcedor-do-botafogo-investigado-por-envolvimento-na-morte-de-santista-e-preso-na-zona-norte-do-rio.ghtml"
-  },
-  {
-    "title": "Imagens mais detalhadas mostram segundo criminoso correndo armado na direção do prefeito Marcos Abrahão",
-    "date": "2026-12-10T10:23:15+00:00",
-    "source": "G1 Rio de Janeiro",
-    "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/10/cameras-seguranca-ataque-prefeito-marcos-abrahao.ghtml"
+    "title": "Operação investiga lavagem de dinheiro do tráfico no Rio - Agência Brasil",
+    "date": "2026-12-04T12:59:00+00:00",
+    "source": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQMlRzejFVVFo2aVdZREdjQUkydWZfUjEtMjc3blZkQzRCNlFmS3NtQXlfMmU2VXVqVVlYWVI2VFFIUG5sN3M4U09qdHlKVDI2aDA0ZjYzbTFtdEw2UEVHSnhkTVZxVkZkYVJTdF9uMm9feVdzZk1ROEVJY3NpSV9DN0F6MkhFeWFaS0dkalJ0NEpIcURUUWNBb25NYVRqV2MyQTIwOXlaWmNfb3VRMmNXYzFvNUh5MGhkZTY0d1RQVE15bXhEc013by1fVQ?oc=5"
   },
   {
     "title": "Homem morre em confronto com PMs durante tentativa de invasão em Duque de Caxias (RJ) - R7",
@@ -112,6 +142,12 @@
     "date": "2026-12-01T12:51:00+00:00",
     "source": "UOL",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSVJoVmFlWUNxZmhma3NacWFLcjZORURhQTFPWENjd0JoTDR4T3Bna3RWc2Z5b256Y0dwVElJTlJjNnVMZzgxWFlJcmc5U0loTExsdTdURDhIeGdKOGhrYlNWeEJuNFFNMlVsZ1RzcTlmelR6U3VIZFhJNnBxZFZEMFBNNHFiUUU3Y2JFSlpYOXVIclpOaFFCTXNnOWJKN3NrclVuT1RpSXZ0X0lqNGNCYUZkZ1JPOVM4U0FvczVDVdIB1wFBVV95cUxQN0hUX1R1WW5WX0YxRzNWaGNObm9HUUJ3OFFsLWxZYi1MTFZxcVk0NUt3U0VIWFhFVmVoVjE4bmFoTWpXTWRiYjZHa3JTbm1EYmhsQ1FRdEVvLWhkVzFUeXVYak5NaG5ZalFNaDNxOHgzUkpGdmxLWTJvbjJaZHZhYlU0cVBPM1cwdlNKZm1ybmFwMGRVTF9tTFVDRWsyZGlmb3EzOWxvMTVQUFp6R0l0M1IycnRLRVlfa1hIaHhXN0I2X3FsYXFVZ0FVVzU0Sy1oUzRhZTE2cw?oc=5"
+  },
+  {
+    "title": "Corregedoria prende dois PMs por tráfico de drogas na Zona Norte de SP - G1",
+    "date": "2026-12-01T08:00:00+00:00",
+    "source": "G1",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMi0yZTZ2bkcyR1Q4YThRLUNqRnFMYlpiM015VmkwXzZlVWQ1RXg3WFg1V2pTdXdMUThkcW1iY3hKR0s1SlMxOVZyWmpqUGE2c284UzM2X19IVUgyT1c4LW83X1RKak8zT0d2aFRMcEN0OUVPYnpodG5QMS1JUEVEVG5BS1NkZzFUR243RmFpcTNUUk5WVXlGVzRmQlVUYzhDUEtJZk9pVk04SkppdzBzaE04WHhnNGhwQ0k0MHF2dTRteXp5Mk5GaNIB1wFBVV95cUxOTmZFS3dOM01uNTVYS2dtX3llU1RUZ3VxeGNObHNGWFhvMzVZUHM4XzZqdVZ6NWplMk5NNldRV3V0djNfU3hRVDZ2SUl0VW1pcHZUaFo4TW0xZFZuT0dWTDgyMnZ4V3QzR3lyQkNETThnaEw2c3VJRWt3N0s5OFFqQjRVVXdvSFFnZ0RRN1p5V3d3YTkxeWxoOUp5TDZfRnVFb0ZtXy1iT21ib0M0QU0tYTJudUlnMDFjMU5zcVlfZVdpVTlGWm5wZ0o3dU9NdlpRLXJnNVlhbw?oc=5"
   },
   {
     "title": "José Ramos-Horta alerta para violência doméstica e contra mulheres - Notícias ao Minuto",
@@ -156,6 +192,12 @@
     "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVVo1Zm9RVDh5ZUNxNzdWOXA3VjYtX3NCZG5ZOUpCaHl2cGtrZ0dteTBETmtDLWJQaFhxQjI3UmcyYnRZYkpnc3AzMmRXNGkwekdMcENMck1xNHNMcWtvM0JJUkhQTmQ5UXNMZlF2eGNsNFlRYm1qMjkwZVV0SGplaUVTZGd0SXdVa3BqendCQ0JpaFZ5REhpS01uUDN5U09WXzFoZC1wTmttUnl1RUJoRVZnRDVnNnhfcm1uMURNdXZ5SUE?oc=5"
   },
   {
+    "title": "PM faz operação contra o TCP com mais de 100 agentes na Maré; tráfico reage com barricadas em chamas, e 36 escolas não abrem - G1",
+    "date": "2026-11-27T08:00:00+00:00",
+    "source": "G1",
+    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUG9iajdma0R0bXRIVkRWLU9zbUJhYUg0MGJBUmV3LVR6WHFYcExZZm9WUmdOWHhCTVZ4WWktT2Rjb09WRktPOHNJNmFBNlQ1bVFRWjZkaHF5OTVmb0ZPc1p6RWk5ZTNfUFAzVFR6N29Gc3R5RnRpelhUekRMSlp0elpIN1VrVGwyeU93VG5KVWMxV0tRM2p0NlE2WHliQVo4c3lIMkVJT3hPeGF4XzBRYkpB0gHAAUFVX3lxTE5OVXRXeWMxYjZjeEJUUXhLeUF6S1B5QVZFUDE0YzBKa2FESGZkcDdQeENURTU1Y2hfOXJoNVRScUR3ZWZTZmJQS292QVU2YVRzTXI5MFNKVnduZmlPSUJveUs4WHRVSWtUWUxhcm4xNkh3RXRiYTlDYllCOHNRN0tmdUV3YjA3Qm1QWXBuVW03SDVSSXhhcmhmdEVPNkJ0N2JJQmdIaUM4VXh4d2laSzZOay1xaEIzRi1MVlFSNXB5UQ?oc=5"
+  },
+  {
     "title": "PREFEITURA DESTACA REDE DE PROTEÇÃO E MAIS DE 19 MIL ATENDIMENTOS DO ABRAÇO MULHER NO DIA INTERNACIONAL DE COMBATE À VIOLÊNCIA CONTRA AS MULHERES - Prefeitura Municipal de Duque de Caxias",
     "date": "2026-11-25T08:00:00+00:00",
     "source": "Prefeitura Municipal de Duque de Caxias",
@@ -168,10 +210,22 @@
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNekp2VC1vRkdZRG4zc2FhUGpxblVWUzRKbFl4QWhRM3V3ZFVWZ0d6VUQzZC1HUVhvVmdQdzVQbFFhRWZ3ZzktTXVYVHd0WFJxNnlGY1dnTktMckhhVzBxdTVjS0lHRGNOb1phYy1KMF9mX3d1cUtGTG56TThxZlVSdTJ6Vk5pWjZCZWJsZWUwc0daZU5EaVNDVWVWREVBS3p5eENwYkY2RUFPbm9JSnBXZEhObVdHWXJoUm1YMDhDa9IBxAFBVV95cUxQMmR2ZHBCMDV0WS1RTDJFRUk5MTJDSlVJLUJiajd2RVFkYlZoZG5DLS1QV3BnY3JsUWg3S2cwUldSVDhKM1VkWFVqVzk0Q2ZWeDFVRGdxdFAtSlQ0VVZMcHpoNFVNdVBmbFhTMG1FaVMzT3lhWndrZGE2bnIxaHlSVHlkQkwweUhFU2tGZ2gyaGhWTGxqMUZwRHIwZnJBTEU3LU9pY3NEWDlrMzhRRFBXalo4bjVtTjgyenRkRDFhTFhPcGM3?oc=5"
   },
   {
+    "title": "Menino de 6 anos, grávida e outros dois moradores são feridos durante operação da Polícia Civil no Complexo do Lins, na Zona Norte - O GLOBO",
+    "date": "2026-11-25T08:00:00+00:00",
+    "source": "O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQQ2Q0OFRwR0ZDd2p6bkc4YnhvaDl5bW9pSDBZOUV3VGhNWjRsdWZwN1Qzc3MzZEtXYlJlSnZTeTA3SmRFdzFHcVpRYnlPMFFxWGtydXRUQ1d1SEJlWEh0T1hfQ2xLWUZGbmFBUUdSSG1tc1hUOHc0eDB4SHFXZmFUelRQa1ZVeF9SUTE2bkJIRi1XLVdyTUhtMmVBSzJZR01vT0ZyN1JBWWp3OExZd0Iza056OEwtd1k1cTAyQzd1cVdyMWo4TjFXZ1lPaFdJVnJlbzZWSjdjaER3Y2NIOVJULTNqcHFhUktCUm9POThpc3B1cDZQcUJCTV9RNV_SAYsCQVVfeXFMTVpjamJTM2tDNmRVQndCWnBvMW5rWkkybGVGVTFJVFV1ME12NllpSDA3VDFpbTctZGNDWHJRN1VxeGl2SlFXUnFqdkg3N0NRSXpyNDRZOGowTUNodDZXbWgwRHRTa1ZYdDJBME9Ib0dMU1g5TFo1VTRXMy04cnRlOEFYLXJLUlFubHVhLWpOa0t0RUdrRHhhUUJxdEVld09qb2M4M3VtdGx2UEpzQV9CTnRTaW1ONnZZLWg0amtvbjFlUGFJdUpQeS1GZ3d4VnU0X2VyTi1HbEdBc2hhRlViVFRBckxPeUxEck5Bc3NfTlJRTUZNMjdKNE02dml0S1NkT1B1Tlo3bXlFWlpj?oc=5"
+  },
+  {
     "title": "VÍDEO: Tiroteio em adega deixa um morto e 14 feridos em Caraguatatuba; homem é preso - G1",
     "date": "2026-11-23T08:00:00+00:00",
     "source": "G1",
     "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQWFJzTzdydDNtd01TRnA0N3BrZHJLVEdMMGh6eEx4T0lEWTRSemZOemw0WG9scndLVnk4VG1QSXhrblM1bzBKVXVwUjNTbG93Z3RrdHJ1cjhDQVNKZ2NNYkhlTDhyRm9sdmdaV0NIeXVKeXhWM1FMMV9hMENfN2lvUi1pa0p6SzE3ejIwT1BlSmNWWkxZYWVPcEc0RWxrME1sWlFSMXNsajRFbkFSN1hJeWFLcGVkUmZhQkRXMlFPa2UxQzdvWGZqYWNEc05SUklDYTJZcVBmaGxXLVB4ejBKYnBVTkRLN08yMkHSAfgBQVVfeXFMTWpNUGpidUJjNm1aal9QbkVVWkdCZFpXMTN2ZjZSel8xd0l0WGtPdWZKVUw5T01kMDFoOUkyMEU0WWpPSmpXbWU2TFRmbW9xUGpQWHJac3hTUUtBTGJxdktWR2VzVEkzX3o0M0ttT2lGbUdCOXRaWmRtTDVGWGRNREhWM3NrTXNvTjJDVzFGdDBwNHhleW90Z1h4dTZyRXRaNHZBdFNFNDF1R1cxWDdwUHl4UzdVTkZrNnpjYnNUOWlxYWpMRDh5di0xQW1oSW5HRnFTclVOSUxLZjZDWjNrdkVnZTF4QVpGZzFlN00yY3lnWVRFUUxVOEw?oc=5"
+  },
+  {
+    "title": "Tiroteio deixa um morto e 14 pessoas feridas no Olaria em Caraguatatuba - uol.com.br",
+    "date": "2026-11-23T08:00:00+00:00",
+    "source": "uol.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcHRCNDFVeWJUemJMYkNPMDhoZGRNdG55c1BWRDR3b3pXLVRhRklWWkJQTi1BT3UtVmQ5ejVYeF9QREhBUjM0elBDWlhfeEpfTFVteWZXVDVOeW9rbWNWT2JnMUJRWFd5dWhRWTV1YWY3QnB1TnlSVUFjdzVSblg4OEhaWTNoUnhTRDV6V3QxRExSLV92MmI1dXF4Y1h2WElmbGZmX1Q4X3ZaOXppMFVOZlF3SnMwZlBqWlIwOTgxYmE?oc=5"
   },
   {
     "title": "Vídeo: homem morre e 14 ficam feridos em tiroteio no litoral de SP - CNN Brasil",
@@ -228,6 +282,12 @@
     "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcUhNZTZYWExwNHlqbUp6ZWlWMTkzYVAyZ2NrUkhxaFE5ZS1GQTVZY3E1Yk5sOXIwMVZPS1hFNWJPcV81bVJzQWhkazBWWUliNHczMjB2WEluaGhULWFIa1lOVXZQbDdhSEprMFNxQWpDQXRrbVNXalhiOHhCV0hqUVZ0WGlnQQ?oc=5"
   },
   {
+    "title": "Homem é preso por tráfico de drogas na Vila Mangueira - O Litorâneo",
+    "date": "2026-11-17T08:00:00+00:00",
+    "source": "O Litorâneo",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcnNwR0RfR2NqOTdUR3NyLV93Wm1oTlpROVc5TFk1Z0VFN2I4dTNvSlQ0T3FieFJUd3RUYW1PeUhQYkdreDlQQUZNaEZhelpGenB6dUdqdzNidjdZa1BpOHZ1b1hGc2l1dHZGODBWb2w1cUVTQmZVSEVaT00tU2RBNzdPSUw3MjZtaVE3ajNFOHBlT3E5bUxPOW9NWF9EcEt2X3I0YXlmU0JQNkpXWGlzRk5tRGE5ZmtzWHgyVDJSb3E?oc=5"
+  },
+  {
     "title": "Complexo da Maré tem operação policial pelo segundo dia seguido; 41 escolas foram novamente impactadas - Voz das Comunidades",
     "date": "2026-11-17T08:00:00+00:00",
     "source": "Voz das Comunidades",
@@ -258,12 +318,6 @@
     "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNSmpIMTdMR3Z1U2o4WllxcndEM3ZpQTRId2RORHBPQldISkVGLUJjSlRucFljdk1fR1VTdXQ1bi0zVzc1SzViQXNLR21aTkVJQ1ZDMTFVTE0zUTdudXBCeFhPUjNNdkZvWjEtTDZ0RGpGMHJpYTR1a012LUc4N0ZjZC02WktTVkxWV2RkTFhneENKYmZjNkNIUENqSEg0aWF3OXdWZXZvU282SkJBU1g1YzhiVlROUmFmWnhjMXI3ekMxTGhSMmkxTWtFRmp5R1pPRXRmYTZSeFJScUI2ZHRVN0kxRWJtbVg2WXR1dmU5dWFZb0R1Wi1vaFp3Y3lSM1E0?oc=5"
   },
   {
-    "title": "Operação termina com cinco presos após confronto em comunidade de Duque de Caxias - R7",
-    "date": "2026-11-12T08:00:00+00:00",
-    "source": "R7",
-    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxObWdtT1ZXT1pJUTFsWFRxQTlKNHE5U19zR0JUTUZUaUNqdXFxa3ROdlE0WVA2NW5pRDZhaElUSURINWlYQVFtalFjeUh2dFJ5ZVFiY1dlbExYZFJMVy1OamJnbGs3dUpYYUNLaXFUdEdhWkhYOFR5Q0NWbVdVQlBVQUtTU1dEUGVBNF9BQjNZWDUwa25BZEpGWGdjenNIN0NZWGxjMnpnTGN2N2FLandSNEJId0tHUHJyUVJfSjlWaHpWVDF2YVB3am5R?oc=5"
-  },
-  {
     "title": "Professora identifica sinais de violência e ajuda a resgatar menino torturado pelos pais em Manguinhos - Voz das Comunidades",
     "date": "2026-11-12T08:00:00+00:00",
     "source": "Voz das Comunidades",
@@ -274,12 +328,6 @@
     "date": "2026-11-11T08:00:00+00:00",
     "source": "R7",
     "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWWg2NmVQM1g3LUdueDByRmduemctdVJIVHpPRkxZaHNuQUFVZ2pSQ2E5RmRva2JtRTEtaG1qb1E1ZTNBbmtGbU9ic3U0UWNGNzFJQjZvQmc1eldqNWo5d2JXU2dDVm5qUFZPZEFOcUo4Wkpheks4SVdrQ3ZoT3kyS0Zlbm1nNEI1VER0bVlfbngyOHJJY0FVeGFfTXQtNk1hVFRjUTNVYklLYjc5T05mY0xhNWF3dTNnb0tKMw?oc=5"
-  },
-  {
-    "title": "Jovem foi executado em praia da Serra por vingança do tráfico; amigo escapou da morte ao correr para o mar - Portal Tempo Novo",
-    "date": "2026-11-11T08:00:00+00:00",
-    "source": "Portal Tempo Novo",
-    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPMXB4THNlcFhuTUhyN2h6aVNuTUZOWkpnUkdhbDR5XzFidDNaTFlyT05LMHZ5aXVtSHlrNWZHNXdSbEM0RTNRM0czNDVVNF9tU2NNTG42ZEIyUmRVMFpIS3JtZ19mQ0dhOExBZnplVXkzLUZERlYxSE1Yck94TGphUEJ3OUhEMmFy?oc=5"
   },
   {
     "title": "Bope faz operação no Complexo da Maré contra o tráfico e roubos de cargas e veículos - Correio da Manhã",
@@ -294,22 +342,16 @@
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSVBhNmFwQWNBUF9ZUTVxNzBXTmxYNGNpM1ZKRjlMSVM0VEY1d2hscEw4UHcwNUw5eFNXUnhlN2pkNm9jZ3BPRjljdmdqZDZBcHVqWjlEVk9qQjAtSnYweWlWSUNFMHIwRzBVSzZYampOdG5rSWR5OUU0UTM1SS1EZjRuY2hfcjJkQ21aUndyNWhzMS1pTUJCaEJQN19CN1JsYXprVE1aSWhxckJhQzJ2b1k3dU1qVHRlaW9WSUJtM0xZcDhyVlhuc3Jn?oc=5"
   },
   {
-    "title": "Memorial a vítimas da violência é reinaugurado no Complexo da Maré - Tá No Site",
-    "date": "2026-11-05T08:00:00+00:00",
-    "source": "Tá No Site",
-    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWhyenQyX0lHOUFWdlJaSWZnT1AzVVBma0xmY1hPY2dWcGhlME9DUjI2WENpQmxpVzdTWGs0ckxiZTg3S2VxN184WWRmdHRReEs2YmFNMEZINFhyTHVEcmdXdllMYlJVdzhpNTBLSXk2emk5dXJ0SzJuNVZHQ2xRei1mTVZ0alU2YjdEcERuRF80QURhVmpWZWFmTFJEYVAyUUJDVXF2UmJCcnM2YVk2djdR?oc=5"
-  },
-  {
-    "title": "Cláudio Ramos surpreende vítima de violência doméstica com um convite especial - TVI",
+    "title": "Caraguatatuba: jovem morre após confronto com a PM no Olaria - G1",
     "date": "2026-11-03T08:00:00+00:00",
-    "source": "TVI",
-    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNVy1yZTJzVFJyQkNNQUpkM3RhMS1Oc0dhYjVGUnhwTTE0UUdvdHRnbFNieEdzeFVaVi1sVTJLV29zcVN4VXVHTUswREw3N0lYNzRfeEFRVi1NTlhNRU9BTTJ0T2ZkQy1PdG9wdzhaazBQQ0dQMUtkZmtobVFzOVBIbTNYeDZlbUhuVGRzRnRKenBILVRTMXZJY3ZTRkZZM1ZfRFNHeGctLXcxTThEX3A4VFUxTGkzSEVFU21TYThzeUpURThmclk2XzdDMUI0WTJkeFRj?oc=5"
+    "source": "G1",
+    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWDdHSHhzSTBkSnhVM19aNFZLQUVHTU90RmYwR0J3bHBuVDZQa3N6bzVTZGtBMFQzeXA1dFNJTkxwSFpTN1NkdDlldmJIcTNhOVZCRkQ1ajB2dnpDaF9Ja2lITnFxR2FOYmxKRXdNMGRuellYV0pjMkNsWXRUSndEMDA3QXlMamhmajM2d2tvSmtZTmVnbnJPeGtTLUVqMnJFUEEzS0hSYnAwQlZsVktOU1h2Mk13YWY2UjJmQUpyMzVOVEQ2S0Y2dWxNUW0zVGZ3d2xGYTQtWWVkTnRNSnhXbHNIczlQTWPSAfYBQVVfeXFMT3lGR25uYk5XRXRoYnZDX0k2c1lKdHFuc1dkOF9iZU1mTDNDTzJCWmEwemJnLUZzdnY4X2EtbFFjTGgxTVlJXzNkMXhxeTkxWmRGdFA4dUpuWW0yMVdZb0oycVpNdHV4NWxhMDJpVjBoalBTdDlITEdGOFMwRERXdWJBNGszcVNKemxGWlJrVGt6MTFnUVZCS2gwWUxBN1YzVENNZ1NNdWYyQlk1UE5RMFZJeHRIa0Ewa0tBbzR5WnpQdS0yMjB4dElzVG5mcXpRRTZJV0RoeW1sWXduNnktd1M3RjdEYklfenN5cjNvZHpoc3dRaXNn?oc=5"
   },
   {
-    "title": "Duque de Caxias (RJ) tem tiroteio, prisões e bloqueios de trânsito no início deste sábado (31) - Folha de S.Paulo",
-    "date": "2026-10-31T07:00:00+00:00",
-    "source": "Folha de S.Paulo",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQkVhV0FQTEFZRFRfclo1N2NacHQtVHREQ1RKZXdQSkNQdlUza1pROXRwOTdzQVBJaWJCTUxPd0lWM0ZKMkJMVmJSTTF6SGluSnJNdVV6VGNwRE50YTZJNVpOa3hnYTAxRlJjR2RzTFI4LTF0NVk1N1ZDcmt5S0xYbS00d1VRcDlSSHk2MzFqMGRNX3loUXZNSkROemtJTGxQaExrVnpLVGVET0xpQWJUM2N0OFdBZUV4Nm5XelF5QzJrdDFVWGFGTzh3eXZGVXJaaExpX3U3eEZNT2M?oc=5"
+    "title": "Defensoria quer condenação de R$ 50 milhões ao RJ por operação que deixou 122 mortos - Migalhas",
+    "date": "2026-11-02T08:00:00+00:00",
+    "source": "Migalhas",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNldsTXp0bl94bDZTbWgtM0NrbGowbWtxWjBDQVNIUmYwelN6dmZNZUpiNDd5Um9kSEJESGJWZnpEZVBLeXRmSnJmOGs5YkU5ck1GUTd4UVV2NnlJenZCNVJ5enBoRmJjWWpFdjcxYV8weDVwY1M4Z3BqZktzaTV2ODFMcDM5V3pjel9DZlJjU2l3eXpMejBLeGlXbThCWnZhWnpQLS1KY2kwRGc?oc=5"
   },
   {
     "title": "Confronto entre criminosos termina com um morto em Duque de Caxias; PM prende cinco e apreende fuzis - CBN",
@@ -318,10 +360,10 @@
     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeVpDR0pqZy1sSlc1N2xQdVdTb0NrVDMtN0UyVS1YTWxYem91UGNLaFZmR01HQTFtdGlSX2lYa3VuZEpOVWxKbXg2bEplWW5rN2FFMHkwbkhLdXRqcHFOd1NCYVpFRHhsMTRueEo5a0dLOW5CSTdpbHpOWjVlVFRBeDFRd3EzT3I3UFVNNFpjYmdvRm1oTzlVc0VwUHA4bS1JSVVudVV0SXFEcGZhQVJ5OGF4ckRVOFJwcnlwbzJ4dHdjbGlaUW56dnE1ZzY2dUpuZlNtazdCZnBjTEHSAeoBQVVfeXFMTTlLSjNfRmNkQ0U1b1NFV3JPRHJReUdHdmlTRmozV0RMQUNXMnpaTlRnaFc0aG42MG44NzBfeXVWNXdxNjdCWC1nY1ZvUEVkSjhtVXlRUUtrZ19TTVZkSlVUTVRuVWpESWFnX1dFZldIemM3MlZ0Ul9oOVhuQ05BTTdKMDJpb09aMkllbC1kbTFEUUxRMEFHVm1pSUNzeWxaWUIzU0EwNG9BSFZxUUh4bVQ0d2NNSVBjbWYydmNVMnZqMGJ2N2ZmYzl4d1pGai1EZDNaZUdTWGQ1YlN4dEEwYjNSaGpyM0V5R0Vn?oc=5"
   },
   {
-    "title": "\"Colete\", traficante do CV, é preso após tiroteio em Duque de Caxias (RJ) - CNN Brasil",
+    "title": "Traficante Colete e outros 4 são presos após madrugada de tiroteio em Caxias, RJ; bandidos fecham a Washington Luiz - G1",
     "date": "2026-10-31T07:00:00+00:00",
-    "source": "CNN Brasil",
-    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnVpWEVVTXMya3F1bDdCdXZiaUVid3ltdXdhcU1ubVBiOUhYSlkxWDVuanhyYUlENU51dl91S3dCeTFmRWhKMG45eGlGZzFOWXd4ZlF2cWZtaUpuYVkyQjFONzI2X3h5YzlaMTJvaGwyX0NRNmpvQzZjSWc1REFBRHRiVFlOeVZ4VXhSakRUejhNZVFkYjU2VUttQ0FuT005cmI0R3N3Q3JmT1M4dkRJM3lwQno5dENF?oc=5"
+    "source": "G1",
+    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY3dqWk5GdTU1MTdyeUNqMTlFWV9nWUVlZG1UUm5ESTk2UVNGdjRiaWl2aFh5QnM5UV9YQmdpR3dUZWpkLWpONVN0aWM5TTBqa0YtdkVicmFRTndvdTdOYXZvbDJEM3dIRkF4UERSSUZ4cmpVdGFrMHllUk0xSnZKZG1INHFIamdLSzVNMmh5Vmd1TnhFMGVlb0JR0gGoAUFVX3lxTFBpZGt3a3JlUEJYUnFxOEhsc25qSzlpTDVqTzNhNThEZTBBNzhWRjZlXzFsVTVZNXB0VERLMGtmTUVaR1luZnpLeDhZaFMyRHZacTEzVjBaeUlvdVQ0WnQ3Qko2RVBSYkJiTmJyY3lwUFg2OHhpTUVMUFJXVUM0WEpSenRlMHkyZFROWUtGT3kyRUpXZEIyYkxsdjhFQ3Bkckk1QWtLdTNGVQ?oc=5"
   },
   {
     "title": "Guerra de facções causa tiroteio em Duque de Caxias, no RJ - G1",
@@ -330,10 +372,22 @@
     "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYXR5ZFltU2dkTnBZLXNGdDlDX1RJcFJaa3pZX1ZMRGRvazdMZEdSOXpSXzl3eWpJeGEwMDZLcjNEd2JwbzZJOXlNZXdYdFFrVDVBclltTWpnWmNIUlhJUWtjVjY5V180LWhuYzZoNE53N3lyNEdHMXd0TXVJSWxmSGhHay12cGxFNU9WMGozWkhpX0NqX2tXNlhFbzNWRHdpQ2tYOGhEaE42cl9NdVdVONIBvwFBVV95cUxPcjJfUkVtVzZ3S1U2REZwZEhLMW5xVkpBX1RkN2czWVhUM1pmWUw4TDZ5VUticFBtVm1UeXNlTVVIRzVlTS00bFg1M2czY2JEYVZXbWM3NlVlRDRYLXBvS0dJaWRRZUtTSEdySDRTbDA0V3p0eFRTbWYxX2o3eldzWmpGejQ5dkdrQUtnTk1OaXV1QkdaVUxmNFNxRXJBdEwwTzBKQ0Y5TUFwVnZFVnFOY3hxamIxTElTQnJZSUc0Zw?oc=5"
   },
   {
-    "title": "Traficante Colete e outros 4 são presos após madrugada de tiroteio em Caxias, RJ; bandidos fecham a Washington Luiz - G1",
+    "title": "Duque de Caxias (RJ) tem tiroteio, prisões e bloqueios de trânsito no início deste sábado (31) - Folha de S.Paulo",
     "date": "2026-10-31T07:00:00+00:00",
-    "source": "G1",
-    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY3dqWk5GdTU1MTdyeUNqMTlFWV9nWUVlZG1UUm5ESTk2UVNGdjRiaWl2aFh5QnM5UV9YQmdpR3dUZWpkLWpONVN0aWM5TTBqa0YtdkVicmFRTndvdTdOYXZvbDJEM3dIRkF4UERSSUZ4cmpVdGFrMHllUk0xSnZKZG1INHFIamdLSzVNMmh5Vmd1TnhFMGVlb0JR0gGoAUFVX3lxTFBpZGt3a3JlUEJYUnFxOEhsc25qSzlpTDVqTzNhNThEZTBBNzhWRjZlXzFsVTVZNXB0VERLMGtmTUVaR1luZnpLeDhZaFMyRHZacTEzVjBaeUlvdVQ0WnQ3Qko2RVBSYkJiTmJyY3lwUFg2OHhpTUVMUFJXVUM0WEpSenRlMHkyZFROWUtGT3kyRUpXZEIyYkxsdjhFQ3Bkckk1QWtLdTNGVQ?oc=5"
+    "source": "Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPQkVhV0FQTEFZRFRfclo1N2NacHQtVHREQ1RKZXdQSkNQdlUza1pROXRwOTdzQVBJaWJCTUxPd0lWM0ZKMkJMVmJSTTF6SGluSnJNdVV6VGNwRE50YTZJNVpOa3hnYTAxRlJjR2RzTFI4LTF0NVk1N1ZDcmt5S0xYbS00d1VRcDlSSHk2MzFqMGRNX3loUXZNSkROemtJTGxQaExrVnpLVGVET0xpQWJUM2N0OFdBZUV4Nm5XelF5QzJrdDFVWGFGTzh3eXZGVXJaaExpX3U3eEZNT2M?oc=5"
+  },
+  {
+    "title": "Trânsito volta ao normal após tiroteio e interdições em Duque de Caxias - O Dia",
+    "date": "2026-10-31T07:00:00+00:00",
+    "source": "O Dia",
+    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ0lpb0pGenlGalU1YmRPSlpnNXdhQWVxNWR3bUNwWnRBVmlRNDhaZWh1NkZkYmRPQmh3eDh5N2pIRHdZeE9XbXhVeDBQekVHcDdWcjlzZlJQTURuR3MxeDlyVE0xNmJiTmhhM2tGR0FpNk1FUDV2UDV1YWZPSU9ZajJSamFyWTNxSnVnaDgzOUM3TnNFYmJNYjhwOE9Sa3JmMXVDSHNwREJxYURrNnRzbVFaUGx0alAzVUdQc0szZUJtSV9yTWNhV0RwUdIB0AFBVV95cUxOM0tLNFFkczFpTWdvMWI3M3BPQmoyazhaOHRLVkVnMXRsU1lLbUM1MmY4aXl4ODlvYkpYWmtsMGlndkVSX2hudlZoRTh6dTJrZGdFQ1Buc3ZnMjFHcTBQaGNNZXBZSTlOcURldGlLWjltaXVlU3lPWkd5LUZ3bmxQb1g0S0RhMTJrUjdjZ1VlQ0JXXzlSTmVvT1RRdmVoVDIydVlySEZOWjEtMFJGMkY3Zi0wMHdrXzcyVTVQSnVITTByMGdVWGdtcU9qWi10T2Fo?oc=5"
+  },
+  {
+    "title": "\"Colete\", traficante do CV, é preso após tiroteio em Duque de Caxias (RJ) - CNN Brasil",
+    "date": "2026-10-31T07:00:00+00:00",
+    "source": "CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMnVpWEVVTXMya3F1bDdCdXZiaUVid3ltdXdhcU1ubVBiOUhYSlkxWDVuanhyYUlENU51dl91S3dCeTFmRWhKMG45eGlGZzFOWXd4ZlF2cWZtaUpuYVkyQjFONzI2X3h5YzlaMTJvaGwyX0NRNmpvQzZjSWc1REFBRHRiVFlOeVZ4VXhSakRUejhNZVFkYjU2VUttQ0FuT005cmI0R3N3Q3JmT1M4dkRJM3lwQno5dENF?oc=5"
   },
   {
     "title": "Tiroteio em Duque de Caxias termina com cinco presos e interdição de vias - Rádio Manchete Rio",
@@ -342,10 +396,10 @@
     "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUFBBU05vUE1vRG8wWFpySkRKc19LcEI4Q24xTzMzTUptcnRkT2ljY2cyRFlWdDRhaDNfakMzYXdoVy11a2tlbXRUb2dwaUY5aFhxc3BoTmlpdHBqRnlRMnZjQTJRTVFNdVNNODdqV1lrM3poeHhyZmdXd2ZIVjBsOS1OU1dtbTNuV1BhLWwtaWZQc0VsTTFqeHB3S1NINmtuSk1V?oc=5"
   },
   {
-    "title": "Trânsito volta ao normal após tiroteio e interdições em Duque de Caxias - O Dia",
+    "title": "Investigado por mais de 20 mortes: quem é Colete, traficante preso que teria trocado de facção em guerra do tráfico em Caxias - G1",
     "date": "2026-10-31T07:00:00+00:00",
-    "source": "O Dia",
-    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQ0lpb0pGenlGalU1YmRPSlpnNXdhQWVxNWR3bUNwWnRBVmlRNDhaZWh1NkZkYmRPQmh3eDh5N2pIRHdZeE9XbXhVeDBQekVHcDdWcjlzZlJQTURuR3MxeDlyVE0xNmJiTmhhM2tGR0FpNk1FUDV2UDV1YWZPSU9ZajJSamFyWTNxSnVnaDgzOUM3TnNFYmJNYjhwOE9Sa3JmMXVDSHNwREJxYURrNnRzbVFaUGx0alAzVUdQc0szZUJtSV9yTWNhV0RwUdIB0AFBVV95cUxOM0tLNFFkczFpTWdvMWI3M3BPQmoyazhaOHRLVkVnMXRsU1lLbUM1MmY4aXl4ODlvYkpYWmtsMGlndkVSX2hudlZoRTh6dTJrZGdFQ1Buc3ZnMjFHcTBQaGNNZXBZSTlOcURldGlLWjltaXVlU3lPWkd5LUZ3bmxQb1g0S0RhMTJrUjdjZ1VlQ0JXXzlSTmVvT1RRdmVoVDIydVlySEZOWjEtMFJGMkY3Zi0wMHdrXzcyVTVQSnVITTByMGdVWGdtcU9qWi10T2Fo?oc=5"
+    "source": "G1",
+    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSG1TV3gwV1BKa2o1NzNVdzQ5ZW1pXzh2a1ZOUDRIeFpLUXFPalM0enJ4VTg0alFGVzJyNkFaWWlzd21JcEozTEdKeEJjcWt1NFhBMXA3WHljcmUtZV9OM2JHM1dqdU05WjNDbkFJeld3UUtHRFhSaFFZQktMdmd2UWlhZDhycTZvLXZhLUR0Qk1tdHVtY0cxMnA1N0xaTERYWW5wVXRpTdIBtgFBVV95cUxNRmVEZnRaLWJKa2VVVGNrUjJ5bFJJZXFEbkRUMjJCN3hraXdTTVA3b1ZPVjZ2d1QtQW9MRDZ5QktTWmdjMU1PUFdmSGhHaTlmZk9RZEZ6ZFVmWkFmdnVfeng5WEJnd19fcnlRVFd6OWxMUUhLVHBOSk56dFRQUm9udUlEenVBM2JiS0RsSTR3Rk9mbUF1ZnlZeTN5dkxFTDlUR3ZoVnRHMlFQRVlYOHEwcEhpbGRWZw?oc=5"
   },
   {
     "title": "Duque de Caxias (RJ) tem tiroteio, prisões e bloqueios de trânsito no início deste sábado (31) - Jornal de Brasília",
@@ -360,10 +414,34 @@
     "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOSmF0ZF9UM3RPS2RjUUNJWldtd2kxd2dXUzl4TkNWTU10ZDZkc3NRR092T0dIMXBXUzFpdThhY1Q1MVQ3T0hyNFNOZExQa24tRTJQTzJES1Y1ME96UjFrckI1VUNVbDhhWnZDLWYyZEtISld4QTl5T0JzYnZlX003RDBmbEpTNTBnUHI4eVF5UTZ1Z1RsR29qc3pWbTRwRG53VVHSAbABQVVfeXFMTl90dWRZLVE2N1dLRW5mb1BKUUtMLWV5SGN1MGNkWFlJQ0hPZVNrZUJ6WUMtalhhREF2N01GSTVmMjhCbnFIQ2lGakpPYnJoVjhjOGVWYi1QLXJNRDRJdlJVUUQ1azFNVW9pYjhIWGxuNUlaT3o0ZGZTSXFiTEpuSnFsdzJGODFjSUh5Y2ZmZGVTaTVZRkc2S3FOVDlKNUNkTkFKVG43SVh4YnJWbkJUaks?oc=5"
   },
   {
+    "title": "Ônibus é incendiado em Irajá após operação da PM com um morto no Rio - Brasil 247",
+    "date": "2026-10-29T07:00:00+00:00",
+    "source": "Brasil 247",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNZnFtYy1XT2JLMVViSVd3S1JtQlpWUU9WN1ZDRDB3NVZxNGUxUFZfMFlEMHFDQm8yYkJsRVFyeVd3MDZ4UlR4NVItNTJoWk40QWhjNTVua0lEWHFPbDNKdkozTVVnNHJYLWRvaVhOSVh0MTdTcHhpNGlYUkxmT1F1M1RTaFlMUUdRTjFjN3ItQnRoZnRqUmx1SnF1bE9tZjcxNC1NMlNB?oc=5"
+  },
+  {
     "title": "Vasco x Flamengo: torcedor é baleado em confronto de organizadas em Duque de Caxias - ge",
     "date": "2026-10-29T07:00:00+00:00",
     "source": "ge",
     "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxObHVMbUdNM0g3clhCVkRlUTg3d3JSRUVVemhwSHNTX1NRN2N1bEswWGJ5Z0xncG1iUzhMajNMa2dLZ0hwUDVaOUtxQzVSRjk2b2RlQm11a1owOHVwNFFEUERSNkVOa1NPekVQc2Z3d243ZW9LSnVNVTZtNTlvWmJ0c2F4WDJTenRvSFo1NkZUX0xyYjRYS1Z0ZWdZVHJ2Rk54Y0NiMWlfVHZMNVg0SkZCZG9wNzF0dDNOQ3lmdEJOaDNXRFpIVENCRnNnX0JBMXhPdHVKVVh2LUhsT3Y1djRMZmxB0gHwAUFVX3lxTE9FYjdmVnhBbC1iOU90OGVNZkNxb2JLOW04MWpEV2h2UFJ6MTZvcTQwM3V0UEpSMC0wb051aXpfLTQ2WUZBSnBnTnk5YWVkdTFTdElzV0czY094Z0ZkdWwxX0pScEctZGJ2MHdUVHhudzZZVWlfbm0wLWttWUFSMS1TYTlTRVNILWFUVFdJQmdGSlZhUjc4WG8zakJhTXExTnBVd0phUTloS2U3U0JnaGZjQ0ZvM1cxd0NEdlFTemlSVjlvUHNseHhFV2dwZ0RNWG1xNUItVnp3R1RfcUxETUhHaGFweUpxa0E5bDVOdEtodg?oc=5"
+  },
+  {
+    "title": "Operação policial deixa um morto na zona norte do Rio - SBT News",
+    "date": "2026-10-29T07:00:00+00:00",
+    "source": "SBT News",
+    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWVhqMzJROWV0YTZVd1hzdkNSeE15MnRuZWUtYndqYmtUQ1BOZEVPVnZwQUtuMXpURkZ6WHZJemx6Y0wyMjFaT0twSHBNYmlJLVZxcEwwRXlMUU8zUUVhY2FhRkl1dUtmaDBhWFBzelRfRktrSGtFaE15X21IYkJ1Xzl5MVhzWGM4UnJvMjIwcG9XWWFzaFJBVDd5UQ?oc=5"
+  },
+  {
+    "title": "PM do Rio prende dois chefes do tráfico no Complexo da Serrinha em operação - CNN Brasil",
+    "date": "2026-10-29T07:00:00+00:00",
+    "source": "CNN Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTlBVHV3Z0JmeFRKTG4zcnMxUmRQUTRKQ1duem5fWGI4WFhXQ0NZVUFvWW5nUzc2NWhQQUNQbDdtazFrRW9aMzdRa0dMQWduUzZselNDQ0xGaV92UElhYnFaQ3JYRElGZzlGWE9fVTVleC1sbU9uNEhJa2tSOGNTV0lfU2w0NWlaY09WZDJnUHEwaUNQSE0xMm9xMlZvUVdTNEk2QmQ4dHBWd1E1TURqTlJMRlRRMVZ1V2JyR2tHMENMcDg?oc=5"
+  },
+  {
+    "title": "Na manhã de 28 de outubro de 2025, Wellington Brito, 20, mandou uma mensagem à mãe pedindo que fosse buscá-lo. Ele estava encurralado na mata da Vacaria, no alto da Penha, na zona norte do Rio. Foi um dos 122 mortos da Operação Contenção, a a - Instagram",
+    "date": "2026-10-29T07:00:00+00:00",
+    "source": "Instagram",
+    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5UDR1V2pLLTA0OHd0Yl9jcGFiSWVhdWNuelUtU0x4TWYzNW9FdnpGWm9fZnQ5VUtSTkxGdUY1MmhDaDBKeVdDSWRSY0R2U1NYM0E?oc=5"
   },
   {
     "title": "Dois traficantes morrem após confronto com a PM em Cordovil, no Rio - R7",
@@ -378,10 +456,10 @@
     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSFpJaGY4Y1p3Q0pGNHFCWFFIMjhwQ0JOOTlUR2JZSmM1RmRwWTFlNjJoYm84eTcwZ1NKc01QWDdHdlVZaVBLclUwWERHbWpLUjExeDNhN2dpNmNQWVJ0VWlZNVNtVGZaR1dOQXU5VUphOG9IYzNfdk14TmlpZEpNTl9xNFNNV1FmQ2l0eTVqbmF4RHpYcEM2S2ZwOFlmUGdLZFh3dXpXMHlQQTDSAbABQVVfeXFMTUdtSW1qTzNSSkszUXBvQ0NZTGNMczlRMFU1WVVsQkt0REhOVXJncDFBdVkta1pZS2JwUUcxa3VwN0RnemxIX2dfV2xBaUFmeXpqdmR6dnJ1bHhlZ01Jd1ZsdUtCODZtUm1wWjJKQlZGZ2xLc1RVaDdncjdHaUcwa3hXZjkyQ0FRTHFQTnhsS0lGRk1vanRma2lkci1UX0drOXVtY0dpVVJxYWNEeXlXNHc?oc=5"
   },
   {
-    "title": "Apontado como gerente do tráfico é preso em Duque de Caxias - O Dia",
+    "title": "Um ano após megaoperação com 122 mortos no Alemão e na Penha, ao menos 33 alvos estão foragidos, e chefes do tráfico vivem na região - G1",
     "date": "2026-10-28T07:00:00+00:00",
-    "source": "O Dia",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSU1DTEtnZXM0ZS1jam13NmZEVldZMFlhREw5MzZYaTJfRXk0bm5hYzBnaVdnVFc4b213LTQ2QjFvQmJvWkFyREdWeWpicVZQM0dlRXUyRUhZMHlHN2N5aE4zUndOdlhuZUtJaEMtcHFscTF5Rno3WGJOV3J6V0JWYmVfa3FvdkZpdWcwZ1R2SFAzQ19ZYmo1WnJDY3ZWR053WG5rbGVNeDZIWUVzZmQxVHJaeDlKTnBTc0HSAb8BQVVfeXFMTXFILVoyRWl0cXN3M3ZPWWtnNUZjdjRnV3duSkZLeW5mc2M1dWZsbGtBNWd2cjBEZzBya2tFNjJPV09YUkhPc0hxdGFyMHpoWFRRRXZNSnNVVFpPMHFCUDNlamt5enNEWERCYjZWcUlTZVo0SHd1MUhBNlcyMlI3dmpqSkV4dk5iNXBMUUtBRWg3TXM5ZnF4V1VQRFU0RzdWMmh5SXNxT2UtQzNUX3JSekZnTkJ1dFViUnNFYVUzS1k?oc=5"
+    "source": "G1",
+    "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3hnaUdQbHJCaC14VmJRVktaa0NtR2VyWV9HWUhBM1VfcFhhMnpsSnFpQU5vcERmQk1YRkkza0xUSF9xS2xaXzNkdW5uOVJWMzVBbnRXSmE5SzZ3LXdMcVRJSE9jTjc0eVJrVjI2SUxCQ1drMGNYN1d3MWhIY2o5UFgyOWZLUjZyWHhDNWRUWkFOSE9YYmJVMk9UZEhSOVlHRGloWExvTXNwenPSAboBQVVfeXFMTmtNS1VaQVM2S1NseGItV3lfUnFqM3BnQll4Qi1JQmwycnFnUl83M090TFlnRjJ1VE56NzJEM09FU2VxYkJZdkxScnh6UkdJUVAzb0V5THpiRVQ3azNCUDBZem4ta0U5Q2REMzE2ZWI1cXB5S0lYRE9rYm5PeWs2VkZTTTdJV1VVVmpfTERMRmIyZm9ST0dYazBrcFRXUW10WDA0UGlFc3hHdU83dk9ycDE4RnlKYzIxZ05n?oc=5"
   },
   {
     "title": "Bala perdida atinge criança no Complexo da Penha - Jornal Correio do Brasil",
@@ -402,22 +480,28 @@
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNVWFkdmw2a3dOZUhnX2lBbWtTcm52dFgtVjlSZk95Z3Baem1qTWVFb0pWc1loYkdpYk8xMEhZWTFZUWtQUW5PNDNSZ055QWVzc3dkNjJ2elh0ZjJ1QUkybk1mVGhxZXJUaUwyWFlNMkhGVE1rbXN5SG1oMVJEc0NneEtLSHItSjZaaERqdjhrZTMyZXRaVzdqd0ppbl9uaTdYN2lpeWIxdm8?oc=5"
   },
   {
-    "title": "Dez suspeitos são detidos após confronto com PMs em Duque de Caxias (RJ) - R7",
-    "date": "2026-10-23T07:00:00+00:00",
-    "source": "R7",
-    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTDg5NkdJRzdERkRuM2VjcEZ5d3ZRYjhhdEE2NV9oSEZkYlEwcGN0ZVZOVWtHWEwyZWxKTFlZMUJubDJJcVdpRVplNXU4XzZBQ2VtejVkUzVjdF9lT1FRRTFJa2R2N0U2X0c4NDMwS3VZb3c5S2JlTTBjTnVaamx0aXdMY0VoMk5pellJcWhJLW9Hc3Y3THZfU1RSa2N4Z0Q0RU9KcllCaV9Zd3JJVEdLODNTbzRWYUYwQ1U0?oc=5"
-  },
-  {
     "title": "Pesadelo de lesões! Milan sofre duas baixas: Goncalo Ramos e Samuel Chukwueze estão fora do confronto contra o Bournemouth - Goal.com",
     "date": "2026-10-21T07:00:00+00:00",
     "source": "Goal.com",
     "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPd1Jib3czMi0tU19VWmFJMDJtZ0hlTm8zejNjQjBoY21OTzlOeTk2VEtNT0FscUZDXzNPSnhpdGpXMDhPWDlBYXpHMVZLcFBuZ3QwemE3VXhiU3dHVGd4VWlzQ3dfMFJ1ZnJqNVJfRDR6SWwwekx1MWw0cFBHc3ktdzVrdmM4dkNLQmRXN3Y3OGlRLXkxS0NpQnYxMUdGdTAzUUlXLXlWMmwxb196XzY2bUZmM2UtNkpKc2pxZXVnaVo4RDg1SWczNXBublNKT0NFVFlEV2ZBT1pvcm9KNFY5LUhPdVExaVNHRDdPdHJ1RVJqSjVMX29LRXN2blB2dElTTlBNZmE3Z0Z3QQ?oc=5"
   },
   {
+    "title": "PM é baleado em confronto com criminosos na Zona Norte - O Dia",
+    "date": "2026-10-20T07:00:00+00:00",
+    "source": "O Dia",
+    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb3FxZi0zQ2l4d0RxT2JNMXM0Q3hPTkVXdEsyYVFacC1hX05UaGo5VEZpcTRXUTRHNm5xRmktSGw4elBtdzhLbF9EbDA0VVRwMm4wSmhOeFU3Tl9iNnhGUnVlWHFkZzd6cjBJUlJCRVVkSzdFZkFUbEJzTVExZjF4UGVXaUcwaVhGQl9sM2xZVjcxSnlEUjcxSTlqc3M2alo3TVplUFJiTmxLZ1NLY2ZiQlhUb9IBuAFBVV95cUxNU1kwS1ZqNjlrM2NMVGFxeDMwb3ZIRE51V3RzRy1aeEdZZlJrWU5TOEZFSVAxWEp0UE83T3ZLUF9FSllmT3pWY05YQWl3S1R3WnVXd0lLUHZ5NXFrbHJmbUNFWTRWM2FrREVVZkthZnpwMXVSUVJENmt5MTYxbDBiOTBqNndaSGhwOXdSdFBsMzJMQ0hfdDFMNWVZVFB1TDFnekdjY3B6QnRPdURBclhpY0dzWVc4dnhC?oc=5"
+  },
+  {
     "title": "Resumo de A Nobreza do Amor de 26 a 31 de outubro tem confronto entre personagens de Taís Araujo e Lázaro Ramos - Gshow",
     "date": "2026-10-19T07:00:00+00:00",
     "source": "Gshow",
     "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRUNMeGpILUNYR05TWnRBNVRUeHRKdzYzMWZPYy04RVU4VVN4UTR4eTBESWI3dDg0bzkxamgwTkw0QUdMdFc2UkVZTy1ySGx0VTlCNlA0SGR1ZnVxc2ptUGJZQ29vcHZDcy13VUdhQjl3SHpuMzZJN2hlT3FFUXJqc3JHNHhCaUNjLTg4M1hhQ2FQQTBxcTg2cUp2WHRqNC1pVEdwU3RsQTM5T2NvOFpacFFnSmR2MUdhdWVNeUVmX0g4U0RuTXVXekNZZXB6SjIy0gHfAUFVX3lxTE5hTDNJVW9uTkZ0UUJfWHFMS3NGRVZ1d3AzRDFtcFBvZzd6MEcxSDFUaEd3a0h3c3RIbndRckVSX0JEWmlrcDY1UFpINHZFVWRoOXNoeW5lc2VLZkI1NmdzV3NYY0FCdko4cm1QTzlyakJkWGRZMXRSNHBvM0otUHp4WlR5ZGdiV0RxdHptXzJWMWtna3pCMk92ZUstNGx5NnFyckNYb3F3ektob2dyZkFCeXRzMjhrek5QcUFaNV9aX0YwSHJibFVZZVBUMHhBRE9kYTNEWlJQUUhfUGRNeFE?oc=5"
+  },
+  {
+    "title": "Operação na Zona Norte do Rio desmantela QG do tráfico e remove barricadas - R7",
+    "date": "2026-10-19T07:00:00+00:00",
+    "source": "R7",
+    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPdExrX2FHNGExRTgtc2EteVJYems2UzB0SDQ5N29fbXdvWkFSVmY4NWNhWHB5SWh1NWVLcXo0c3VUS3hualZabWV4a192VzBiNVRkOV92NDVwTkFWR2ZiT3FGLWkxNnJwVVh5OTJNQXNjVWJJa0pZaFBnWHBrVFJYYWxOUzRmOEw0dnc4dXhCUmJzWWRWcy1XSDdrc21PcXRiT241amhlMUpYbi1TYWotN29LRFl5ZU1XbktRdlJkWm1TRXJGUkxJUg?oc=5"
   },
   {
     "title": "Intenso tiroteio assusta moradores em Duque de Caxias - O Dia",
@@ -438,16 +522,34 @@
     "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQaEZ1NmtlZ2pCMkplWDVfSjlvdVV0NmdjeGE2X0JSZW1NZzBVcHVBMU1TNnhzMWlVcnlpMWRvZnNObDd4QzlpbTh1ZDh0bFRrY3YxUHprZFVUekxTTmxZa203S3BJQ0hCTldZTEczR2k3SjMwVVN4X3hQTmIyWnJhUk8xSDZ6OUJvX0FqUlRvc3FGN0FZeGpuMWs3elRJNzRHNkVCTWVWV2hCdzNSN3EwckRNY01hR3dRbUdPTUFubGM3akkwdGprWHZfX3ZPOGFPSHp0WnN3?oc=5"
   },
   {
+    "title": "Crianças fazem festa em praça marcada por mortos em operação policial no Rio - Folha de S.Paulo",
+    "date": "2026-10-12T07:00:00+00:00",
+    "source": "Folha de S.Paulo",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPekpZUWhTVGtaR292WFljVGhnZFV4MEUyYUU2N0cyTmNyYXBXaV8yWnpjTUR1WHVXMnJxS2NXdGE4NXNBOHBzb3BwVjFQdm1oMzMtekw5Q2FhLUFEQ1kxM2ZNQzM3eG9QX0cxdXlwLVAtUmd0UllPSlI1Qmplb2hRM3NfWEtYUWp3TTFzQ3g0TXFISDVfVkFMUWFoYUlkUXBvTHlIZ1poSkZCU3hiNmdFR1pZX0x3QlVtbW5QVzV6UlZtb2w5RF82RTFB?oc=5"
+  },
+  {
+    "title": "Homem é morto a tiros em Vicente de Carvalho - O Dia",
+    "date": "2026-10-10T07:00:00+00:00",
+    "source": "O Dia",
+    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRnFqaTVDbF9vbmhVcGtZQk5FR0xka2lGU0ZyczBXTExEc3V0cVJNRHV2VlJJNXBvMk9zTm4wbXREUktxTkwzeEZRdXhBSG9SRDVycFZ5YVIxeU1wUVc5anU1ZVE4WElBWFJib3o0angzQzlpajZiOHJqa1pvMXpsYS1TeGY3ZFN3Y3J0RzFhdnMwQVd5VHdaT3FGRWo4cnB0YTdxcXRR0gGrAUFVX3lxTE0zME81OUdpYk55OVRhb0dCZTFrQV82am1jRldoQ1pNeUZ6d3ZnOWJiRGVDaVNhZ2Ewb2ZDQnlHSy00U09xREU2YldOM0h6WTl1UmRKeURYdnM2VTVfUzlUMERMaks0RW1IdGZHM0x6NVlYU3ZxUkdnUlpTZ3ZVbG5fT3pmM09oUFRuanhRTXRUS2xBYURQODd4QXBQT2cza1c2bTdZdTg1UDYyQQ?oc=5"
+  },
+  {
     "title": "Mulher morre durante confronto entre criminosos em Vicente de Carvalho - O Dia",
     "date": "2026-10-09T07:00:00+00:00",
     "source": "O Dia",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPemM4RUxWa3k1TnVsMjhHNldGMzNWZ1RaMFZmM1N1TlRMdU11TkVrR1RKTG9LWEtaWEUyeFJWb2tjWXJ4RkNKTkV4S0ZtejdzeXdVa1ZfNERrbm95eUdKN2lBc2tnb2trZ3liMlZqQ19RU0I0cng1VzUtbGN4cGNQTFF1YWtxTFVzaUZVOFd1Y25rQmhiMUpycXdUamdMcE1CY1lrNWViY2NxRVdmZXpRSHZDLUp3YUUyVEYyVEhmSW5CVThIWGh2dtIBzgFBVV95cUxOS09kZXJyeUczWGMwOHdXbzAyMTA3Q1NDNV9xaHh1dE9tN0RVV3p5aVdMOHFBNFhkd3hOeVhmeWNObXVtN2JETTU5TERBVHZSYW9rTUY3ZDJKNmFCVXlUaWhyMnJWUmRmS2toSVpuYzloNE44WGJRUEtnNnhVb1p5cksyMi0xeElLclpfX2UweUtCRDlpM0dqM2dGTENieDhYTS1Wc28waGsxWkVKUlVGdE9pLUFfcVFFY0MyaVFaUi0yNENoOUR5YmNkSkV4dw?oc=5"
   },
   {
-    "title": "Operação contra invasão de traficantes termina com seis presos e dois mortos em Duque de Caxias (RJ) - R7",
-    "date": "2026-10-09T07:00:00+00:00",
-    "source": "R7",
-    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSWp5bEFHb3V6RlJ5WWU1VE8xOEtpOFdOLWhBMzYwdXhVbTNreV9oNURPYlI5VlNrVEdwV1liZUhYUHR0M0ROT3lKV3ZRaHB3RWxXV2VnS3ktMnRwUWNxMlRPMjhfQ0V6Q08tSEhQZl8yNnpFNzFQSUFQMHZieDhXbndUTFBGQzkyUUlGdTIxSDFUM202WE9IeDJ4bTJyWjVmazVyME85eWRHM3ZtV2xlT3l5X0Z6b3pRM056Y1pDTm9ZSGJqa05aM2plUmliczdfc2hfbjBrZWNTTHBRb2tJa3VsWUpKckdR?oc=5"
+    "title": "PF faz operação para combater tráfico de armas e lavagem de dinheiro — Polícia Federal - Governo Federal",
+    "date": "2026-10-07T07:00:00+00:00",
+    "source": "Governo Federal",
+    "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaEpYNU9DMEVzVzc5WDZHcDQ1M2p6S3IwRkhVMndWTElsb1JZTTM4cjBGRHp2dnRGSUY2WGFyRUZHdGE2VHp4QWVDZlhaUVNDcllPajFqQlROZmQzWndjZkV6cFhXT0szVTQzZmJDT0kzbXN5Tlp0YWY2QTkxbkZRRmNsVkxVN1FPNWRqWHEyRUFKZmFVQVhCcFV1dkdiSEFqSzNackl3RE5ySmp5dFQyanBaSTdQa1ZZTElyTHZ6OEJLb3hvY1E?oc=5"
+  },
+  {
+    "title": "Operação da PF mira policiais acusados de vender fuzis para o tráfico - Agência Brasil",
+    "date": "2026-10-07T07:00:00+00:00",
+    "source": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQbFpNNjB4dDlHcU95MURBTkM3dUp0TVhpZHZjazR2OGZLSWFFQXB3bnN2dDZacVJybGlfU3BZb083Vm51b2RlNS05eC14dXJmdnNiNER4b0tQdXMwaE9zM2hWWEtJUEhIbkNXUDFJajhLa1pMTEdDdGN5Q1MwYWM4NWV6SzZKU2x5VGdSU2VkTjFBcktXUWZyLXhnWUNESEJQRm1yRV85c3RiaVF5ZDlWNXFyWkpFaGtBNVV2YUhQd18xVmc5R25RdnpGU0tocjRRMUdWanFOdW5BTVVVNHRqVG9n?oc=5"
   },
   {
     "title": "Violência em Duque de Caxias: oito pessoas, entre elas uma criança de 5 anos, são baleadas em praça - Extra online",
@@ -456,10 +558,10 @@
     "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNd3VyVF9ZUWVDLW5LZzlFVjFpaHFQTDdkVllnUEVkZGNpMmI0Nk9QWjBXbW11Zno1UGdIaW5rVjZyRkpIX2sxc1pyTkx5Q3d4TkV0c0dxVE1wYUZKN0M4ekFmbHgwS1FTLTg1ang1bmMtcFN5NlB6T2g1amNRTjI1NU5vNGVUWDlMMXNYOF9yeDFFNTdWV3pmRXcxRmlIdXdTaXBlQTdyUTZpUFFmTWJ6Z1Q1V0NONVpWOGVIMWVHb1VLX2stNGVOZzYzSlBTOS1PTFdhc09yQUEyOWF0U3VEV1RZd1RaYXBQdkFRVTRwUHRYWl84cGfSAYQCQVVfeXFMTW1reUFmY1FCNWpUeFVjUkE0ZE1fMWJ5Qk5ZWks4S2R1R3N1di1rdE5YdWtwY2NzcFIzYVJWZGtBT3p3LWI4d0IzN3ppTF9haXdMNUVMUlRrUjBZMjBXTDNENEw5NTFNSnhSQk9qZzNqOEZZeDBvR0pjTmJTUUh6VDJvcjRfd183QVJpWXkxR1hUOEJVN2F1R3YwX294cUxtcGtONmpIbVFDN2dvR3duUTRabS1ZTTQ4ek9tWFNRaXBRYVlXQ1Z1MDJBQ1o0SFpXUkFBZzNfV2FpNnB6WG51eDE1R3Q2OXlmQWVsZmxpRXVYOXNhTWc3ekx3Q1ozbHhFeVJ3ZmM?oc=5"
   },
   {
-    "title": "Goytacaz recebe o Duque de Caxias em confronto direto pelo G-4 da Série B1 - GF Esporte",
-    "date": "2026-10-02T07:00:00+00:00",
-    "source": "GF Esporte",
-    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNV05PNWhzRVlJMUU4a2hMN29vUGFtQXZaNkhRS21YSDJIU2NZdmd0MkJBZ0tjc1NUdjRVOFRWbWNyc21CR2hxSnQ1aHFIcWNyTzViLXJZY0lVeU1OV3FzQUFrWVA3ejdZQlFhdlVlY2g1MDJzMTJWTHdUVWlKcDNFeFU0R19ERGZKdGdLZ0lCVnBESzduNDBldWpRYXpMNTBYZzBCekNLNl84QW9GMmF3MVk2VE1jYnQzT290ZU5jTkdBUUp6aTJZTg?oc=5"
+    "title": "Ex-secretários que comandaram chacina com 122 mortos no Rio são eleitos deputados - Alma Preta Jornalismo",
+    "date": "2026-10-05T07:00:00+00:00",
+    "source": "Alma Preta Jornalismo",
+    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeW15Ull5WUFjaVV6a21LMzFkTnpoWW82TWhxRDBXQ1pGOEMwNW00THV6TVNxOEk4NElIQ1hzcEpjNGctN1NmbUJWWTJESGQtZmhPLXRnVWxNdExkWTR2aVZlbU5nRDdtcTVtSlNTVklzNzJJV0FnS2RSZ0FlaXZfc1N6eV81dkJOTDlfVGhMNA?oc=5"
   },
   {
     "title": "Complexo da Maré: operação e confronto entre PM e tráfico quase terminaram em tragédia envolvendo adolescentes dentro e fora da favela - O GLOBO",
@@ -498,6 +600,18 @@
     "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRk8ySWRCRnZhMXFRNDhHazBOTzFCWUNaM2wtaWstaEJ3d2VLOGxBSUV3UVFvZWlGanphLXFWMlhlZmg4a1M0elZZVlR5dGpsUDdvVXFJRWpHZG1KNkZOVjFNVWV6dzhDRko1ekFONXI5N2c0RDBidHZpaUFoMC1aQWFYUGIzYzJxeUhOSXUwMjhRSTkyTVBacFZlOEh5bEXSAa4BQVVfeXFMTXA3c3FrUlJidWF4VTFlMjA4cDFQTHN3TFZOX3lpdDQ2QTBuN1ZqMUVreVo4M2ZOYWlCS2dYVFRkSk5JOGVzblhBaW1MNUhNSFFSTmREUEktSmI3X1NQNXotZTJhYl94Xy0yTnNJMUhzUzRYZUgwNWRlU2VEUEdxbHczMnpfbG14aV9iWmdCY1BaSG41SG5yOVRpcHhVb2xTTTU2azgxaVkwUkQxOHF3?oc=5"
   },
   {
+    "title": "Operação na Maré contra o TCP deixa três suspeitos mortos e 13 pessoas feridas, entre elas uma criança e um PM - O GLOBO",
+    "date": "2026-09-28T07:00:00+00:00",
+    "source": "O GLOBO",
+    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbGNCeWRVdmJlb3NJOGxiaVNLZE1Wc3V6R0FVaTZLM2JKRTQ1V2NqSmFsanJjQkN1Z1pUNHpUQ3ZnOG5FOFctQy00ZUtMMEZIUVhUbHZJRVlJUHRsNUtudGxWWVA2dkhFZl9pR19EbzZPMGZSNGxtWVA4Y3VDaGRieEliWHVBWVFvY0RuMzdEMUFEMjRwVGk3bEE2Sjh3WDdnWjJLaWV1V1JrQnQzZVkzMUd0WURVZ0M5ZXfSAcgBQVVfeXFMTTB5MVdCVS12N1JNZHFTdUJZUFFDY2w4VHFpd1A3TVgwNlc5dXk0aVZpazQ5aGZfUmdBd2VENDBpbGJRcFZ6VjhfalE0N1hmOS1MYm1RaThWVk90Mm9vbWczT0VqZ0lTLWRiQ1ZGYVlqbDl3R2ttNXhvSDdkWTAwblFRWnpOekdXQTFjNm1lcjdVMllsQVcxckNzZWJ4Q21GdFQ0ckQ3NmljRVBfZXpacEJJbjdDZm1peHg1MlptM1hjZWNKOGFrWWw?oc=5"
+  },
+  {
+    "title": "Operação da PM no Complexo da Maré tem um morto, doze baleados e sete presos; ação mira TCP - CBN",
+    "date": "2026-09-28T07:00:00+00:00",
+    "source": "CBN",
+    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNQkw3clk4OGpCN1Q2d294Ql96Q3prS2RudWNrWFRKTm5Dd0tpUWlsRU9Qc3hrYzl1RkNFLVd5eHBEVFZ3OXlJZzNFV0tRU3pvbllrOEhjQldBWFhCMVNqTWZCS1ZLZi05T2ZCZHFSeDlMZVk5b3lHdkloTndEOXdKRUxEekRFRlQ0Q0hYM3loSFBheUx1SEVsNFZhZHhQbVpwSDRkOFVzZi0zSmpPNmREbERycHI1VjlualdBcGk0T053VlRleXoxV2R30gHYAUFVX3lxTE9EZGpuendsZzBzV0Q1d0xBYVNEZjRWb1cwVXRmWmRVbUdiQXM1cTF5UmlnSDBLQWNEaGpEWFQ3RmtsWmxzbWRTU0Rsbk9NZFVOTXl2VnBXSWFPN01fUHBNX0VRQXdScTBOM3VxSnVMSklDM3NzZ1dFZGdBMkRvWU5EVFFSVXRONlJwVDVNZ1doWWM0bGJVTWtQcV9sU1NjbGRIZjNGRjBwN3E5ei0xSE03ZVpTaTFORFhiV1BQTkFlczdLQlF4cDhadkdZaUlxMU5sSjREOFlWYg?oc=5"
+  },
+  {
     "title": "Operação policial no Complexo da Maré deixa três mortos e mais de dez feridos - CartaCapital",
     "date": "2026-09-28T07:00:00+00:00",
     "source": "CartaCapital",
@@ -508,12 +622,6 @@
     "date": "2026-09-28T07:00:00+00:00",
     "source": "G1",
     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQbDZFUmVyeFM3Vk8yOFBlLUxHanpQOFh0MTNreDZtak5DVi1GREJQT01DczItbl9sVXVPZTBYZkEyYnVzdkNIZXJNaHpzQkRKX2RmREJrdHZvbTlQdDBaOVJNZFM3Y0VZSVhyYmpNcWl6QXBDVkJILVpCZUl0Y1YxcEFHekZPRk9vNHBSVV9oSktyR2F4TTU1OEl4ZURnRElkNkJtM0FXSlJOWXExXzZORldNUmtrRVozUHVDMG85N3JLZE5vY1BGTdIB1wFBVV95cUxQWkpqT0w3WFpVdTVHNjBJeWl4ZFJadkpJR1hYYVpoZ1pqUEh2VmktYUpTQ19iS2w4THQ5WTVOcnNtb19DUEdKNFd0U2NXRTgxV2RkbVI1eGN3R1V0UUdFeU11ZTVJRXQwVldEbGR0TDI2U2xva0JCNGVPWWM3ZjktVFo4UU94TkYzdW1VMTZyT0RjdFRXWXpPSTQ0TnUtNDkybGJpYS00ZEhVNDE2aXFtU2htRWhpNkFndkg0dmMxWUpHNXJTcGx6cFhtaFhYZnZxOG5wclFYUQ?oc=5"
-  },
-  {
-    "title": "Operação na Maré contra o TCP deixa três suspeitos mortos e 13 pessoas feridas, entre elas uma criança e um PM - O GLOBO",
-    "date": "2026-09-28T07:00:00+00:00",
-    "source": "O GLOBO",
-    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPbGNCeWRVdmJlb3NJOGxiaVNLZE1Wc3V6R0FVaTZLM2JKRTQ1V2NqSmFsanJjQkN1Z1pUNHpUQ3ZnOG5FOFctQy00ZUtMMEZIUVhUbHZJRVlJUHRsNUtudGxWWVA2dkhFZl9pR19EbzZPMGZSNGxtWVA4Y3VDaGRieEliWHVBWVFvY0RuMzdEMUFEMjRwVGk3bEE2Sjh3WDdnWjJLaWV1V1JrQnQzZVkzMUd0WURVZ0M5ZXfSAcgBQVVfeXFMTTB5MVdCVS12N1JNZHFTdUJZUFFDY2w4VHFpd1A3TVgwNlc5dXk0aVZpazQ5aGZfUmdBd2VENDBpbGJRcFZ6VjhfalE0N1hmOS1MYm1RaThWVk90Mm9vbWczT0VqZ0lTLWRiQ1ZGYVlqbDl3R2ttNXhvSDdkWTAwblFRWnpOekdXQTFjNm1lcjdVMllsQVcxckNzZWJ4Q21GdFQ0ckQ3NmljRVBfZXpacEJJbjdDZm1peHg1MlptM1hjZWNKOGFrWWw?oc=5"
   },
   {
     "title": "Operação no Complexo da Maré deixa 12 feridos e um suspeito morto, no Rio - G1",
@@ -568,6 +676,18 @@
     "date": "2026-09-28T07:00:00+00:00",
     "source": "R7",
     "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSUo4TWZYWG82R1dMeTlmSnA4eXkycExZRmx2ZDkzZTFZeTNqS19jcE1LQVlVUTZZcU5mLVdNajY4eHlYdzJrU1Jhc0EtSVZ4TnR3TXNMNWktaXAtZTdLSExjWGZDaFZzLWlZQnlBQUVxZTVIQ1c4enFNaWg4c0Q3QlNHaUw1TnZzUGlhRWpCVWVlc3h2REFuWC05b2RXa0lNTkxPSGNfYXRDMlB2WVU1Q0lzUXJ1dzRkRV9RREk3U2lkRkZ2NzhtaXBQV3ViQQ?oc=5"
+  },
+  {
+    "title": "Rio: operação policial na Maré deixa um morto e 10 feridos - Agência Brasil",
+    "date": "2026-09-28T07:00:00+00:00",
+    "source": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQV1VRN0dNTTZBc09MYV9CMXJBNm1HM29YYnRWWm93UTR5TVRybE5xOF9ucU45Q1k1T3pUTmVaRjZla2ZqM3FmRGdJU0UzNTloR1FjTDVHMmg0dmY5VzVBQXJBTlk4aXI4a1lIZ2JPcEpJNlFKRk1Vd1FIY2tPdC1jeGxCSVlNanB1a0REUElmVjkzQnR0YTdGdDNnRWVnWWNWSjcwYjBBVFNHSXEzMlJhSmVuRFBDTVJkOVB3TGtyQTI?oc=5"
+  },
+  {
+    "title": "Operação contra tráfico de drogas deixa 3 mortos e 13 feridos na Zona Norte do Rio - G1",
+    "date": "2026-09-28T07:00:00+00:00",
+    "source": "G1",
+    "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdkh0Rkx5TjRpMlU2SG5HcmlfbzZ6UVVOTGY2WmJjYzRsZVFuSmg2XzhJbmhfTTFSUjFNRUF0UjBEVW5paEpqU2JoWl9EbnNDYUJhY3NZdXR6QkgxUVZ1SDlueEh0ejM3MmdWVVpMeHhOMVR1T2NhakhubmtMaFNWZjE2VG1qUjEyTWo5RVQ4b0RzSVB1TzIyMTFTTmVaVjU4dHlLS0xfN2UwZzBhVzNOdnlfNHFVa2NBMlJKYXM1THZVTl9mWVN6eTFpZm9oa2FablBDVkM1WUo4XzNw0gHrAUFVX3lxTE1HczdNSnhFYWFCeHJnUm9tZ2RFSDVYSENNTXU1WUd1V2xtWUY4dEoxLXowQ2ZJclN2Q05iRUFNNmphWVlSRmhFNTEyMW1fYWNySV95MW5oSTNyXzBzQ3NJdG9fM3RWajN6TVZyUURGekkxNTZYYjR2Y3pjYzRZdW8wX0tlbllTM3dIUDZVcGFURjd6OFlIek1pdXhqZFcySW1YYjNhMmVsQzAxdnhkRDRqR3o5SmQzcXljaVVDaVdZVWtPZ0RUcWJCMXFQdUphSVRDY3E3WXM5dFFNRVJqd2NQX0pxblRKVnVRUDA?oc=5"
   },
   {
     "title": "DUQUE DE CAXIAS REALIZA I SEMINÁRIO ANUAL DA REDE DE ATENDIMENTOS ÀS MULHERES EM SITUAÇÃO DE VIOLÊNCIA - Prefeitura Municipal de Duque de Caxias",
@@ -786,6 +906,18 @@
     "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcm14YmpWU0NqTTBGNENlTzRWVXZST290SmpaLTJsS2hGWC13Y0FvWGpsWXhjLUZTbllkWjd5QUJweE0wb3Z4ZXNONkZ5S29KRFN2NnhXZmRiMUdlTkpidDN1WkRXQ3BwS0Z3Z2tOMVJNUkk0Q1FtNm9rX2JIRlowek5KZjFwYXRxRngxeHY1emgtN3V1NWJj?oc=5"
   },
   {
+    "title": "Dezenove ônibus são tomados como barricadas na Zona Norte do Rio após operação com 1 morto e 5 presos - G1",
+    "date": "2026-08-26T07:00:00+00:00",
+    "source": "G1",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQWHNLZXo1c2hGV0hxUGVRSFpTN2g3U1RNYkt1QXR6b2VtOTVtSFlTZWJ2c1FhdURtdUstWmdKTGExVk1QUXNpS2p4OHBBR1NrNjlvZ0Nyc0gybFo4ZHRGTllaWmV6dWw4MU5YdEpRWjROZmYzdzBfWWhLTE02cjFrZDZpU0JzLUc5LUNOZjQ4eWxFNnAzVzZYWUlYQ1hPOWF3S1YzV0xmQ0djV2ltNmFXVVFWdzRUNjJjY2Vr0gHKAUFVX3lxTE1WN2VnTzFEYW5rUDh3cjdGeWRDTVJ4UEJ5SUxka2pzRnJYeDhsN3ZHeU9HMzhnWFdtb05SR05MRV9OSEhLaC1nQ2R4LTZocEhYSmh6S1hWanRTTmljSkR3SmdhQVJpcGtIa1EtNDZ0SF9DMUJ4SURzaEwzWHl5R3g2cEQ4aEJUMkVkSVkwWVY5T3I0YUhGSWhYTFBWUjRxYXVSOGI1eXlFU1B2ZzlDaFI4VFZRdnRZMEhLbGh1cEVBN1lLNUN2WEU2dVE?oc=5"
+  },
+  {
+    "title": "Criminosos usam ônibus em barricadas contra operação policial no Rio - Agência Brasil",
+    "date": "2026-08-26T07:00:00+00:00",
+    "source": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWWhCb1dHSWZPaVZTVnRHelZ0ZUF1ZDlBSkx3NE5rMWJTNVhieTNzR2owZjNvNlIzMkoxQ1dkd2FET3pHM29zc0xRd2RwMWlZTmdMdXRrQUZQODRmSm1zR2tuU0EtYU42SS15TjRPbHo2QzJRX3NOMGFlVW1hQjBGZ1dMTTNBc3dFVUZLR255Q3ozUm9jbzVGbkRLZUFEdjF3a2tuQ1NKMnJiNkl3MGRPYWExNzktSlpRaFRpU283LUg?oc=5"
+  },
+  {
     "title": "Operação conjunta mira integrantes do TCP no Complexo de Israel após dias de confrontos e ataques em vias expressas - G1",
     "date": "2026-08-25T07:00:00+00:00",
     "source": "G1",
@@ -832,12 +964,6 @@
     "date": "2026-08-24T07:00:00+00:00",
     "source": "G1",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPX09IT1NjQjhrUTFQNTRBd3B6dlljaGFKTVdHN19JWGlJQWdTcXhsN2VCb0RobkRlTkpoX1BhSUxKSFNOSm4yQm9qb2lyanZoTFI1QWRJTGVSZmY5TXFMWEFfSGJXdTN3LVk5N2RnOE5CeFdqUjE2Mms2eWx1UDFKRDlMUV8tNkJiYi01b0p2MENJQW9XOU1ZdmpMTFhvZ3dXdXM4N2s5RUdQTS05dDRoS0xn0gHAAUFVX3lxTE9UWk5QdUJfVnJZanBfLVhIWTJfTHFfbXRwaXF6VXdNS1VkY0tTd1hRV0d0aDhQMXg3RmhoUklac3Rqa0xHdGVjb1BLelFQM3M1LTFOYTJjU0FvQzFoOFh0VEhxT1JVbTBxZTBnYzRWcDE4Z0lKODNsU245a1JsY1BMTnJiS0J3UnBrOGVVQTQ3Yk5VaHltOEw2SExxcUNQcTNGRlZCRVc2TThzZG9aZEdkbEFVWFRoWG96TEF1R3VFdQ?oc=5"
-  },
-  {
-    "title": "Operação da PM no Complexo de Israel (RJ) provoca tiroteios e bloqueios na Avenida Brasil - ICL Notícias",
-    "date": "2026-08-24T07:00:00+00:00",
-    "source": "ICL Notícias",
-    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5EdkJXOE1TS0tHcG9UMURueFBNY1phcGJzcUNFejlXbTBmSTdxY2k3RVh6bEtJOU1ROVJtVTJMaWozcXgyVFVPR085YjlkcERsWVFsUzg3anIxSlVwM2VsSlZvbk15b2tCMnRNaE92YjBPMkdGX3c?oc=5"
   },
   {
     "title": "Adolescente é detido com revólver durante operação policial em Bonsucesso - bra1.com.br",
@@ -912,6 +1038,12 @@
     "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQd2VqakR5NVV6SzRSbGtJQkZwRkhpUzdtM3BBZEVjNWU5dnFCU1JvSWRUckJ3Y0c1ZXdZR1R3aFMwWEFHaHdocVU3a2NIR3pnbmtISndYVy1PRDhmUU1rSERWQi1rNmd4bWliR3NUVWJCcjFxeGphLXRHcHVhbVRsOEU2SmVlT3JmU2NwQW1BM2xvZDg5SnJNeDdZSWxSNC1JbVB4YjBRYTBsNlB2SWpoY3U1V2dyYVY3cnpDTU9ydVh4UE5XeUdSYXlZUTVtcWM?oc=5"
   },
   {
+    "title": "Motorista de ônibus é baleado durante operação policial no RJ | Repórter Brasil Tarde | TV Brasil | Notícias - TV Brasil |",
+    "date": "2026-08-21T07:00:00+00:00",
+    "source": "TV Brasil |",
+    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdzIzZ2FYWjk5NEtnVFc0eW40X3ZhUkpCR0tTRDA3YzRqT1cyT08yUkxXN1NUS2dFcnhoa0NyVWNuSVBlUHhXTkdjbDBwV19KdnB2UlZvWlptOGNqTnpobzU1dzdneDdXS3hsRDJXSFdNbkh0cFRYVDZqbzRLNngzLW5aQld2ZDZ6WXp5V1cyemZ4RzVhSUdQel9GcGZwYjhsSmktMkw4WGNlUzdtWTRoZEhUcWVHdkVDVnhR?oc=5"
+  },
+  {
     "title": "Suspeitos de chacina com quatro mortos na zona norte de Porto Alegre são alvo de operação da Polícia Civil - Diário Gaúcho",
     "date": "2026-08-19T17:48:08+00:00",
     "source": "Diário Gaúcho",
@@ -976,6 +1108,12 @@
     "date": "2026-08-13T07:00:00+00:00",
     "source": "CNN Brasil",
     "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZlJCT2FRbUtwdUNuVERFRTVVWllBYkh5SldScWxZdWZ2d3g5Y2tLOU1PTlVWZFY0bHpaeDZ2SnpCUXdUWUdTV3B6YjlSMTZMVWZ0OE1oTk1kRXlDZjVSTUkwSjRfa2hRZkkwbW5Fckc4UEwwRGtvOWtHWWZtbUVnRzg2Z3JFaUtmdENSaHVNcnp6LUcySTRyeW1vdi1xUkhmVmFDb2FHTVRvMDNHaXFIekhn?oc=5"
+  },
+  {
+    "title": "PM faz operação em 27 comunidades contra expansão do CV; 4 morrem em confronto - G1",
+    "date": "2026-08-13T07:00:00+00:00",
+    "source": "G1",
+    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPaDlZb3lueG5uaWhSTUNiSUlUekt3TU9HYkNZWmRZODZ5NlVqQnBVR2VfYnl3RjRnbFpjTGZWNHZKQjd4QndqQVh0Q0lNV0Y0dFh4Z0xxRldvVE9PZUM5aTRIbDAwMHlKbkcyNldJM0Zvdm9lUTBTZ0oyRlZqU2c3d19aeTdvYzNIcU40WUVGOTN1UG4yUmZ6NNIBpwFBVV95cUxQaVFUajgzMlA2eWpzQThkVnFVblVTN2V3TFlHMnlLbnZDWnFqVzhRZ0xkck9BS0ppNEl2ZHI0RlozVzFNS3MwcDJIUklJajBhUUdLME9fSE1nYi1uX1hpQTBVOXBKWTcxdHJJOWNEajBaVjNPOWtHRU9JNkxhcEpNVEFnbFlud2l2cmZpTFJ5VGlJOWEyNmVrWnhnNXRiLUNaTTh1RHZxVQ?oc=5"
   },
   {
     "title": "Fonoaudióloga é baleada no pescoço dentro de ônibus em tiroteio em Vicente de Carvalho, no Rio - G1",
@@ -1080,28 +1218,22 @@
     "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNMVBrbUxqSDhtQlFvY3F1OVE0aXY3RE1IQnRuUmctVzF4R2FJQ0hJM1JzN1FXMlJVbVV4UHpNaFdCUGVkbFRtdEQ5Ym1CZTVYWnNUMjNsRmp6TXVQR3RTQWRocEVUbjRUd2VJeXlYWDdaRHRqUXBnbElVYjk0YU96TWh2VmJlY01uTl8xSmZWX0QtVUxkbEJZV1hPZ0s5MVZ3anFmbGNOOEpzODBSTmg3eFExSEtXTzlkdm82NDNqa194UGkwUy1aZWM1ZTh4bHZqZDQzNktteFM5WV9QZ29MQWxoU01mUkIxTXBTeTlxMnJSYXFZVlZF0gGGAkFVX3lxTE5LRnpuVGo3VFhNQmM0ZDVTcFlMSUFzbHpueHBPQ283cFNNczNnNzFISWRrLXJ4UlBSd2t3Qm9FNWo0N2NTSnI0RTN2THlvSU8xbXh4dkJvQkphbzdsY0VjbTVlUjd5ZENSc25OOHNxaEVVV3hIT2hUQ0w4NmFQOGo2YUJhaGtvTWpJTmRHM0U0WHdLN3JBcWdMc2MyLVVMY2k0eUY4SnVtTEktSlh5TWZoaXNEeE14cVMzMU1tMnQtRjU1U2lETURieXhvTzRNZDRPTUtZRlcxaTM2dHlXSzFBRVphSDRzU1pvam5GQWY5TURqZEZGSGNHSUdJaEZsaDkyc1N4YUE?oc=5"
   },
   {
-    "title": "Mulher é atingida por tiro no pescoço dentro de ônibus após tiroteio no RJ - Terra",
-    "date": "2026-08-12T07:00:00+00:00",
-    "source": "Terra",
-    "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMnl5T3ppa3RORHk1Qm9JcHRRbHA4ZzBuVXJMTEtOVTNtT1VqdERzd09xaWpJMDlqbzkxNWJ2NW1VUGNLRElPRDBXRE55YjhUT2l5eXNPSTZyVXNHVTNiNW9obHYzMHdjRncweHUxcEpmQ05EUVJpeTRiM2lzTTdSSUk0MDZGVEdrVllQRk9KeDlPd1RYUTg3YUxvdkZ2QnBuSHcwTDNtbDBIRFY4RTBTTU9SZHQ4VEg2S3Rzd1ZtaU5UVzc2RlREbWxiN0ZNWldJSW0tMGpZMlh5WjgxT1MtODdYUENJbTRabU02NktUN1NIUzF5WFFrZEpiUlBldw?oc=5"
-  },
-  {
     "title": "Criança é atingida em tiroteio durante operação policial na Mangueira - Rádio 93 FM",
     "date": "2026-08-12T07:00:00+00:00",
     "source": "Rádio 93 FM",
     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZlRleERYZzhDUW1uQzlDX2tkZzVVa1FtbTNZRXVxRXBQeEFIalpkQy1uVHg3SmgxSC1KR0lPNzlleXV5SC1VMjdocHdQR25sRXU0OTI5ZkVIS2hRVGhkWnpJOUQxbS1Jb2pYQzFTUmc5VWVDVWtNc3dIRVNpV2dMSk5qTk1vMVI4WllfQmxfeWVMbWdERFVjUm54MFNIOFMzaG95WXJRNlo?oc=5"
   },
   {
-    "title": "Protestos bloqueiam vias no Rio após operação policial na região da Mangueira - Fato Paulista",
-    "date": "2026-08-12T07:00:00+00:00",
-    "source": "Fato Paulista",
-    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQNHA5X0xBZEVyYmRpc0R6VUFSc29feUNzNU9HcmJXSjVqc0N6SHg2MFZuZG4wRHZMamtWRGtMQUpTRmhUOS10cW02Rmd2cUI4bzl6d3dMY1NhWFlHTnc4UjRSTTNKdmM5a082c2JZWDdHY2NEU2U2c243SkF2Qy1HYnZScE9aZUdkUXdzaHF3?oc=5"
-  },
-  {
     "title": "Polícia prende traficante após confronto durante operação em Duque de Caxias (RJ) - R7",
     "date": "2026-08-11T07:00:00+00:00",
     "source": "R7",
     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUl9oT0laOHo3WEd4S0Q0VUM2aExaejJDd201RndQRGpWckFrdm9MY2ZVbEdydmtidkozcHZYRmVhaDV5Yk9TQ1g2WVdpenpGM3F3RUhqbmg1aDVnZ0c4bkJWYkVHaFFjQTN3b2w1RXRjMW5NLVVFbGF5ckQyOXdPaDJHcVpMZG9ScE9uTTdONUI2cGlnVTBUX0VTVzJ4QkVzWXN6cnlHdjhaMUl5NzAwSDBlbmlqZnZUaHI4Vl9rY3BHaVpUY3hj?oc=5"
+  },
+  {
+    "title": "Suspeito que morreu em operação no Graciliano Ramos respondia por tráfico internacional - GazetaWeb",
+    "date": "2026-08-11T07:00:00+00:00",
+    "source": "GazetaWeb",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQbWtlVjB1bHdtVjBXNktOVVBWWThPYzlZOGEtZ1FtcmVvd19aRklnVjJvRHVsbzRxT0Z6YUswcGwyVktsT3hETVhSdDJtRWt5c3ZSandNQ2VZRGZKbDczbEd6bFE3SzhsOFVVMHIwTUVQTUV3RDN2RzZVM2lqMXc3cEdidDRlWmJEMjJhM216d3lKS3RiUnhyU2dheFNab0hLQU5tc243RFdQckhiR2FYYW9hQjMxUUpneG1sUHE3T3hZeHlkTFNxVDVUazVQVGtRejdB0gHbAUFVX3lxTE5OdU56dUFheE90ZXQySFNiMWVHV1MyVV9tWTIycG9CZFQtcDR4NVZRVzNmVVpmSU1nQVVmZTJXLUVTVnMwS2M2R0J5TnBjR18xZXNWcTlCMGJHaEVBZTFYUUF2MDR5T21VX0swQWc2MFlXMmhtNHduRk5Pb2k4UmJHcm1vcVU3WU5BeFo4WmVlaWlOLXE5ZE5IanJzSUxwQ041TExiLTNOMDJNT2NrZUtXeW1xeEpZYVh4V3o2OWQ3c0dGS2Y2MkdlYW1vcWl5Tm5rQnpkRnNfcm16Zw?oc=5"
   },
   {
     "title": "PM deixa cinco suspeitos mortos após confronto no Corte 8, em Duque de Caxias (RJ) - R7",
@@ -1182,12 +1314,6 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPYWlmZWJOZFJuN1NKUXQxUGhJNXFSdmY1emF2QklKcmpZV0gtRXRaU3o5T08wcXFyUG0tazFidXItaXZlOXpST2xFaV9yZEd2dlFDX1gzQ1duWFNFeW04ZUZpQTF2UWgwOTZXZTM5WEE3X3VtaG9faFJLbXczcGZsZWZOYXZUNTByeW1Eckt2R1JpblZLTXJCdTlkVTZYZFJLVGNuWWpkZ1ZIU1NVTUFIM2lqTEtoWEUyWFE?oc=5"
   },
   {
-    "title": "Homem morre baleado em tiroteio no Complexo do Alemão - O Dia",
-    "date": "2026-07-28T07:00:00+00:00",
-    "source": "O Dia",
-    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQQ0hTb19uNi1EaTMycVZQVTdHc0ZmWDdrOVp2SklCZENTaXA3blBETTJUbFd2RWNSclVGTFZPY2piekFoRzlWWlFvUlVuamdYak1WNnE2VWJpdnRndGtFWl9ZNkJ1aE5Scno3a1pJM1FPVFZfcXotZFlYcHNSSVFxcW9XQ1EtWThtQVlUTWxwemtCMmdlMjI2WDltQlpIOGdRS2dhc1VLSEM4cFdyNU4ybFBxclFMZDRBUlVCNGo2a0pWNHBM0gHKAUFVX3lxTE5lOG9UQW43dFdCc3lTd0Jsd1lhRmVjMkYtZmI2Rm5zWmZ3cFBkWVBSRlFvSXZhUGg2bksyZVpKZXZYbHlfSXh1a2RVWlZHRjBST0RaMW0xSHBjTjdQeDNnbFo0TF9RTUFWVm9jcFhwTGZra28tT1QyX1dFRms1d3JBbWp3LUVvelRGNEhBUWhTM0RydktBejVUMHdoT0ozTW5aOHMycW5JSjFnVHYwMU0yRDAzT1QzZGgteTdwUVU3cFE0ZE91V0RUTGc?oc=5"
-  },
-  {
     "title": "Tiroteio entre traficantes rivais na Cidade Alta assusta moradores e motoristas no Rio - R7",
     "date": "2026-07-27T07:00:00+00:00",
     "source": "R7",
@@ -1210,6 +1336,12 @@
     "date": "2026-07-24T07:00:00+00:00",
     "source": "– Prefeitura Municipal de Canoas",
     "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWGpSRFJkTVplNU1zNVZ0bmhiOU1IWGxKQUhfUUNqbURsV0p3a05nZ21hbGJsSlRpVUNrRl9TRDZadWM1VU5vU0RKZ2oyLWQySGswck9VRXBMSmZhQ1VTaEN4Ty1nOUhhczFMUGhmbzM4U0xnS2tYUjZBd0xaeU54LTdXWE41Sm52c1lyVnNkZ2JDR0wzYXZmWkdxVE9VZ2xVdVRkb2NfdjRtU0hxR0Z3ZmpCT1ZtckliN1JNNnVwLXdfYmhsaDN0WE5B?oc=5"
+  },
+  {
+    "title": "UBS Olaria recebe ação de conscientização sobre o enfrentamento à violência contra a mulher - – Prefeitura Municipal de Canoas",
+    "date": "2026-07-24T07:00:00+00:00",
+    "source": "– Prefeitura Municipal de Canoas",
+    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQWEdNXzY4cWVYaDhlWnc4NEY5aTdIdjR4Y1AwOXdaNFZRWmhDcGtocXl2cFRjRmtLM3lwcXpHUHVna1ZmY0tJaFFsWTFGbVluTnlocXZodDk0RTlxUjVGZV83T3Bib1QtYkFpbTUyRDNjSFRYR2ZCWFAxZnNxRm11LVpsWGgxdzIyVTF6WW5PRHFTX2Q3MFl0WDVZRjNrTnR6Y2JOQVVXNVZXV1pXbEhvRFFpZS1XQk5lQUh2bVJTNlNzNXo2?oc=5"
   },
   {
     "title": "Perseguição e tiroteio causam pânico na capital - A Tribuna RJ",
@@ -1320,6 +1452,12 @@
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXl0ck1STFZBYXNsM1p5QUpLTWxoamFrUFdwV0F6S2xvdU1zUUJWTGFSRzNpY0hGT3k1ZkY3dmoyMDZTamZtVkZWTXJ4c0tNY09sWmMwb0dxVGhBSTR6UUlPNThkTW1meExCVVY5dWVNbkdBMVdiQldjTDVUSERQNzhlVkRMMmJkMy1XTWZWeUhKelNvbTBzUGhwVFJCc2dfTXNnaHg3MWpvQVNzaFNTUmloUnVRYXJZUnNfRzQ0aTVRQmQ5?oc=5"
   },
   {
+    "title": "Cordovil volta a viver momentos de tensão com tiroteio - correiodobrasil.com.br",
+    "date": "2026-07-15T07:00:00+00:00",
+    "source": "correiodobrasil.com.br",
+    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWUdHR1lqeTdvaG80U1dTSTBNWjV2ZkNCbllpeXg0TXNlRXl6b2trcktYRHU1V19GTElaYUhySXBSWU93Zm04MVBqQ09oc0psNmhMcjZPNkNlMmZ1ZVFweFdVMUJ1bE9FeHFsSXc2TlFpOHNORVZIZm4yaUFOUEM0bWNFa1JPaDFTOHc?oc=5"
+  },
+  {
     "title": "Confrontos entre traficantes e nova tentativa de invasão deixam moradores de Cordovil em alerta - R7",
     "date": "2026-07-14T07:00:00+00:00",
     "source": "R7",
@@ -1360,6 +1498,12 @@
     "date": "2026-07-13T07:00:00+00:00",
     "source": "O GLOBO",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOd0pndDI2VENnOWM1MnpCWDBXalNvQ19CbXRjbFFvX25pUGpaT1l2Z1JBUjh3MGxLdFc5MFdIcDdPQzdHTGt5WWFWR2h1dTc2a1QzUFFwa0h6NWZmc2JhSzlIVTMwWGE2bnpJYWVacDdhSnF3dVhiWmdTOG1QMERHOS01eVV1a1NSazJZb0pBbmRVZzl6WXVSbURBeTJMSUR0c1NpYW1vQTJLRVRCLUptRjdsRHRnYjBKaHdB0gHKAUFVX3lxTFBFVmp5aVZValBfWjd0YXBJU1FwalcyZi1MTnVxNU93SFhHTDBuemdzaUE0TkwwRUk4LThjUHhULUJkVGlhdG1GUTBiTU9xeEJzOENTWDFCejhKRGhtY3dQak1WM29mSlExcFpOYm1FaElDSDdoMEVaNG1zNDB5THY1endlaGpPWUF2MWxxQ05QdGtwa3RhZ2J6a1JBR0lMaHdKNXBXOVRLN0tkdFU3b25EbkFsNUE2d09hWGtGYW11dFdhcHl2VUZXa1E?oc=5"
+  },
+  {
+    "title": "Bala perdida mata idosa em Duque de Caxias - Extra online",
+    "date": "2026-07-13T07:00:00+00:00",
+    "source": "Extra online",
+    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObVctdExGdDhKTUp0a3NWd0cyOXNVTXB1VjMybnJXSTF4aWZyaXgxUTVVcEM2dkNwNVVwdktBNlJtOHlFV1pId29kV1ppaE9FZEFSSkhsRWJhR014T0JFdGxkdHBjbjVEYVI2aVB3aVhvSmsyVHFqTnVnaGh3N25PTTVNaW1tN2VIcko5ekM3MlRTeGxrNGQ5ZThWbGd5MzZLMXNWN2kwME8ybmllUGc?oc=5"
   },
   {
     "title": "RJ: Polícia investiga seis mortes após confronto entre facções em Cordovil - CNN Brasil",
@@ -1426,6 +1570,12 @@
     "date": "2026-07-08T07:00:00+00:00",
     "source": "R7",
     "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnpRRHdDOVB2c1lvRDNUNjk5UTJKM1E2VkFFcENJeDE2VWx6eDVZbEdpQjB0RFg2djhLN2pSWlVCVkQyYVczbU9TSEVSWjlheXpKd0xTV0NJY2pTVnVOWFlfYUZ0SHJ0SUMwMUZvbkZ0N1NLUkJOaGdPT0NROTYycm8yX2dPUXY1Nk9pMEEwcm9YZnFIVVNHa09EV0hTRW9Hbm9vVVhyVjhQdFMzS2RXM0V0ZHNKMzBfR1ZESExyaw?oc=5"
+  },
+  {
+    "title": "Tiroteio em Guadalupe hoje (08/7) fechou Avenida Brasil e escolas municipais funcionam em meio ao confronto entre policiais e traficantes – Sepe - Sepe-RJ",
+    "date": "2026-07-08T07:00:00+00:00",
+    "source": "Sepe-RJ",
+    "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRVpQaUFBWXUyOEZscnZvN1ZGeXl4bDEtY3RDMW9Ya3JJU0FZdGY3OVFselQzcUh3NWd3NWctZTd5TlBDSG1BcGRKbDM5NG4tSXFVeVVkQTJ0SVRINi1MNjA4eUo1VmNyZ2ZfdFhTWG9kc1VkaVNvS0dBOEtoTXRtSlhHcG1nS3FUbUl6VWlNb1dxSThjT3BkU29mWGxWNXpobmlxME12aXYzTHRzNkF3dkk4ZXRwZGNLY1loWDBiUWdqTmd1SUlHMlBZamZMQzVFM3dBRlJNSWVESWpQQk5QLV9VRnZpY3ZFNTRkSzExZw?oc=5"
   },
   {
     "title": "Morador é baleado ao voltar para casa com a filha durante tiroteio entre PMs e traficantes em Cordovil - G1",
@@ -1500,6 +1650,12 @@
     "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVmpyblBkWHBKVk40MGFNN1lseDBjWVE3a0o2eFdXUXJ2TnhVUGhUUDQ2NGs5QlR6MjlXMWZpcUJxVXFhc0dMaFNqYVpMWi1jV2NWbnVVUF9Zek5sRERVZWJqdGxGdTdHY2txUUtwbFl1ejQtdTBiOHdROVF5dHpnUWJ1X2x2bU5ESnBHdnZRSVppMUhRVWNLMUxzeU9aV29ZNFN3bXhtc1lSaVhfU05CTF9lQnhtS3E2T1RKeG04UDNPRDdT0gHTAUFVX3lxTFB1a2Z0UUxEWktHbVdqNDZ3M1dJQ25ESExQMV9QMjQ1aFc1MFF6aFk3Q2ZGWndrMmRfM09Kcm9fTW04aUFmblNnZlNfdnR5dW5uVzFhVGFHQnhsQ0kyZlE4ZlBveVEtTFNuWU8tVUxRNkx6QThDTXFlZ2MtRVlzVUhMODBXWjhTcUxJU3c1OXY2YWRnanRwNXRveU9NNjFoeUFoR25yY3N3akV5MEFMZGNTU0lISlpoT2RPNU9uWkR2SXlYeHN3ZEdlZjV3UlB3NTN1ak0?oc=5"
   },
   {
+    "title": "Intenso tiroteio assusta moradores em Vigário Geral - TV Prefeito",
+    "date": "2026-06-24T11:22:50+00:00",
+    "source": "TV Prefeito",
+    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZ2VObVplSjBmR0FVa1RkYktCTFctVDRYTWt0RXVLSnNXOXppZzl6OHZWdURiTlVWUldrb1JXbEF2Z3dYMWdzYkJYZVRGaXRjd1BXWWlRdmktZGdXR19pMG9mTkpOVGJsdTBrc3B0VXJ5QlpLMHVDbVUxWWxYWElnag?oc=5"
+  },
+  {
     "title": "Tentativa de invasão do CV a Vigário Geral tem tiroteio, ônibus baleado e trens suspensos - G1",
     "date": "2026-06-24T07:00:00+00:00",
     "source": "G1",
@@ -1552,6 +1708,12 @@
     "date": "2026-06-16T07:00:00+00:00",
     "source": "G1",
     "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSm1EdlNyUklKZXVUZkVyeUxvSjVrZUtBWW1LVWlxNXctLURKakNCMkdUVW84Y0lVdUtkdWZKSTJkelFXalgzMHgybEZ2S2pkaFY2UWllX0tja0tGYkhSVTREQVVleTk4UkhJSGI1SkFuU01RQmhhMVdXcllkakFnUU5RcE5GOE1lYWw0cXpFa0RJeXRFbVZYNGgyWkhISWR3WmkzYTNLdjNLcW1Tc3VqX3NUTTV5bE1BeXpn0gHKAUFVX3lxTE9Ca2lEcV9wUDd3eUxWWkJjWHcyM2dEMktpMVMtRVVNb0JDeEIxM0tLOWtJeThyMF9IRHpsLU9JemVPSzJqOFlhak5lSnE4NTZBSGRzTGJJR1NJbHJnd0JmZGhLd0w4MVA3cjR5WDZLR0ZrS0hPUGVrQWpYQ2xuM28yellNcEdsamtySWk1M3ZTY0xESVRaOEdRb0dDdmJ2NnR5eG45MGMtYXpWbWhTS2pHR1FOd2dxbVN5WGdYMHpYcHJodkhjMHdBZkE?oc=5"
+  },
+  {
+    "title": "Chefe do crime ligado a 31 homicídios é morto em operação em Manguinhos, na Zona Norte do Rio - Jornal hora H",
+    "date": "2026-06-16T07:00:00+00:00",
+    "source": "Jornal hora H",
+    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZVloX0Q3UDB6WlhORjlPZV93WGU0b1hwT3kzQ2p3UnctcTJwbkVxY1hydUpjbEtxd2NhUjhsTzFSdGNKSUtzdnFDSWVFVFRROUhzNWUyMHpiZzBvWGI1QUN3OF85RGVjbEg5ejI5Q1J5N1ZEdG52ejhJcVR0eFRmeks2a0t3TnRGeUFVYmxYeWtxcFpiTmRRMlNMVXJSVE1FQ2ctUUxfNkgxM2hhckM5d1QxNzBMRmFxcGs3dEJnOG4?oc=5"
   },
   {
     "title": "PM mata homem com 56 anotações criminais durante confronto em Manguinhos - Extra online",
@@ -1680,6 +1842,12 @@
     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSzRaNkZldWRMVWh2Mks2YjhidTRtcWJ6WjRYY1RoLXpqZlFsa1NvUFl4YXhHS3Z2WWU2R3BUMXNMbWtUNVJUbTNQRVhnRDV0bktXdVZFeVZ6UzRUNHJYZVNhSnExb3NTcVF0RV9GY3Bua3ZLclpBSTR2YUc3eHRCTEJxUVF2VGtVSEZkbVFJWjBVTVRGYXZvbkFnX1lRbXYzMVVVcWFHOFoydw?oc=5"
   },
   {
+    "title": "Polícias do RJ fazem operação contra tráfico no Complexo da Maré - Agência Brasil",
+    "date": "2026-06-10T07:00:00+00:00",
+    "source": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOY3VXYnhGYlVOZGRJaWRuQmlwWmpEaXAtMkt0UXE1bW44LVVuRzlqQTdabFktQUlpRVZYM3FoRE5rQjBiLU5NSmFJRTZTMlJ1R3ZMbXVhV3RPOE5mRFptQ29DRFowR3k3amJ2ZmY1djZrNWtVLUJXRFFZT1podzgwSDdyYy1tMVlQeXJTa2RGdUVxT2l4S1V6dlp1WDNmWUYzUS1aRmRtc1dxWk1ZWk4zYWVqek1oTHRaQVRGSW1GTzBGVXdndzRETm5ReFBZNWlTVkdNRjdn?oc=5"
+  },
+  {
     "title": "Carro bate em poste após ser atingido por diversos disparos durante tiroteio em Caxias - G1",
     "date": "2026-06-09T07:00:00+00:00",
     "source": "G1",
@@ -1702,6 +1870,18 @@
     "date": "2026-05-29T07:00:00+00:00",
     "source": "CNN Brasil",
     "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLWNEb0U5SF9NTjRCZkg4dWRvZWNqUGZIU2RJUEVRV1BiaVgyWEo3eGJ5Nm1LMm5PSW13aTNUd0FIU2FVd2piWDNNOUhEZl8xS0ZoVlJ2cW90NmdpajVzdmV4YzlKV0QxZzNmeFhZZmhVRXJEUlhxMkJMY29reW0xcnp4cEg2Y1JLNzh3aUxpTTJ0MW9jdVk1c3VXR3dyb1pBcEgtRWtXN21nX0hpTFZ2bmFGR3dWUHUz?oc=5"
+  },
+  {
+    "title": "Cinco pessoas morrem em operação contra o tráfico de drogas no Rio - Agência Brasil",
+    "date": "2026-05-26T07:00:00+00:00",
+    "source": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXVYY2U0X2l6LWhuT19UR0wwRDJKRTdJR0ZIWkFoS3gxbGxBREg0TDZvaTAzZWVrVGlqWllNSkwteUxzY0RUZktGZTEzRzluYjJzQ2pqYUNTVVNmX1c2NWdpbDZKbzAxM2RrQzlId0xPemNtdVFXN09nN1pMTWdudWVsbGQ3MDFGbjFDbmpscFJKakg5MnI0bGJEUzRrNTlhekhWVW5LalhHTzUyeUpLdkUtaHdkYzBuZ0NNLVdn?oc=5"
+  },
+  {
+    "title": "Polícia reforça segurança após tiroteio entre traficantes nos morros da Babilônia e Chapéu Mangueira - R7",
+    "date": "2026-05-23T07:00:00+00:00",
+    "source": "R7",
+    "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPU1dhaGNHRFpSMS14ZzFkQVVSTTRwaUROekpuLVJSdWFfM2p5d1oxREVxdjVSZmhRbDlaZmh1dXBHU2hHOGgwN2h4empvalo3QmJWcWJhOG5Qc1RhRlRQRWdTbktLWmZOQmVpSEI0VmxhRkNIN1FTeE5xZ01YUjdSdUExMERGSXRkZDBsY1R4Q1BpVl9BVXZVQzdfZ2xpZmhBdTJ1Ql9fMTNheXNKV093NTdRM2J0LVk2TVZaVDNaSUdjRXZGVXRTYTc2OFlYT0x4cnptOWRKVk5pWXYxNTBXRDBBNlNwdGYzeUk4?oc=5"
   },
   {
     "title": "RJ: Mães de Manguinhos organizam 12° Levante Antirracista e denunciam violência policial - A Nova Democracia",
@@ -1818,6 +1998,12 @@
     "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWDNNQ0pNSkNVdGNkUk9jMExCOFRxNW9sSWhxcDhDS0FqRFRWY3JybEd2LXRBNWVaMjUwLWE1RHB0SUNOaXNZUURtUmd0ZlhpeXd0RHhJclJSMnVRVHZKYldtOGRPUmtzdjBPSXhZX0R1OWZSbWtveUMxRTUxNUNPLW1OWkc2TVdOVDdOMVh6WTl4dEk1di00WkctWGVLVmtZU3lyZUFxYUpJcGlG0gG7AUFVX3lxTE5MdVVlV3hMemp2dm96RzdJaFhsNldzOGdOa0xUaWx5bVRJekxxVEVmeDZ6Z0xiTHVEZ1VMQnlMSFRpTFVwbzlsUWx3VnFzOHFRLUFDVG9QUFRXdlU0M3Vfd1I5YTFJelFqR3lqV0dzSkd2cXhkU3BmbW9WRm13OU12djMxbHVFS0dpdy0wTDF5ZzZpWHJPM2NqREJNQ3pRMTB2R1VvVndzSVRUTzg4Q21aalBCNXZRVExCLXM?oc=5"
   },
   {
+    "title": "Tiroteio em operação na Maré fecha vias expressas e suspende aulas em 41 escolas; suspeito é morto - G1",
+    "date": "2026-05-05T07:00:00+00:00",
+    "source": "G1",
+    "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNT2pLaGhyMnhPWXI4OUNhTTd5Y3U5eEV5Tk5Db19WOURlUUh1MFY4X0FOQW5DZHIyTFBsMFR5ZE5hYVVONVJjNWRWU0FkNXBRSHIwVHN4RnRwbVN2M1pCS216cFpGTzUtSExvNjhhZlJkczZUNThTT01uMks4NFd1WlNpTnRFbklqQm1lTW9nOGVuTjTSAaIBQVVfeXFMT1M0cGJUVXY2M1FjamRMeVIyT3l0S3d3VDFCUjUtemNhNzF0a0ZHRGJjYU43dmNnQk5BTWtrdldmZjVzTTk4YUUxNkJTbnV3aWwtRHMyci1xaG5pQVBCWVBIMUFPcTlnN1JleEhWV2JzWGhlN01zY1A0dmoxODhmZ1NVbExWSVVDR05qMjJqckp4Ulhvd1FkSnh5T2VGWDMxTUhR?oc=5"
+  },
+  {
     "title": "PM impede confronto entre torcedores em Ramos e prende cinco suspeitos - O Dia",
     "date": "2026-05-03T07:00:00+00:00",
     "source": "O Dia",
@@ -1852,6 +2038,18 @@
     "date": "2026-04-15T07:00:00+00:00",
     "source": "Gazeta Digital",
     "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRnlwdE0wTW9aSHJ2RUpNYVN4TjRzQUVmZXFOZEdTaHZVaDhlWHFBdFVETjJ0NFQ0bEVQSk0zV3hoWmNGOHM2azRnRVdxVTBhWlY5VjN1NmRLbXhaRW5LQUZ2MHVac19NNGd4U01sUXhFSHpCVTMzclF3VW1BZlFUOTFmWmtQWTY2ak41SGhXdl9xNHdvR1BHdkJqbk1OcDI1Y3JrVmhTakszWnQ5WDdCVFR2T01hNDhwUkRTN0F1OG1ZR2FwV1JTUThoSDN0bTZrMUE?oc=5"
+  },
+  {
+    "title": "Polícia do RJ prende 3, apreende motos e acha área de lazer do tráfico com churrasqueira, piscina e símbolos ligados a Peixão - G1",
+    "date": "2026-04-15T07:00:00+00:00",
+    "source": "G1",
+    "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPWWY1ME9xQmIwRWdDT2R0ZHU3TDNCQTB6aDVCR0h6NkNfRnpNN3FiSmFoZW1DdVJBNVhUcHZKQlByZnplb21oMkpZSU84S0p3SFNLWXh4ZDRjMWNNQzg0NTFtekZ3Z1hNXzFfWFRMSlBWRlUzRzczWGhRZl9ESlpWM3YwZ2VQN2hkQXNCaDVTVXZpcEV0MzhHakZPc0hLeGRvbkN4dUY3ZDhzTUtwUjhkRHp4U0FtRlh1ZGllOXVaOXpaMlhrVmU3bXF6bjNfVGd6emowYUxtQWZwd1F4VjhZc2RtUVpRbmo5QzVCQ3hfR1ZESFpZTVHSAYQCQVVfeXFMTVpXTFR3TVZnOXdoS0x1dUNVOXFwRnRfUmhLLXE3V3k3dDBOSjFRM25CN3NjNkgtRld1cHRoSEZvUjc3Y2t3UUhsSzNoZGk5OTEwc1UyRHdGRXFTQmp5NWxraGktajR6R21SdkR5cUFTMGZsR0Z3RzFMSWpXOF80YTVDT0EtRXV1QU1KbVFfWEU4TW9PdU1tZU1iRnZ3SDVqNlJRa0JSNHBldXJiUHhxUVFCdDk3ZC01MUJGajNrUlgtc2Ria1ZQT2psMEpRbm10UFEydHNWWlJjWWpnUUh6SWlUYmQ4eEFxejFSU05sMFVWWW9SeWlGU0FIWHlxUmYyNThrZ0Q?oc=5"
+  },
+  {
+    "title": "PM faz operação contra o tráfico em três comunidades da zona norte do Rio - R7",
+    "date": "2026-04-14T07:00:00+00:00",
+    "source": "R7",
+    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQRjFrSjdYelR4RmdxRGl3bE1NLTZmUG43aVlScG1RVFVGRm5zdUx1U0plT1RQOV9tZFRiOE5NOV9rekNzaXc0Wmx0TEE3c0JHTkhMLXBXVDBSbndQUGpZV1lneUZSRUlKVmRBbERuZ04xOUJCLXNKZlRZSHNENnlGRFBpamJrQnUxa1pKYy1WRVBtNFRQMGFqTFRTb1p0OEpwZGIwSlo1bF9XeVJBOHhWQW9keUpEam11X1FwWEtGVzlQM19lQm0tR2xHZ1plTFBPN3VF?oc=5"
   },
   {
     "title": "Dois brasileiros são premiados no World Press Photo com registros de violência policial e crise habitacional - UOL",
@@ -1932,10 +2130,22 @@
     "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdFo4SmFramk5b2RoSjdBVTMzempXcndWT2ZtSmgzRmR5R3Jrd2NVSlZxSlFYZGhPd3M1d2NvcjduQ2dlWmYxb05aSUs5eHhYTXU0Rzh0cjJCOFlrSGpUT21GZ0o4emF3cXE5OFhvYnd0bXA5eG1wZzc3X25jS1k2OEw0Smp1QjF1QnNVZXlKeXFPeTVONFlUd2d5MlZzaG10YnhReHZIcXlsME1MTkZramZNZ1BKUdIBvgFBVV95cUxOdjE3M3BLNTNEaTRaX1RQWWg5VDNrT25XWjF6TWcwdERGSzZ6SmE3Vmdsb3YxcFFveWpqVlhfZ1BhYWVxV2U4ZHEzdDZBN200a0dFZlF4WXBaUE5KeXVoUk1yOEZ5TFFrenEwcEtoT0U1YlR3NWducHRyZXBiMmk0VFJWelJhSEl1a2NpQXZGWjVTNk1HRF9TaDY2dGxtcGJCY1JZYkpoc2ZNQ0ZCZ1FHaEwyVjNqWURiRC12MVVn?oc=5"
   },
   {
+    "title": "Confronto durante operação policial deixa traficante morto no morro da Mangueira, no Rio - R7",
+    "date": "2026-03-20T07:00:00+00:00",
+    "source": "R7",
+    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMkxVbWhMUmtIckJKcnRmVGRGNnhPdEVqcEJJM21maHExM2ZKejhnWERKZzJ3Z0g0Vjl1cGlVZnlPU1hXckQzWHQ3OXhCYURheEs4bDJfN0F5WEpHQTlFQVJSTGlRVnN4RTZ4bjczRzZDekYyTk9JNTFLenBHdmJsakRZV1dKMHJVcFJ2M01tUzhPN3hVM1l4eHBVUWZyYWp3N1ZxZ3B4aTQxQXlFRGwzMXI2Z29reC1ua1o2ZzQwOGNYQjJ1aldUcU83dHIzbnQxQVJPend4VjAxUQ?oc=5"
+  },
+  {
     "title": "Polícia faz operação contra tráfico na região central do Rio - CNN Brasil",
     "date": "2026-03-18T07:00:00+00:00",
     "source": "CNN Brasil",
     "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWdzZ0JyVkVFS1JNbGpSMUczN1BpN3ZyS1g5WEE1SnJtbFNCZ1phRUc2TVRQSHJzNWpZTmRodzBobjE4VTRFZGlLVXBEYzZXMjMxUTVoZHIxOW1vQXFtNUQtZnFOX1NKQUNkQlZ5OEQ2a1V0NW9SamVsYmRyRkZCYXAxTmhPcUY1Sk9SSk5UUTczcEpYN1FlNTVZOTlFMkVDbWlYZWxEeWstekNtdC1uV2ZrQllJWjBvY0lyVjJvLU4?oc=5"
+  },
+  {
+    "title": "Oito pessoas são mortas em operação policial no Morro dos Prazeres - Agência Brasil",
+    "date": "2026-03-18T07:00:00+00:00",
+    "source": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNb05kUXV1TE9pOWlySDdxUy1VUFVJb0haVTdETk5fTDRGcjU4NG02ZUhJMzltOG1ROWlqSFJiX0FZd2FBM20yZmUtVmhZeno0MVhrWXlvdFA1ZDFfR1ZNWVZ2T2dISll4X2V3Nkp5bGw0bUZBVnNSYTEwQkU3WUxQWml3NzZIQ05wOUtiRFpYb3VELW5aTk9PWVpxbVZsaVVVeDlDUjQwQzdCQWJYenhlc2E4RW9LYkl5bkVrZGJQSGN4OE0ybFB0cUdNRFplUQ?oc=5"
   },
   {
     "title": "Bebê de 4 meses morre com suspeita de violência no Complexo do Alemão - G1",
@@ -1960,6 +2170,18 @@
     "date": "2026-03-10T07:00:00+00:00",
     "source": "G1",
     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaHYwa21VYzQ4cllBeTNDY0ZiT0E1b1AtRUQxMFhiMTJpOGhfTUJDYzFsVUwxT1JoYXluOUxiWVJRb1pUSGtuN3R3VDlMc051OHV1Z1BDWXZ1dTBuN1BTOEcySWV0UjNidWJQYmducjJwd1BvaUh2MlR3dUtBU1hGTFhIN1JFSGRhbWQ2ZjhRb0U3bTDSAaIBQVVfeXFMUGJGRXpyM19zWGNUMW9uS1psTmh3SXpHbWZKT0lJMjA4Y05xZzhrUFI2a1kydzE4aTZPaTlWLWxib205RWtPNW5xSktlU3BoREF4ZXkxUG1oQVNlMzQteHo0MGVScWlTYXM5dlhxV1BxUVdRalpiNVhUX3ZVV1pPemsySUI4cjRXSDV0R3VybEpobjExVjBwUmMzbnFUUEktT3Jn?oc=5"
+  },
+  {
+    "title": "CIDH condena operação policial que deixou mais de 120 mortos no Rio - Agência Brasil",
+    "date": "2026-03-06T08:00:00+00:00",
+    "source": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSkthcVl5bnNoZWJCcTdnblpSSXhoMG5yTkxiM0hPX0FvV1JMcHlYSHZMT1hhczJIcGdZcXZWQi1nMWhXYndJVW9Gc1F2WmVvX2xXUng0X0ZSb0FVUmctdzhacy1MMW9XS3B4VWRoS0tYUzlrRE9sX0ZubS0wa1FVNDRrWXIxcVg1Mm5NZnE0T1I5Wi1GVEZCU3V1ZGU3TDFnWVNRZUNVOTdLUU93RHlOU3lEWkZuNGxvX1lxQ2pkY3RBN0RtNC1xVUQ1aWpqdw?oc=5"
+  },
+  {
+    "title": "CIDH condena eficácia de operação que deixou mais de 120 mortos no Rio - Agência Brasil",
+    "date": "2026-03-06T08:00:00+00:00",
+    "source": "Agência Brasil",
+    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSWdkbUJNaHhWWTYxZTZXNUtWNmw5akJWMTYtc3RybTJKUDRkT3RTVE5OT3FhN0UtQ2RpT3RUdnhsd1ZNeXplQl9HUHgzT091LTM3cUdMMldqMUxFZUdHWW5NLVBxV2VwVXVCc2xGY3pWQTlqMXkzczV0UVZLdnBDS1MxajdSVGpzY3dxQnJYNXFUdnFBaFdCQmdOZXZIaElHSTltYkttWWhzYTZjWU52MEdIVTJubThOemVMWTVHUGQwNnMtY194c2pwMWV0a1J6b05hMnlWSmxxd0FvVGxSREZMdUppUGhYc0tGSg?oc=5"
   },
   {
     "title": "Quatro suspeitos são presos após perseguição e tiroteio em Ramos, na zona norte do Rio - R7",
@@ -2022,6 +2244,18 @@
     "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRVlEdVBJZG5HX2hPcGE1T2RBbmFCYmw0YjJhSVltcWRCQ21nMzd6TmJYMEJPRHBlVWNFU2RLRmRjZGFjYzdJb3h3dGRZRDJTUjVjR1RVa2dJVm9rQ05MRWxzWHpNRWMwZmd2eGI0dFFkaDhoRWVCd3dDckpaVGJXZThiQTdabmdxT1BVcDYxUngxUWVuVTlqQTVvbUwwbTNDd09SaVV0MDd2ZTJreHpObThGQVdJRDlQMHRkNEFR?oc=5"
   },
   {
+    "title": "Oito traficantes são presos durante operação policial em Manguinhos - R7",
+    "date": "2026-01-29T08:00:00+00:00",
+    "source": "R7",
+    "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQdlkwYmx3QU11MFdZZjJad3ZiY09RMncyYi04QVQ1SnFKQWhTeGhnWmw3NzBJSDVMNUVZTjRaUWN5WFVKVUZMaXNlM2t5b1Q3MzJMQTlDVUFOTnM5QWRsSmZSMG5NMXRhVzkxWDVDVlpOMC0zVU9TNFYzYzYtSHRweUtYank0ZFdDWFJ6aWRQQlZCaWhvQm95bzkzdDJNNjBMMnJVT2MwUzVjSlFmR0N6UzlwSkhLWUdWb0FZTURsUQ?oc=5"
+  },
+  {
+    "title": "Operação em Manguinhos prende oito suspeitos e tiroteio interrompe trens no Rio - SBT News",
+    "date": "2026-01-29T08:00:00+00:00",
+    "source": "SBT News",
+    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS2lxYWRCZU03dUNZOEFTZGFIa19vM0x3cjdZeEVaU25oYjBYRG1uMzhwN0d5TThKLXB0UXdFdFYyOEZoX2ROYjAxbTU4Q0ktYVJtekFTdV9YRVlSUnc2cXhSVFNHNWFEUW5DbFJJMmhGV2VlUFRxM21WdDQ1czlCa3FWbFpnbzlWN3hSMVdycFphRjlfSmI4OHdpRzBoODRtMzBmbEpEbEZuTV9K?oc=5"
+  },
+  {
     "title": "Mãe de jovem morta em tiroteio em Irajá relata reação do filho da vítima: ‘Ainda não está assimilando’ - O Dia",
     "date": "2025-12-26T08:00:00+00:00",
     "source": "O Dia",
@@ -2076,12 +2310,6 @@
     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVmw2TDRlcmZWbThSWi16ZjBRNGNlZmlfUDBYOVE2MEw4Y2t1eC1FemlJSFRVbzVZQzhFQ2M4QjFuWHFreDBLbjRlRGJUbzNOd0h3ZWFnOV9OSC1aZDg5NVNFdkdhalhXWFd2c0hwSmQ1S09oakpGVjBnTUtJQnppRzJLYkx5RGpfTUFkWHBBSzZndHJ2SXfSAaQBQVVfeXFMUDBaV1VjZlUzU3c0dFV6LWk5MXFLQVo3T2lJRjV3WThQU0N4Tlo3LUpaNjdQcWU4cWx3U3pwaFRFdDBUdVU5dkNUcFZlRE9sMm12UzZJcEZsTzhKajgxY0pxaXczamFsRkRkeUpuU3hKenNZM19KLWlCbzhIc0sxaGt0MmZ1TC1EcWJYVXdYUWhzYjBjRTR1WUJNdlJ5U1ViTE02b20?oc=5"
   },
   {
-    "title": "Operação em Manguinhos tem um suspeito morto e 3 feridos; mais cedo, grupo correu na chegada da polícia - G1",
-    "date": "2025-07-31T07:00:00+00:00",
-    "source": "G1",
-    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPTnJpLWdiNUxxVWVaTnRMbDJvdnRkSTItWFBTZ3NpbnhvMlNfUFF4c3FCcFdjR0ZkaTVSWGtPem16cVJiWWpTcVdFZzNhVXFEZ2FUN3FlV0loX2wyUzV6Q1FscDg1RHpRVXZPY0VSTlJWejdyc3RRNl8xSXlDblZndWprYUJ3Qk9fRllpdi1OeXlhRjdudENlS19VM0o3eTE1S096TkpEaGQtcE56WUdRaHBIeTFuWGN1MmZBM1dTckNDdG14N0x5Tjg3ek9GSTFCWkVnOGJlYlN1dTDSAeoBQVVfeXFMUDhERC1LTEVmQk41VnI3SzhlS3cxYmJ0WnRVclRPTDlZNW8xbzZob3dGTlV1SWNhcDdRd2xfV0JkbHZmMm9obTRpeXhRc2ptbGQxQ0lRSDdUN1VONXdTenBUX1dpZjJhUG9XdDJQaHNBcVFQSXZRRzVXZTV2WGpWbGJaUjA3OG1rVEJpUFhSUTRvSjVfdC1CY1BOVXR2cE9KOTdpQmhjQmRYT2gtbTlWd2ZQWEYwM2otX1pzakZBWXpDYTNiOFRXM09pYmwxamFMc2lFMDdCVkpWUXNIbnQ1UkpWeTJ5VFNKeC1B?oc=5"
-  },
-  {
     "title": "Tráfico da Cidade Alta volta a abrir trincheira ao lado de estação de trem, e carros ‘tiram fino’ de muro e de poste - G1",
     "date": "2025-06-06T07:00:00+00:00",
     "source": "G1",
@@ -2094,51 +2322,9 @@
     "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmtNQmJONlRvSUp2QU1qeFFBV2hoWEVVUE11VjA4Q21BaVRSUDVtUmlWTGNEQnNCRTBPZ1ZSR1p3NlJ3R0ZXZ2p4ZWxkOEVKVXZkRVdZNG4yT2lpTnlEWHZZMWZCYlVkY0RoR1ZwUWt2UE1YVUVMZU5tWjNZZzdfQk9xeGg2RFI2NVdUcy00T3dSLWNlTUs3YkR6MnJfeUZrNjBrX3hxSkdIOU5nSC1PSUFLc205M0RtTkHSAb8BQVVfeXFMTnFRekJWNzVZaWNtUHpkbks3enRvOExtRkFOcG0wWWlvZDFZQ3Bxb0ZjUTRmZC1LVFFBUGszNjFmTldXLTJkTkhmMUQyZDBDTUJhaHNySFpvNmRjZ2Nnald1Q0RqY205RWJTdUIyM0llekpMQ21aMzVNdjdxYl93N29KaVNDTndNTFNzR2paV3VRbHlHRUh0TmRfaDNqd0YyWWZHb3VBYkI3YzZXc3NKeFMxM195Uk9mZnJjWGtkRHM?oc=5"
   },
   {
-    "title": "Mulher é baleada na perna durante confronto no Jacarezinho (RJ) - CBN",
-    "date": "2024-01-11T08:00:00+00:00",
-    "source": "CBN",
-    "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPbVhXV0Z2YVlBdWFLdTNKVDBsNnhQUTJJMWs0WGZGM2NZZjJoeUhMNGlUZEszMzlZYV8zTFFScTl6cVd3c0M4YmU4elZYRUdfVjh4NVBlSjZZYXJuNlNacEVOSjR4Mzllci1rUjJxc05sYWRNdEZnUDAxZ0p1R0R5Wl9WR25MRmx0alQ0VUt2VUdOdlIxQmhaTVdTWmZQNGZDTVpNZzBsUm5qd3ZDMWE5d1hrOVl0OTRWcmhWVEJVYkrSAc8BQVVfeXFMTmJQS29DV1RZSUNEbzBBYlVqVWllY3BYRzJPWWpFTnFnUjhrUHVTd3Y2dXlHU29EWTE1c3c3WFlqSHlCTTNWbmU2LWpKaURBRjZXWnJJSzBieUpOVzhLNVNUc1BJMzdQanp2eHIxUEtsX010ZG14SGJIVUMzMjFtQzk1Q3VfTk5tUHZCZkU3N1hveEVEQm5mS3ltRVE0a0ZFTTVuMGVsVXlUeFp5UkpmN2kxZWU2Ykw0cmQtWVB4TGl1a3pkTGlNOEh3dFlvMGhV?oc=5"
-  },
-  {
-    "title": "MPRJ investiga fraude em laudo de morto no Jacarezinho em operação de 2021; relatório questiona documento - G1",
-    "date": "2023-10-17T07:00:00+00:00",
-    "source": "G1",
-    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNRlV4TzRZVVNPSEczVDRNV2FMUWJ4eGdoLXZHWVI3cnNtRERZR1RjVlllMWNxY2xYdGNVRnVUT1laYlg1UUp0eTl2cXhqODFwc0pjY1d3NFZyMjQ5eUcxazN2SWxYVnp5T2FlY29sQ245Wlo1SE50MWtTclR1d2FwOElCN0RGbElVVFZIclo5cmhpRVd4Y0U5cmdRaEhfWmhRWUx1bDlKZlV3eDdLS0hwU3R0SV9fTDdqWV9MV0g2MTZkaDJnY3VYcVRjTFdMSThpMHdQVWdGYTVabnJQR1pPbUFTZXhoNXRTSDRTaGdaSUlZa3p5N3pEQUFLRzTSAYsCQVVfeXFMT0x4elV0NWxaUHlBZFhDZUh6ZUl6V1lpcEpJTVlwRWpjOG1NY3RtcDQ0TTNBaV85YUVMVkc1eDVTaVh5TlVmVUU1Wl9GRjl4eW1Tck1MNFNTal9uLXU3Qjg5d0NxZTZxUjlJNU5DOXNQYTdnaWpqaEVOWFVMM0U4dGs1ZksyemxyY2k3ODRSRWpab1ladGVGd2l6YzVsLTdPbVp2VXBEb1N2YkZmZk9NbFZrVWRVcTZCc2p1WVBYUDJ0bnU3RUhVb2xvd1IwZ19CQ0RjN3BsT29KZEJtZ1lTS3lOYTQwZ0J1V05kU0tQNmJYWjhfVTZVWjZUZEZPdkJxUl9HR0h2c3c2Slk4?oc=5"
-  },
-  {
-    "title": "Familiares de mortos em operação no Jacarezinho em 2021 pedem indenizações ao Estado do RJ - G1",
-    "date": "2023-04-28T07:00:00+00:00",
-    "source": "G1",
-    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPSS1FT21iZFpjQjVxSVlBQmhFNU4yeW1jNVBqbjd4d0c3UXhPYXQzcF9XOFBqUWZ6UWNMZ3h4R3NVSERVQlZVU3V6b0c0MDJrRWRaUzczdDFaOFNKX1J2UTVvLVhhaEMzaWdOdUxneVBqdzcyZk1NVEdTMm5RLTRDOXItc2pGdUtwRi1lSVkyalc3YmpMYjZYaFV6RTJ6cF91M0x5UlA4OFJ6VE9GckptUTRvNjh0NmQ0VnRzdWZNVWtuTV8yQWstTmwwdlFiX3p0ODFFMW1yamxVZjlSdTMtaXd1V3hPRy1GcVHSAfgBQVVfeXFMTy1KNDZ0TzJqU3g5eVN0UkJTZllfN2hYOWp0MmMxbzhRMWg2TjlqdWZ2TDVJc1NWa1VBVXJ1andubGhzQ2JRVFF0UEZnMUNLd3NtX08wX3B3OERjOTBCV3Q4cHlSVUxHUk5pUGt6UG9fOF9SeS1mLVBBVDdQVkV1TjBGcWoyUFM5eHZpaW1ueHNkbmEtamN6Z0IxdXZfR0MtazZ2NzNCQWxXdkp0a20yVUF4VEF5NXhwbGk0a0Q2R3RTRFVUc0h3VEM5Rko2WFgzanJhWVRBOWk5VHZXVXdEcVdBd3RtR2tOUWptTTZEeGd3ai1VNGlvUE4?oc=5"
-  },
-  {
     "title": "Polícia prende em Paraty homem acusado de atuar no tráfico de drogas do Complexo do Alemão",
     "date": "2023-03-19T10:21:39+00:00",
     "source": "Extra",
     "link": "https://extra.globo.com/casos-de-policia/policia-prende-em-paraty-homem-acusado-de-atuar-no-trafico-de-drogas-do-complexo-do-alemao-25675081.html"
-  },
-  {
-    "title": "Complexo do Alemão: número de mortes após operação policial vai a 19 - Agência Brasil",
-    "date": "2022-07-22T07:00:00+00:00",
-    "source": "Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPWWphX3lZNXVYd1J3MDAwWVFBanJweXJRVGs1cGg3NzRnLTJOdnp1OFVxc0hIclVxRnRqd1pnRFBiUmxiT0RTeVBxREtIakxNdnlTR0NOYnFBbXBCazAteXZLU2JLazlEVmxpX3F6cFBpRGEyYW9UcUNPc1o3eTZpbk5EbFNwT3hFNHRPZkR3OUZHN1NEN3BQWnVudTBWeklQaUdQM1BuR28wRnY4ZGxXTmE3WEEyZzhFTHpFRkdwLW85dW9JYTZseTVFUmFCR19HT3FfQ0JIbzBxS2NyQ0pvOGs2NXhpdw?oc=5"
-  },
-  {
-    "title": "Mais uma moradora morre em confrontos no Complexo do Alemão - Agência Brasil",
-    "date": "2022-07-22T07:00:00+00:00",
-    "source": "Agência Brasil",
-    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQY3FDTmEwRWQyMmNCREcwZ3FjSHBxZXVMQnhmenU1S2FWN1BSSDJhWV9VTWhmOGlGR0JocGl5NmljaDhJS3BmNV94cjVrcTBfdkNpMURhN2FEWTRqOUFPRk8tcmhUMURQWTE0UHZkdjBmRTI2WlRXdEdkcVZwOGc3ZTZoNUk0a2FYekp4cHRFNHM5dzFuRHQtODJHUWZYRG16QnZMQ0Z5MjV0YnRJM0NTbEtiamQ?oc=5"
-  },
-  {
-    "title": "Memorial com nomes dos 28 mortos em operação no Jacarezinho é derrubado pela polícia, que cita 'apologia ao tráfico' - G1",
-    "date": "2022-05-11T07:00:00+00:00",
-    "source": "G1",
-    "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxONVJGelVaRUpRREJvSndOcndtWHpDY3M2anUyamxGd3pYcTBqLUJta2duSmVKMzVTN3dmWGRhcmExU09OcWRTdkUyUjd5RUR1YVdQMmRoaUZYTkpEcjlqQlJac1hJUW1kclBmSDl4UUVBdXJfemptTE9YYjg0YzB1NF83Z2ZlVEZFS0VVS2xSYXVjQmw0ZHhOUUh4TGU2eW1DdF9TX05wZmtxOHhXZ2w1N1hEc3FuRDFOVmg3R3g4SzljbnhqMVFUaEp2Um5ndldRT3JrRXhkNzJ5Tm9QOGV3b00tb2gyUW1wcGJ6RHF2TEt6dTlE0gGDAkFVX3lxTE5jNldEcmFSUjR5S2JfRW5JX3hSSS1NSS0taWtjZ21Pd3h4U3hSODhYcmFqMngzMjlMVEI0MjdDZzVkNFE1Q2pORmtxY3RIWFExd0VPWUhIOVptYmR2WnEyOUZFemI5RmJ1Y2pYRkUzRkhsWVFNcFBjVy1oMllDRmt3RHpxYk1wUjFvMFdfODZ1QTJNZmZ4MjJtOWl0eTlnRmhmSmlXclFTSU5CeXNrMmRyaUllWW1lSTZnMWN0UU50Rmp5NGFjZzF1X2lIVHE0bndJa3FFc2lvVFlWQkpaeWhTWVhtY0Zyc3V1Umd6Qko2UGJpcDJvWXN0aTJVdmNGLUlyakk?oc=5"
-  },
-  {
-    "title": "Chacina: Operação policial deixa 25 mortos na comunidade de Jacarezinho no Rio - Andes-SN",
-    "date": "2021-05-07T07:00:00+00:00",
-    "source": "Andes-SN",
-    "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPM0ttUjEwdy1RcV9rRWVIeURqcE9ZZmw2UFNuMkJPTDZCc0t3TUNsRVJSTkxWR1ViNGpiZURtLTRnS1VfaDlMRlNHOG44R0NtLTVsdHpPU29KRGE1cG1YQngxWnZtcC1CQXhpendwYXYxMUwzaWdyWW1HaHE1V1FYYXA0YzdJNUp0WDBaM1hyeFlLYXhFNnEyWXpoOXQ1RDEzMzBwY1ZMSk1pWlFJOEVvSWJrQXAzWW1TaWlacVFNRkZQVGxRSnlfcjBKTDluazJ3b3Z5QWFTeHF3d1dTTW9KTU5yekFFMFFNR2tQNzBwY2lINUR4VkRBRzFxbw?oc=5"
   }
 ]
