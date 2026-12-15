@@ -8327,6 +8327,61 @@
     "fetched_at": "2026-09-17T22:20:34.293938+00:00"
   },
   {
+    "datetime": "15/12/2026 09:06",
+    "type": "Utilidade pública",
+    "neighborhood": "Tijuca",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-15T15:42:41.915333+00:00"
+  },
+  {
+    "datetime": "15/12/2026 08:38",
+    "type": "Operação policial",
+    "neighborhood": "Brás de Pina",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-15T15:42:41.915343+00:00"
+  },
+  {
+    "datetime": "15/12/2026 00:57",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Ramos",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-15T15:42:41.915361+00:00"
+  },
+  {
+    "datetime": "15/12/2026 00:05",
+    "type": "Tiroteio",
+    "neighborhood": "Del Castilho",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-15T15:42:41.915371+00:00"
+  },
+  {
+    "datetime": "14/12/2026 22:36",
+    "type": "Disparos ouvidos",
+    "neighborhood": "Engenho Novo",
+    "city": "Rio de Janeiro",
+    "state": "RJ",
+    "lat": null,
+    "lng": null,
+    "address": null,
+    "fetched_at": "2026-12-15T15:42:41.915391+00:00"
+  },
+  {
     "datetime": "14/12/2026 14:44",
     "type": "Disparos ouvidos",
     "neighborhood": "Irajá",
