@@ -15195,5 +15195,99 @@
     "transports": [],
     "victims": [],
     "animalVictims": []
+  },
+  {
+    "id": "b6cd02bf-10c9-4797-abba-5d2ae1b97d72",
+    "documentNumber": 80284,
+    "address": "Morro do Juramento - Vicente de Carvalho, Rio de Janeiro - RJ, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "9676e3c5-e16d-4fe1-b0f5-4c76d624821e",
+      "name": "VICENTE DE CARVALHO"
+    },
+    "subNeighborhood": null,
+    "locality": {
+      "id": "f4641c20-7f1f-47eb-a480-d8d31f2b32a2",
+      "name": "MORRO DO JURAMENTO (COMPLEXO DO JURAMENTO)"
+    },
+    "latitude": "-22.8627778",
+    "longitude": "-43.3152778",
+    "date": "2026-12-20T22:00:00.000Z",
+    "policeAction": false,
+    "agentPresence": false,
+    "relatedRecord": "",
+    "contextInfo": {
+      "mainReason": {
+        "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+        "name": "Não identificado"
+      },
+      "complementaryReasons": [],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": ""
+    },
+    "transports": [],
+    "victims": [],
+    "animalVictims": []
+  },
+  {
+    "id": "5e3d9a63-8dfe-413b-84c6-d463014cafde",
+    "documentNumber": 80292,
+    "address": "Favela Dourados e Tinta - Cordovil, Rio de Janeiro - RJ, 21250-150, Brasil",
+    "state": {
+      "id": "b112ffbe-17b3-4ad0-8f2a-2038745d1d14",
+      "name": "Rio de Janeiro"
+    },
+    "region": {
+      "id": "31d96bb1-07fa-4a9e-b988-9b1beae828ed",
+      "region": "Sudeste",
+      "state": "Rio de Janeiro",
+      "enabled": true
+    },
+    "city": {
+      "id": "d1bf56cc-6d85-4e6a-a5f5-0ab3f4074be3",
+      "name": "Rio de Janeiro"
+    },
+    "neighborhood": {
+      "id": "abb9ba0a-5915-4ba4-9ed6-037679beb45b",
+      "name": "CORDOVIL"
+    },
+    "subNeighborhood": null,
+    "locality": {
+      "id": "1e7604b1-52ad-4e8a-8bc1-6a935e2d71e4",
+      "name": "FAVELA DOURADOS"
+    },
+    "latitude": "-22.82650326",
+    "longitude": "-43.29951507",
+    "date": "2026-12-21T19:10:00.000Z",
+    "policeAction": false,
+    "agentPresence": false,
+    "relatedRecord": "",
+    "contextInfo": {
+      "mainReason": {
+        "id": "6f855e33-1b82-446d-873f-9a6dc2a843f8",
+        "name": "Não identificado"
+      },
+      "complementaryReasons": [],
+      "clippings": [],
+      "massacre": false,
+      "policeUnit": ""
+    },
+    "transports": [],
+    "victims": [],
+    "animalVictims": []
   }
 ]
