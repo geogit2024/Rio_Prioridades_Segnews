@@ -1,8 +1,8 @@
 name: Atualizar Fogo Cruzado
 
 on:
-  schedule:
-    - cron: "30 21 * * *"
+  # schedule:
+  #   - cron: "30 21 * * *"
   workflow_dispatch:
 
 permissions:
